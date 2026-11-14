@@ -1,0 +1,120 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Lookvest Robotaxi Ramp</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&family=Barlow+Condensed:wght@600;700&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --green: #1ccf2b;
+    --green-deep: #138a1f;
+    --ink: #0f1a12;
+    --waymo: #0a2410;
+    --muted: #6b7470;
+    --grid: #e7ebe8;
+    --bg: #ffffff;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1080px; background: var(--bg); }
+  body { font-family: 'Nunito Sans', sans-serif; color: var(--ink); position: relative; overflow: hidden; }
+  .bar { position: absolute; top: 0; left: 0; right: 0; height: 9px; background: var(--green); }
+  .wrap { padding: 54px 64px 0; }
+  .brand { display: flex; align-items: center; gap: 14px; }
+  .logo { width: 46px; height: 46px; border-radius: 10px; background: var(--green); display: grid; place-items: center; }
+  .brand span { font-family: 'Jost', sans-serif; font-weight: 600; font-size: 30px; letter-spacing: -0.3px; }
+  h1 { font-family: 'Jost', sans-serif; font-weight: 700; font-size: 57px; line-height: 1.08; letter-spacing: -1.2px; margin-top: 40px; }
+  h1 em { font-style: normal; color: var(--green-deep); }
+  .sub { font-size: 23px; color: var(--muted); margin-top: 16px; }
+  svg text { font-family: 'Barlow Condensed', sans-serif; }
+  .foot { position: absolute; left: 64px; right: 64px; bottom: 34px; border-top: 1px solid var(--grid); padding-top: 16px; font-size: 18px; color: var(--muted); }
+  .foot b { color: var(--ink); font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="bar"></div>
+<div class="wrap">
+  <div class="brand">
+    <div class="logo">
+      <svg width="34" height="22" viewBox="0 0 34 22">
+        <path d="M2 11 Q17 -4 32 11 Q17 26 2 11 Z" fill="#fff"/>
+        <circle cx="17" cy="11" r="6" fill="#1ccf2b"/>
+        <path d="M15 8 a3.2 3.2 0 1 0 4 4" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <span>Lookvest</span>
+  </div>
+  <h1>Tesla hit <em>1.33M</em> driverless miles a month in <em>9 months</em>. Waymo took 17.</h1>
+  <p class="sub">Monthly driverless miles in Austin, by months since each company's first driverless month</p>
+</div>
+
+<svg id="chart" width="1080" height="640" style="position:absolute; left:0; top:325px"></svg>
+
+<div class="foot"><b>Source:</b> Lookvest analysis of NHTSA and Texas government filings, through Oct 2026</div>
+
+<script>
+// Monthly driverless miles (millions), Austin. x = months since first driverless month.
+const waymo = [[1.5,0.01],[3,0.04],[6,0.14],[9,0.29],[12,0.61],[15,1.03],[18,1.45],[21,1.71],[24,1.76]];
+const tesla = [[1.5,0],[3,0.01],[4.5,0.05],[6.2,0.065],[7.1,0.09],[7.6,0.25],[8.1,0.62],[8.6,1.0],[9,1.33]];
+
+const svg = document.getElementById('chart');
+const NS = 'http://www.w3.org/2000/svg';
+const L = 120, R = 1000, T = 45, B = 560;
+const x = m => L + (m / 24) * (R - L);
+const y = v => B - (v / 2.0) * (B - T);
+
+function el(tag, attrs, text) {
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (text !== undefined) e.textContent = text;
+  svg.appendChild(e);
+  return e;
+}
+// Catmull-Rom -> cubic bezier for smooth lines
+function path(pts) {
+  const p = pts.map(([m, v]) => [x(m), y(v)]);
+  let d = `M${p[0][0]},${p[0][1]}`;
+  for (let i = 0; i < p.length - 1; i++) {
+    const p0 = p[i - 1] || p[i], p1 = p[i], p2 = p[i + 1], p3 = p[i + 2] || p2;
+    const c1 = [p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6];
+    const c2 = [p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6];
+    d += ` C${c1[0]},${c1[1]} ${c2[0]},${c2[1]} ${p2[0]},${p2[1]}`;
+  }
+  return d;
+}
+
+// grid + y labels
+[0, 0.5, 1.0, 1.5, 2.0].forEach(v => {
+  el('line', { x1: L, x2: R, y1: y(v), y2: y(v), stroke: v === 0 ? '#b9c2bd' : '#e7ebe8', 'stroke-width': v === 0 ? 2 : 1.5 });
+  el('text', { x: L - 16, y: y(v) + 8, 'text-anchor': 'end', 'font-size': 24, fill: '#6b7470', 'font-weight': 600 }, v === 0 ? '0' : v.toFixed(1) + 'M');
+});
+// x labels
+[0, 6, 12, 18, 24].forEach(m => {
+  el('text', { x: x(m), y: B + 36, 'text-anchor': 'middle', 'font-size': 24, fill: '#6b7470', 'font-weight': 600 }, m);
+});
+el('text', { x: (L + R) / 2, y: B + 72, 'text-anchor': 'middle', 'font-size': 24, fill: '#6b7470', 'font-weight': 600 }, 'MONTHS SINCE LAUNCH');
+
+// Waymo crosses 1.33M at ~month 17
+const crossM = 15 + 3 * (1.33 - 1.03) / (1.45 - 1.03);
+
+// gap bracket: dashed line at 1.33M from Tesla (m9) to Waymo crossing
+el('line', { x1: x(9), x2: x(crossM), y1: y(1.33), y2: y(1.33), stroke: '#1ccf2b', 'stroke-width': 3, 'stroke-dasharray': '8 8' });
+el('rect', { x: (x(9) + x(crossM)) / 2 - 92, y: y(1.33) - 54, width: 184, height: 40, rx: 20, fill: '#e6f9e8' });
+el('text', { x: (x(9) + x(crossM)) / 2, y: y(1.33) - 25, 'text-anchor': 'middle', 'font-size': 26, fill: '#138a1f', 'font-weight': 700 }, '8 MONTHS AHEAD');
+
+// lines
+el('path', { d: path(waymo), fill: 'none', stroke: '#0a2410', 'stroke-width': 6, 'stroke-linecap': 'round' });
+el('path', { d: path(tesla), fill: 'none', stroke: '#1ccf2b', 'stroke-width': 8, 'stroke-linecap': 'round' });
+
+// end points
+el('circle', { cx: x(9), cy: y(1.33), r: 11, fill: '#1ccf2b', stroke: '#fff', 'stroke-width': 4 });
+el('circle', { cx: x(crossM), cy: y(1.33), r: 9, fill: '#0a2410', stroke: '#fff', 'stroke-width': 4 });
+
+// direct labels (no legend)
+el('text', { x: x(9) - 22, y: y(1.33) - 20, 'text-anchor': 'end', 'font-size': 40, fill: '#138a1f', 'font-weight': 700 }, 'Tesla');
+el('text', { x: x(9) - 22, y: y(1.33) + 18, 'text-anchor': 'end', 'font-size': 26, fill: '#138a1f', 'font-weight': 600 }, 'month 9');
+el('text', { x: x(21.2), y: y(1.71) + 52, 'text-anchor': 'middle', 'font-size': 40, fill: '#0a2410', 'font-weight': 700 }, 'Waymo');
+el('text', { x: x(crossM) + 20, y: y(1.33) + 34, 'text-anchor': 'start', 'font-size': 26, fill: '#0a2410', 'font-weight': 600 }, 'month 17');
+</script>
+</body>
+</html>
