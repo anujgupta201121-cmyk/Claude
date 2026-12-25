@@ -1,0 +1,266 @@
+{
+  "ticker": "RBLX",
+  "company": "Roblox Corporation",
+  "identity_note": "Roblox Corporation (NYSE: RBLX), user-generated gaming platform; David Baszucki is Founder, President, CEO and Chairman; Naveen Chopra is CFO (both confirmed on the Oct 29, 2026 call).",
+  "events": [
+    {
+      "id": "E1",
+      "date": "2026-10-29",
+      "event": "Q3 2026 earnings call",
+      "speakers": "David Baszucki (CEO), Naveen Chopra (CFO), Jaime Morris (IR)",
+      "url": "https://s27.q4cdn.com/984876518/files/content_files/Roblox-Q3-2026-Earnings-Conference-Call-Transcript_.pdf",
+      "access": "full",
+      "words_read": 6574,
+      "note": "Company IR PDF (S&P Global transcript) converted with pdftotext; read from operator opening to operator closing line. 6,574 words from operator opening to closing line (7,394 in file including cover and legal boilerplate). Nine analyst questions."
+    },
+    {
+      "id": "E2",
+      "date": "2026-11-09",
+      "event": "Bloxy News interview with CEO (recorded October 2026, transcript published by Roblox Nov 9)",
+      "speakers": "David Baszucki (CEO); interviewer Bloxz",
+      "url": "https://about.roblox.com/newsroom/2026/11/david-baszucki-sits-down-with-bloxy-news",
+      "access": "full",
+      "words_read": 5169,
+      "note": "Transcript published by Roblox itself because the recording failed; community-creator interview, not an investor event. Exact recording date in October not given."
+    },
+    {
+      "id": "E3",
+      "date": "2026-11-12",
+      "event": "Stratechery interview: 'An Interview with Roblox CEO David Baszucki About Aggregating Play'",
+      "speakers": "David Baszucki (CEO); interviewer Ben Thompson",
+      "url": "https://stratechery.com/2026/an-interview-with-roblox-ceo-david-baszucki-about-aggregating-play/",
+      "access": "full",
+      "words_read": 8935,
+      "note": "Page served the complete interview openly, through the closing exchange. Count includes intro and a roughly 200-word sponsor block."
+    },
+    {
+      "id": "E4",
+      "date": "2026-12-22",
+      "event": "CEO written statement responding to the FTC lawsuit: 'Want to Protect Kids Online? Don't Push Them Off the Safest Platforms'",
+      "speakers": "David Baszucki (CEO), written",
+      "url": "https://about.roblox.com/newsroom/2026/12/want-to-protect-kids-online-dont-push-them-off-the-safest-platforms",
+      "access": "full",
+      "words_read": 859,
+      "note": "Written statement, not an interview or transcript. Also read GamesBeat's Dec 23 article carrying it plus plaintiffs' counsel statement: https://gamesbeat.com/roblox-ceos-reply-to-ftc-child-safety-lawsuit-dont-push-kids-off-the-safest-platforms/"
+    }
+  ],
+  "snapshot": "Q3 2026 (reported Oct 29): bookings beat the top of guidance but fell 12% YoY to about $1.7B; revenue $1.572B, +16%; DAUs 138M (-9% YoY, +12% QoQ); free cash flow $364M (YoY figures from GamesBeat's write-up of the shareholder letter, not the call). Q4 bookings guided down 10-15% YoY with $380M capex. Stock fell 18.05% on Oct 30 to $42.99, then recovered to $77.61 by Dec 24 (StockAnalysis price history), including +8.67% on Dec 21 and -3.39% on Dec 22 around the FTC suit.",
+  "strengths": [
+    {
+      "text": "Q3 bookings came in above the high end of guidance, driven by retention and engagement; seasonally adjusted platform retention hit its highest level since 2021.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "138M DAUs (+12% QoQ) and nearly 34B hours (+17% QoQ) in Q3; both have nearly doubled versus Q3 2023.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "AI creation is already producing hits: two almost fully AI-made titles (Break and Steal an Egg, Huss Valley) reached the top 20; 80%+ of top-100 games used AI; daily asset uploads tripled month-on-month.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "U.S. 18+ DAUs grew 18% YoY and 89% over two years, and 18+ users monetize 50% or more above under-18s; Baszucki calls 18+ the fastest-growing cohort.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "Content is refreshing fast: 40% of the top 1,000 games by hours launched in the last 90 days; Roblox+ subscribers (millions) average 2x playtime and 7x Robux spend.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "About $5B net cash; free cash flow well ahead of expectations; over $400M of stock repurchased in the last couple of quarters under a $3B authorization.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "International DAUs grew on tough comps: India +37%, Japan +33%, Germany +13%, France +12%; over 80% of U.S. 13-17 daily users are age-checked and chat DAUs rose 24% QoQ.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Creator payouts are running north of $1.5B a year; Roblox estimates about 20% of U.S. under-18 gaming revenue already flows through its app.",
+      "src": [
+        "E1",
+        "E2",
+        "E3"
+      ]
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Bookings are shrinking year on year: Q4 guided down 10-15% against 2025 comps, after a Q3 decline (12% per GamesBeat's write-up of the shareholder letter).",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Monetization headwinds continued in Q3, 'particularly with younger cohorts in the U.S.'; guidance assumes no short-term monetization improvement.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Margins face pressure in Q4 from higher infrastructure expense (Build, Roblox Reality, Universal Player) and more marketing aimed at 18+ users; infra cost expected to grow again in 2027.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Q3 free cash flow was flattered by about $140M of capex slipping into Q4; Q4 capex is planned at $380M ($468M full year), which weighs on Q4 free cash flow.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Safety measures cost engagement: Baszucki wrote that age checks and chat restrictions 'cost us engagement in the short term'; an analyst (Raymond James) asked whether lower chat density is structural.",
+      "src": [
+        "E1",
+        "E4"
+      ]
+    },
+    {
+      "text": "Roblox holds only about 3.5%-4% of a roughly $200B gaming market versus its 10% goal; the 18+ cohort is still smaller than under-18.",
+      "src": [
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "text": "Recent strength leaned on a few fast-growing hit games and Halloween updates that the CFO said guidance does not assume will repeat.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "upside": [
+    {
+      "text": "Roblox Build (prompt-to-game on a phone): 500,000+ test users and 70,000+ games published in four small markets; broader U.S. release in December 2026 and global rollout in 2027.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "Roblox Everywhere: Phase 1 in the first half of 2027 has Roblox publish select top titles as stand-alone apps in major app stores, feeding discovery back into the Roblox app.",
+      "src": [
+        "E1",
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "text": "Universal Player: AI-supported import of existing PC, console and mobile games in 'a day' rather than months, plus 2D, offline solo play and one-click browser play in Chrome via WebAssembly.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "Advertising: over 70% of the top 100 games run sponsored ads, developer user-acquisition spend is at an 'inflection point', and skippable five-second pre-roll video is being tested this year.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "Paid marketing to 18+ users: paid cohorts are outperforming organic sign-ups on retention, engagement and monetization, so spend is being scaled with a high return-on-ad-spend bar.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "Guidance may prove conservative: it excludes repeat hits and any monetization improvement, and the CFO said trends were 'very positive' entering Q4; comps ease late in the quarter (Wells Fargo's framing).",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "International headroom: under 2% of the non-U.S. population uses Roblox daily; Roblox Reality photorealism early access is scheduled for the first half of 2027.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Operating leverage and capital: AI infra is mostly fixed model-training cost that can move on-prem, and $5B net cash leaves room for tuck-in or larger acquisitions and continued buybacks.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "FTC lawsuit against Roblox (filed around Dec 21): Baszucki says it proposes Roblox-only restrictions; plaintiffs' lawyers cite 200+ families in an MDL, with an arbitration hearing on Jan 13, 2027.",
+      "src": [
+        "E4"
+      ]
+    },
+    {
+      "text": "GTA release in Q4: guidance includes only a 'modest headwind' and the CFO admitted 'we don't really know what to expect' with limited data to size it.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "AI spending keeps rising: more compute and GPU inference for Build, which management hopes to offer free; no 2027 infrastructure or margin figures were given when Wells Fargo asked.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "AI lowers barriers for rivals: UBS asked about competing creation platforms taking developer time; Baszucki himself raised automated 'AI slop' farms flooding discovery.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Universal Player and IP: Jefferies asked whether licenses are needed to port others' games; Baszucki answered only that Roblox respects IP and DMCA takedowns and wants licensed IP.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Roblox Everywhere could leak users and economics outside the app (Ben Thompson's 'trap door' challenge); economics for developer-published apps are undisclosed and must be 'pretty provocative'.",
+      "src": [
+        "E3"
+      ]
+    },
+    {
+      "text": "No timing for a return to bookings growth: JPMorgan and Morgan Stanley asked when AI content converts to bookings; answers gave product milestones, not dates. Baszucki declined to discuss the algorithm change's earnings hit.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "Results depend on hits and normal seasonal DAU declines from Q3 to Q4; if recent hit titles fade faster than assumed, Q4 could land at the low end.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "gaps": [
+    "No investor conference, fireside or analyst day in the window: Roblox's IR events feed lists only the Oct 29 call for Q4 2026, and searches found no CFO or CEO appearance at any bank conference in November or December.",
+    "No TV or podcast interview (CNBC, Bloomberg, Yahoo Finance) with Baszucki or Chopra found in the window. A Stocktwits article describing a CNBC interview about margins is about the Q3 2025 results, a year earlier, and was excluded.",
+    "The call transcript does not state the Q3 dollar figures or YoY declines; revenue $1.572B, bookings about $1.7B (-12%), DAUs -9%, hours -15%, payers 30M (-16%) come from GamesBeat's write-up of the shareholder letter, which I read as an article, not from the letter itself.",
+    "Conflict: one search summary put Q3 hours at 29B while the call and GamesBeat say nearly 34B; I used 34B. A Q4 bookings dollar range ($1.890B-$2.000B) appeared only in a search snippet and is unverified.",
+    "The call was short (nine questions, about 6,500 words) and nobody asked about litigation or regulators; the only management comment on the FTC suit is the Dec 22 written statement. I did not read the FTC complaint, so the suit's allegations and remedies are known only from Baszucki's statement and GamesBeat.",
+    "Lead check: the lawsuit lead said Dec 21; GamesBeat (Dec 23 UTC) says the FTC filed 'yesterday', and Roblox's response is dated Dec 22. The stock rose 8.67% on Dec 21 and fell 3.39% on Dec 22; I did not establish what drove the Dec 21 gain.",
+    "Whether Build actually launched in the U.S. in December was not confirmed from a transcript; a Roblox newsroom post titled 'Scaling Build for the U.S. and Beyond' is dated Dec 8 but I did not read it. Likewise the Dec 18 Customuse and Flowstate acquisition post was seen by title only."
+  ]
+}

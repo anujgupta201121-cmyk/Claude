@@ -1,0 +1,288 @@
+{
+  "ticker": "DOCN",
+  "company": "DigitalOcean Holdings, Inc.",
+  "identity_note": "NYSE: DOCN, cloud and AI-inference infrastructure provider ('AI-Native Cloud'); CEO Paddy Srinivasan, CFO Matt Steinfort (IR: Josh Baer).",
+  "events": [
+    {
+      "id": "E1",
+      "date": "2026-11-03",
+      "event": "Q3 2026 earnings call",
+      "speakers": "Paddy Srinivasan (CEO), Matt Steinfort (CFO), Josh Baer (IR); 12 analyst questions",
+      "url": "https://stockanalysis.com/stocks/docn/transcripts/723608-q3-2026/",
+      "access": "full",
+      "words_read": 8832,
+      "note": "StockAnalysis/Quartr transcript read to the operator's closing line. Motley Fool copy (10,502 words incl. page chrome) downloaded and used only to cross-check one figure."
+    },
+    {
+      "id": "E2",
+      "date": "2026-11-25",
+      "event": "TomorrowX Summit (Austin) fireside: Srinivasan with Shane Sandoval of Atreides Management",
+      "speakers": "Paddy Srinivasan (CEO)",
+      "url": "https://dealroom.co/news/talk-Pm5vo1Sowok-digitaloceans-demand-has-only-picked-up-since-the-sell-off-and-it-expect/",
+      "access": "writeup_only",
+      "words_read": 326,
+      "note": "Video on YouTube (id Pm5vo1Sowok). No transcript obtained: youtube.com watch page returned Google CAPTCHA/unusual-traffic block, video.google.com/timedtext returned empty, youtubetotranscript.com returned an empty page. Read Dealroom write-up only. Nov 25 is the write-up date; the session itself was about two weeks after earnings."
+    },
+    {
+      "id": "E3",
+      "date": "2026-12-01",
+      "event": "UBS 30th Annual Global Technology and AI Conference fireside (host Radi Sultan)",
+      "speakers": "Paddy Srinivasan (CEO), Josh Baer (IR, standing in for CFO)",
+      "url": "https://stockanalysis.com/stocks/docn/transcripts/809554-30th-annual-ubs-global-technology-and-ai-conference/",
+      "access": "full",
+      "words_read": 5172,
+      "note": "StockAnalysis/Quartr transcript, read to the closing thanks. The CFO did not attend."
+    },
+    {
+      "id": "E4",
+      "date": "2026-12-05",
+      "event": "MTS video interview: 'DigitalOcean rebuilds the cloud for agents that teach themselves'",
+      "speakers": "Paddy Srinivasan (CEO)",
+      "url": "https://dealroom.co/news/talk-_-PUT7VbwJ4-digitalocean-rebuilds-the-cloud-for-agents-that-teach-themselves/",
+      "access": "writeup_only",
+      "words_read": 414,
+      "note": "Video on YouTube (id _-PUT7VbwJ4). Same three transcript attempts as E2 failed (CAPTCHA block, empty timedtext, empty third-party transcript page). Read Dealroom key-points write-up; product content only, no financials."
+    },
+    {
+      "id": "E5",
+      "date": "2026-12-10",
+      "event": "Barclays 24th Annual Global Technology Conference fireside (host Raimo Lenschow)",
+      "speakers": "Matt Steinfort (CFO)",
+      "url": "https://stockanalysis.com/stocks/docn/transcripts/827258-barclays-24th-annual-global-technology-conference/",
+      "access": "full",
+      "words_read": 6011,
+      "note": "StockAnalysis/Quartr transcript, read to the closing thanks."
+    }
+  ],
+  "snapshot": "Q3 2026 (reported Nov 3): revenue $321M, +40% y/y, $14M above the top of guidance; ARR about $1.28B; adjusted EBITDA margin 45%; non-GAAP EPS $0.45. Guidance: Q4 revenue $348-351M (+44-45%), FY2026 $1.208-1.211B (about +34%), 2027 growth of 60% or more. Stock (StockAnalysis price history): closed $90.50 on Nov 3 (+0.8%), then fell 7.2% and 15.9% to $70.70 on Nov 5; $82.82 on Dec 24, about 8% below the Nov 3 close (my arithmetic).",
+  "strengths": [
+    {
+      "text": "Q3 revenue $321M, +40% y/y (16% a year earlier), fifth straight quarter of acceleration and $14M above the top of guidance; record $160M incremental ARR, total ARR about $1.28B.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "AI customer ARR $376M, +288%; inference services ARR up nearly 600%; token volume up roughly 10x quarter on quarter; over half a trillion tokens a day served through OpenRouter.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Profitable while growing: adjusted EBITDA $144M, 45% margin against 38-39% guided; adjusted operating margin 23%; non-GAAP EPS $0.45 against $0.28-0.30 guided; trailing-12-month adjusted free cash flow $220M (20% margin).",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Platform attach: customers on four or more products drove about 60% of revenue; 90% of AI customer revenue comes from customers also using Core Cloud. CEO says attach is the highest in years.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "Low concentration: top 25 customers are 27% of revenue, no single customer in high single digits, over 700,000 customers. CFO says large neoclouds get 60-80% of revenue from one to three customers.",
+      "src": [
+        "E1",
+        "E5"
+      ]
+    },
+    {
+      "text": "Yield: $18M ARR per average active megawatt fleet-wide, with individual deals 'well north of $20M'. CFO puts neoclouds at $10-12M (his estimate, not verified).",
+      "src": [
+        "E1",
+        "E5"
+      ]
+    },
+    {
+      "text": "Capacity delivered on time: Richmond (Q1), Kansas City (Q2) and Memphis (Q3) all went live early; just over 75 MW active; about 180 MW committed in total.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Balance sheet: about $1.2B liquidity at Q3, net leverage 1.2x, undrawn $785M equipment lease facility (about 7%) and $400M revolver; 2026 convertible ($312M) repaid Dec 1; no significant maturities until 2030.",
+      "src": [
+        "E1",
+        "E3",
+        "E5"
+      ]
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "GAAP gross margin about 50% in Q3, down as new data centers and GPUs come online; CFO says it stays pressured near term as lease and depreciation costs precede revenue and GPU mix is lower-margin.",
+      "src": [
+        "E1",
+        "E5"
+      ]
+    },
+    {
+      "text": "GAAP net loss of $43M ($0.37 a share) in Q3, caused by a $57M induced conversion charge on the partial repurchase of the 2030 convertible notes.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Q4 guide implies lower earnings on higher revenue: adjusted EBITDA margin 42-43% (45% in Q3) and non-GAAP EPS $0.30-0.32 ($0.45 in Q3) on 128-129M diluted shares.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Analyst challenge (Kingsley Crane, Canaccord): ARR excluding AI is growing only about 10-11%. Management did not dispute it; the CFO later described the $900M Core Cloud as growing 'in double digits'.",
+      "src": [
+        "E1",
+        "E5"
+      ]
+    },
+    {
+      "text": "Supply-constrained: demand 'far outstrips' supply, so near-term growth is capped by when capacity arrives; 2027 capacity comes on through the year and growth is weighted to the second half.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Dilution is already visible: the full-year share count guide is 122-123M diluted shares but Q4 is 128-129M, after the convertible was equitized, and a $1B at-the-market program was filed Nov 3.",
+      "src": [
+        "E1",
+        "E5"
+      ]
+    },
+    {
+      "text": "Stock trades with the neocloud basket despite management's objections; both the UBS and Barclays hosts opened with this, and the CFO said being lumped in 'frustrates us'.",
+      "src": [
+        "E3",
+        "E5"
+      ]
+    }
+  ],
+  "upside": [
+    {
+      "text": "ARR per megawatt should rise from $18M: Q3 was depressed by Memphis's partial quarter, and Q4 ARR is guided higher with no new capacity, so the CFO says 'that 18 is going to go up'.",
+      "src": [
+        "E1",
+        "E5"
+      ]
+    },
+    {
+      "text": "Newer GPU generations (GB300 in 2027, Vera Rubin under evaluation) produce more tokens per megawatt; management underwrites the same or better return on capital despite higher capex.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "Early capacity is not in guidance: about 75 MW more is signed for 2027 and 30 MW for 2028; CFO says guidance uses dates they can 'meet and beat' and more is being sought.",
+      "src": [
+        "E1",
+        "E5"
+      ]
+    },
+    {
+      "text": "Agentic workloads drive vCPU demand (sandboxes, Managed Agents, Agent Droplets), which can be added inside existing data centers without much new power, and at far better margins than GPU capacity.",
+      "src": [
+        "E1",
+        "E5"
+      ]
+    },
+    {
+      "text": "Agents as buyers: about half of unique visitors to digitalocean.com are agents and over 37,000 customers deployed through an agent in 2026, pulling the Core Cloud funnel up.",
+      "src": [
+        "E1",
+        "E5"
+      ]
+    },
+    {
+      "text": "Pricing flexibility: consumption and short-term contracts let it reprice daily; more than a dozen ways to monetize capacity; an elastic fleet can be moved between uses weekly.",
+      "src": [
+        "E1",
+        "E3",
+        "E5"
+      ]
+    },
+    {
+      "text": "Operating leverage: CFO expects EBITDA margin to improve and steady-state operating margin to exceed today's 23% as data centers mature; 2027 margin and cash flow guidance comes in February 2027.",
+      "src": [
+        "E1",
+        "E5"
+      ]
+    },
+    {
+      "text": "Demand after the October sell-off: CEO said in late November that demand 'has shown only signs of picking up' and that enterprises are now arriving as a third customer segment.",
+      "src": [
+        "E2",
+        "E3"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "Funding gap: about 75 MW in 2027 at mid-$30M capex per MW is roughly $2.6B (my arithmetic), against about $500M cash after the convertible payoff, a $785M lease facility and a $400M revolver.",
+      "src": [
+        "E1",
+        "E3",
+        "E5"
+      ]
+    },
+    {
+      "text": "ATM overhang: the Barclays host called the $1B equity program 'an overhang' and asked whether it comes 'today, next week'. CFO gave no timing and said equity is not the primary strategy.",
+      "src": [
+        "E1",
+        "E5"
+      ]
+    },
+    {
+      "text": "Leverage will rise from 1.2x: CFO's ceiling is 4x net debt to EBITDA and they could 'bump above' it when a data center turns on. He called funding markets 'a little bit wonky', costs rising.",
+      "src": [
+        "E5"
+      ]
+    },
+    {
+      "text": "Analyst challenge (Gabriela Borges, Goldman): industry supply and model efficiency will bring spot prices down. The CEO answered with use-case growth and attach but gave no figure for price sensitivity.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Short contracts cut both ways: the model that captures rising prices has little long-term visibility, a point the Barclays host raised; some customers are startups with 18 months of runway.",
+      "src": [
+        "E5"
+      ]
+    },
+    {
+      "text": "Capex per megawatt is rising: mid-$30M for GB300-class, about $40M for Vera Rubin, above 2026 levels. Returns depend on newer chips delivering the promised token density.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "Disclosure gaps: asked how much 2027 capacity is tied to contracted demand, the CFO did not give a number; the CPU/GPU mix behind the $18M per MW and 2027 margins were also not given.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Competition in inference and routing: analysts named Fireworks, Baseten and a wave of new model routers. The CEO claims only a three-to-four-month lead; neoclouds are adding managed Kubernetes and databases.",
+      "src": [
+        "E1",
+        "E3",
+        "E5"
+      ]
+    }
+  ],
+  "gaps": [
+    "E2 (TomorrowX Summit) and E4 (MTS interview) are YouTube videos; no transcript could be obtained (YouTube returned a CAPTCHA block, the timedtext endpoint and a third-party transcript site returned nothing). Only Dealroom write-ups of 326 and 414 words were read.",
+    "Source conflict on the prior 2027 outlook: the Motley Fool transcript has the CEO raising it 'from 50% plus to 60% or more'; the StockAnalysis/Quartr transcript has 'from 30%+'. The CFO is transcribed in both as 'from 30% to 60%+'. An Earnings Whispers article says 50%+. 50%+ is the more likely prior figure; not confirmed against the release.",
+    "AI ARR figures differ: $376M on the Q3 call (E1); the CFO is transcribed as saying $367M at Barclays (E5), probably a slip or transcription error; the CEO said 'almost $400 million' at TomorrowX (E2).",
+    "Cash figures differ by date: IR said 'over $800 million of cash and securities' on Dec 1 (E3), the day the $312M convertible was repaid; the CFO said about $500M after the payoff on Dec 10 (E5). These are consistent if the Dec 1 figure was pre-payoff.",
+    "Tool counts for Action Gateway vary: 20,000 (E1, E2, E4) and 'about 30,000' (E3).",
+    "Not from a transcript, so not used in the bullets: an Earnings Whispers article (finviz.com/news/414436) says top-25 customer concentration rose to 27% from 20% in Q2, finance lease and equipment financing obligations rose to about $924M from $131M at year-end, and D&A more than doubled to $75M. Not verified against the 10-Q.",
+    "Net dollar retention was not mentioned in any of the three full transcripts.",
+    "A Nov 18 CEO blog post ('Different by Design', digitalocean.com/blog/different-by-design) is a written piece, not an interview, and was not read. Schwab Network clips (Feb-Mar 2026) and a Constellation Research interview (undated) fall outside the window or could not be dated and are excluded. No CNBC, Bloomberg, Yahoo Finance or theCUBE interview in the window was found.",
+    "The Oct 13, 2026 Open Intelligence Summit product event is before the window; no transcript was sought."
+  ]
+}

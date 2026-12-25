@@ -1,0 +1,289 @@
+{
+ "ticker": "DKNG",
+ "company": "DraftKings Inc.",
+ "identity_note": "DraftKings Inc. (NASDAQ: DKNG), US online sportsbook, iGaming and prediction-exchange operator; CEO and co-founder Jason Robins, CFO Alan Ellingson.",
+ "events": [
+  {
+   "id": "E1",
+   "date": "2026-11-06",
+   "event": "Q3 2026 earnings call",
+   "speakers": "Jason Robins (CEO), Alan Ellingson (CFO), Matthew Rappaport (VP Finance)",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/draftkings-dkng-q3-2026-earnings-call-transcript/",
+   "access": "full",
+   "words_read": 8861,
+   "note": "Motley Fool text read from operator open to operator close (14 analyst questions). StockAnalysis/Quartr copy (9,013 words, also complete) used only to fix garbled figures: core margin ~18% (Fool says 8%), 2027 predictions gross profit ~$0.5B (Fool says $5 billion), core EBITDA +$200-300M a year (Fool says $2.3 billion)."
+  },
+  {
+   "id": "E2",
+   "date": "2026-10-22",
+   "event": "NEXTPredict Summit NYC fireside with CNBC's Contessa Brewer",
+   "speakers": "Jason Robins (CEO)",
+   "url": "https://stockanalysis.com/stocks/dkng/transcripts/777295-nextpredict-summit-nyc-2026/",
+   "access": "full",
+   "words_read": 6353,
+   "note": "pre-window by 4 days; included because it is the only other management transcript near the window. Read the whole Robins session; the remaining ~24,000 words of the page are other companies' summit panels and were not read."
+  },
+  {
+   "id": "E3",
+   "date": "2026-10-28",
+   "event": "CNBC Sport videocast/podcast: Robins interviewed by Contessa Brewer",
+   "speakers": "Jason Robins (CEO)",
+   "url": "https://www.cnbc.com/video/2026/10/28/cnbc-sport-draftkings-ceo-jason-robins-sees-extraordinary-opportunity-as-prediction-markets-reshape-sports-betting.html",
+   "access": "not_accessible",
+   "words_read": 0,
+   "note": "Tried: curl on cnbc.com (Akamai 'Access Denied'); Playwright on same URL (Access Denied, 15 words); podscan.fm episode page (Cloudflare challenge, 3 words). A reader-proxy/web-archive attempt was blocked by the session permission system and not pursued. Search listings describe the same interviewer and topics as E2 (NYT AI-targeting story, win-win framing), so it may be the E2 recording; that is my inference, unverified."
+  },
+  {
+   "id": "E4",
+   "date": "2026-12-21",
+   "event": "SBC Leaders magazine Issue 42 cover interview (print Q&A)",
+   "speakers": "Jason Robins (CEO), Paul Liberman (co-founder), Zach Maybury, Stephanie Sherman",
+   "url": "https://sbcamericas.com/2026/12/21/sbc-leaders-issue-42-inside-draftkings/",
+   "access": "writeup_only",
+   "words_read": 483,
+   "note": "SBC page returns Cloudflare challenge to curl and Playwright. Read SCCG's write-up instead (https://sccgmanagement.com/sccg-articles/2026/12/21/draftkings-jason-robins-interview-and-fortuna-ceo-advice-in-sbc-leaders-issue-42/): company-history piece, no financial content quoted."
+  },
+  {
+   "id": "E5",
+   "date": "2026-11-09",
+   "event": "Legal Sports Report write-up of post-call analyst downgrades (not a management event)",
+   "speakers": "Sell-side analysts quoted; Robins quotes from E1/E2",
+   "url": "https://legalsportsreport.com/286554/wall-street-sours-on-draftkings-amid-prediction-markets-spending",
+   "access": "writeup_only",
+   "words_read": 1510,
+   "note": "Read in full for analyst pushback and stock reaction. Also read iGamingBusiness (Nov 6) and Boston Globe (Nov 6) earnings write-ups."
+  },
+  {
+   "id": "E6",
+   "date": "2026-12-16",
+   "event": "Boston Globe article on investor doubts (not a management event; Robins quotes are from E1)",
+   "speakers": "Analysts quoted (BofA, MoffettNathanson)",
+   "url": "https://www.bostonglobe.com/2026/12/16/business/draftkings-prediction-markets-investors/",
+   "access": "writeup_only",
+   "words_read": 1338,
+   "note": "Read in full; also read TIKR blog of Dec 12 for share price and insider purchases."
+  }
+ ],
+ "snapshot": "Q3 2026 (reported Nov 5, call Nov 6): revenue $1.33B (+16%), adjusted EBITDA -$317M on Predictions spending. FY26 guide cut to revenue $6.35-6.55B and an adjusted EBITDA loss of $175-275M (was +$700-900M); FY27 introduced at revenue $7.35-7.75B and adjusted EBITDA $800M-$1B. Shares fell about 21% on Nov 6 to roughly $18.50 (Boston Globe, LSR); about $15-16.50 in mid-December per Globe/TIKR, down 54% in 2026.",
+ "strengths": [
+  {
+   "text": "Q3 revenue $1.33B, +16% YoY; monthly unique payers 4.1M (+13%); revenue per payer $109 (+3%); sports consumer volume $13.9B (+22%).",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Sportsbook net revenue +36% on 12% like-for-like handle growth; net revenue margin up ~120bp to 6.4%, hold above 11%, parlay mix +300bp YoY.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Share: Robins says DraftKings is 'basically tied with FanDuel for number 1' in sports betting in Q3; handle share up YoY for a fourth straight quarter; iGaming share gained three quarters running.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Predictions scale: 1.6M customers year to date; October annualized consumer volume $10.1B (nearly 3x July) and total traded volume $56.8B (over 5x); 'clear number 3' exchange.",
+   "src": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "text": "Predictions unit economics claimed: ~11.1% take rate on DKX in Sept-Oct with DraftKings keeping about two-thirds; 2026 cohort run-rating ~$350M annualized gross profit, ~20-month payback versus a 2-year target.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Cost control in the core: adjusted operating expense excluding Predictions fell YoY in Q3; Predictions product built 'with mostly the same headcount', credited to AI and automation.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Cash held at about $1.1B through the investment cycle; core business funds the Predictions spend.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "iGaming customer acquisition +76% YoY in Q3; October gross revenue growth accelerated to 12% and paid active days +24%.",
+   "src": [
+    "E1"
+   ]
+  }
+ ],
+ "weaknesses": [
+  {
+   "text": "Q3 adjusted EBITDA was -$317M; write-ups put net loss at $469M versus $257M a year earlier, and revenue below the ~$1.40B consensus.",
+   "src": [
+    "E1",
+    "E5",
+    "E6"
+   ]
+  },
+  {
+   "text": "FY26 guide cut: revenue to $6.35-6.55B from $6.5-6.9B; adjusted EBITDA to a $175-275M loss from +$700-900M, as Predictions investment rose to $650-700M.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Core FY26 adjusted EBITDA lowered to $875-925M from ~$1B; Robins attributed ~60% to customer-friendly sport outcomes and the rest to iGaming new-customer promotions.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "iGaming net revenue grew only 2% in Q3 (gross +7%) as promotions absorbed the growth; Barclays noted peers call the market maturing.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Predictions net revenue is 'pretty close to zero' in 2026: hundreds of millions of gross revenue offset roughly 90% by new-customer promotions.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Morgan Stanley's challenge: marketing per active is up materially versus Q3 2024 for a similar increase in actives; Robins answered with cohort paybacks, not a cost-per-customer figure.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Distant third in predictions: BofA estimated Kalshi above three-quarters of prediction-market sports volume in November versus under 4% for DraftKings; MoffettNathanson calls the leader '20x your size'.",
+   "src": [
+    "E6"
+   ]
+  },
+  {
+   "text": "Stock: down ~21% on Nov 6 to a 52-week low; JPMorgan, UBS and Stifel downgraded; Stifel noted initial full-year guidance missed three years running.",
+   "src": [
+    "E5"
+   ]
+  }
+ ],
+ "upside": [
+  {
+   "text": "FY27 guide: revenue +17% at midpoint, adjusted EBITDA $800M-$1B, with Predictions revenue $650-750M and investment stepping down to $250-350M; 'significant excess free cash flow' expected.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Guide assumes status quo: no added Predictions monetization or acquisition efficiency. Robins: 'more likely than not' they find wins; 'top line upside' on Predictions in 2027.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "If sports contracts survive through 2028, 2026-27 cohorts could produce 'north of $1 billion' gross profit in 2028; Predictions guided to be an EBITDA tailwind and free-cash-flow positive in 2028.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Non-sports predictions: ~20% of predictions customers trade them; crypto nearing 10% of consumer volume before migration to DKX; Robins sees non-sports reaching 25-30% or more of sports size, a 'hidden gem'.",
+   "src": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "text": "Core margin: adjusted EBITDA guided to $1.15-1.25B in 2027 (about 18% margin, +360bp) as marketing spend for the whole company falls and fixed-cost programs continue.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "iGaming: 2027 guide does not assume further acceleration; continued acquisition at Q3 pace would be a tailwind as 2026 cohorts finish working through promotions.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "State legalization is not in the payback math; after the early-November elections Robins said some states 'may have a clear path to legalization' and spend may be tilted toward them.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Regulatory clarity itself: Robins says public markets dislike the uncertainty and full credit may wait for a court ruling; licensed sportsbook stays intact if prediction-only rivals lose sports.",
+   "src": [
+    "E2",
+    "E5"
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "text": "Supreme Court: base case is a mid-2028 ruling; if sports contracts end in July 2028 the 2027 cohort is only >50% paid back and needs up to 4 years, longer than the 3-year core target.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "UBS's challenge: the no-sports case implies a long non-sports payback, so why spend ~$1B across 2026-27 (my sum of guides: $900M-$1.05B)? Robins conceded sportsbook is the better product.",
+   "src": [
+    "E1",
+    "E5"
+   ]
+  },
+  {
+   "text": "State action: DraftKings recently exited Utah for sports and some other prediction markets; Hard Rock sued it alone in Florida; Robins expects states to tax predictions like sports betting eventually.",
+   "src": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "text": "Concentration: Stifel says California and Texas are nearly half the exchange's serviceable market; California sued Kalshi in December and Massachusetts' top court ruled against Kalshi on Dec 14.",
+   "src": [
+    "E5",
+    "E6"
+   ]
+  },
+  {
+   "text": "Core guide leaves little room: JPMorgan computes ~75% incremental EBITDA flow-through in 2027 versus 30-40% historically; Robins gave no marketing, G&A or tech numbers when asked.",
+   "src": [
+    "E1",
+    "E5"
+   ]
+  },
+  {
+   "text": "Disclosure gaps: CFO never answered UBS's request for the Q3 Predictions loss; gross-to-net bridge given only loosely; Robins said 'I wish you all could see every data point'.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Competition and durability: Citizens cites Kalshi's rumored ~$2B and Polymarket's ~$1B 2026 marketing; Deutsche questions whether volume stays once promotions fade; Oppenheimer asked about losing core share.",
+   "src": [
+    "E1",
+    "E5"
+   ]
+  },
+  {
+   "text": "Reputation and regulation of conduct: Robins was pressed on NYT and ProPublica stories about AI targeting and VIP handling of losing customers; NFL opposes prediction markets and bars advertising them through the league.",
+   "src": [
+    "E2"
+   ]
+  }
+ ],
+ "gaps": [
+  "CNBC Sport interview dated Oct 28 (podcast listing says Oct 29) could not be opened; it may be the same conversation as the Oct 22 NEXTPredict fireside (same interviewer), unverified.",
+  "SBC Leaders Issue 42 interview (Dec 21) read only via a 483-word third-party write-up; no financial content was quoted there.",
+  "Searches found no investor-conference appearance or new TV/podcast interview by Robins or Ellingson between Nov 7 and Dec 25; the company IR events page was not checked directly, so a session could be missing.",
+  "A search listing mentioned a Bloomberg interview on Nov 6, 2026; no such item could be located and it is treated as unconfirmed.",
+  "The lead about a Front Office Sports 'Asset Class' stage interview is outside the window: the article is dated Sep 15, 2026.",
+  "Motley Fool transcript garbles three figures (core margin '8%', gross profit '$5 billion', '$2.3 billion' incremental EBITDA); corrected from the StockAnalysis/Quartr copy to ~18%, ~$0.5B and $200-300M.",
+  "Stock reaction sources differ: Boston Globe -21% to $18.51 and LSR -21.3% at the close on Nov 6; iGamingBusiness reported -26% at $17.60 at noon. Mid-December price given as ~$15 (Globe, Dec 16) and $16.54 (TIKR, Dec 10); StockAnalysis showed $17.70 on Dec 24.",
+  "Net loss, consensus revenue, short interest (10.8%) and insider purchases (a director $1M, CFO ~$350K in November) come from write-ups (iGB, TIKR), not from a transcript or filing I read.",
+  "Mobile sportsbook footprint: Fool summary says 27 states plus DC and Puerto Rico; Boston Globe says 28 states."
+ ]
+}

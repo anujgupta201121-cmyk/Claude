@@ -1,0 +1,300 @@
+{
+  "ticker": "KRYS",
+  "company": "Krystal Biotech, Inc.",
+  "identity_note": "NASDAQ: KRYS, HSV-1 gene therapy company selling Vyjuvek for dystrophic epidermolysis bullosa (DEB). Krish Krishnan is Chairman and CEO; Suma Krishnan is President of R&D; the finance speaker on the Q3 call was Kate Romano, Chief Accounting Officer (no CFO spoke or was named in any transcript).",
+  "events": [
+    {
+      "id": "E1",
+      "date": "2026-11-02",
+      "event": "Q3 2026 earnings call",
+      "speakers": "Krish Krishnan (Chairman & CEO), Suma Krishnan (President R&D), Laurent Goux (EVP & GM Europe), Christine Wilson (SVP, Head of U.S. Commercial), Kate Romano (Chief Accounting Officer), Stéphane Paquette (SVP Corp Dev)",
+      "url": "https://stockanalysis.com/stocks/krys/transcripts/722708-q3-2026/",
+      "access": "full",
+      "words_read": 7398,
+      "note": "StockAnalysis/Quartr text, read to operator's closing line. Lead said Motley Fool; StockAnalysis copy was complete so Fool was not needed."
+    },
+    {
+      "id": "E2",
+      "date": "2026-11-17",
+      "event": "Jefferies Global Healthcare Conference (London) fireside",
+      "speakers": "Krish Krishnan (CEO), Suma Krishnan (President R&D); host Roger Song (Jefferies)",
+      "url": "https://stockanalysis.com/stocks/krys/transcripts/801024-jefferies-global-healthcare-conference/",
+      "access": "full",
+      "words_read": 4263,
+      "note": "Read to closing thank-yous."
+    },
+    {
+      "id": "E3",
+      "date": "2026-12-01",
+      "event": "9th Annual Evercore ISI HealthCONx fireside",
+      "speakers": "Krish Krishnan (CEO), Suma Krishnan (President R&D); host Gavin Clark-Gartner (Evercore, labelled 'Speaker 1')",
+      "url": "https://stockanalysis.com/stocks/krys/transcripts/801110-9th-annual-evercore-isi-healthconx-conference/",
+      "access": "full",
+      "words_read": 3441,
+      "note": "Read to end. Session ran out of time before lung programs."
+    },
+    {
+      "id": "E4",
+      "date": "2026-12-02",
+      "event": "Citi Annual Global Healthcare Conference fireside",
+      "speakers": "Krish Krishnan (CEO), Suma Krishnan (President R&D); host Yigal Nochomovitz (Citi)",
+      "url": "https://stockanalysis.com/stocks/krys/transcripts/801122-citi-annual-global-healthcare-conference-2026/",
+      "access": "full",
+      "words_read": 6709,
+      "note": "Read to end."
+    },
+    {
+      "id": "E5",
+      "date": "2026-12-16",
+      "event": "KB111 Hailey-Hailey disease HALITE-1 data investor call",
+      "speakers": "Krish Krishnan (CEO), Suma Krishnan (President R&D), Dr. Tien Nguyen (Exec Medical Director, Clinical Development), Dr. Peter Marinkovich (Stanford, outside expert), Stéphane Paquette",
+      "url": "https://stockanalysis.com/stocks/krys/transcripts/838932-study-result/",
+      "access": "full",
+      "words_read": 8973,
+      "note": "Read to operator's closing line. Slides and photos referenced on the call were not viewed."
+    }
+  ],
+  "snapshot": "Q3 2026 (reported Nov 2): Vyjuvek revenue $127.3M, +30% YoY (U.S. $95.3M, international $32M), diluted EPS $2.05, cash and investments above $1.2B; full-year non-GAAP R&D+SG&A guidance cut to $155-165M from $175-195M, a $400M two-year buyback authorized, and several readouts pushed into 2027. Stock reaction on Nov 2 is not verified: press reports conflict (from about -11% to +3%). Separately, per the Junta de Andalucia tender page (verified by the coordinator, not by me; https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=1019799), the Andalusian Health Service on Dec 18, 2026 awarded Krystal a 24-month Vyjuvek framework agreement capped at EUR 123.375M at EUR 24,675 per vial; no transcript mentions this award (the last event was Dec 16), though management did discuss Spain pricing and a 2027 launch.",
+  "strengths": [
+    {
+      "text": "Q3 Vyjuvek revenue $127.3M, +30% YoY from $97.8M; about $1.1B cumulative revenue since launch; diluted EPS $2.05 and net income $63.1M.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "International revenue reached $32M in Q3 (my arithmetic: 25% of total) from Germany, France and Japan; 20+ German centers have started patients, up about 15% from Q2.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Pricing negotiations concluded in Japan, Germany (effective Nov 1) and Italy; CEO says this gives much more clarity on global Vyjuvek revenue and removes the large German accrual uncertainty.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "U.S.: $95.3M Q3 revenue, 760+ reimbursement approvals, 80+ new prescribers added in the quarter, about 80% of patients self-administering at home; reimbursement-approval share north of 60%.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Balance sheet above $1.2B cash and investments with 94% gross margin; profitable for roughly three years, funding a $400M buyback (about $50M a quarter, roughly quarterly operating profit) without new financing.",
+      "src": [
+        "E1",
+        "E4"
+      ]
+    },
+    {
+      "text": "KB111 HALITE-1 (5 patients, 10 lesions, 12 weeks): all 10 lesions improved, 9/10 by 2+ points, 8/10 by 3+; no drug-related adverse events; ATP2C1 staining up in all 4 biopsy pairs.",
+      "src": [
+        "E5"
+      ]
+    },
+    {
+      "text": "KB113 Gorlin pilot (3 patients, 6 doses): 80%+ of assessed lesions regressed, over half by 50%+, including never-injected lesions; one biopsied injected tumor per patient showed complete histological clearance.",
+      "src": [
+        "E1",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "text": "Platform safety and CMC described as de-risked: three years of repeat skin dosing, two manufacturing facilities supplying global product, FDA platform technology designation for KB111, about 80% of assays shared across products.",
+      "src": [
+        "E4",
+        "E5"
+      ]
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Multiple readouts slipped to 2027: KB801 NK enrollment and top-line (earlier expected sooner), KB407 CF interim to H1/mid-2027, KB803 ocular DEB last visit February 2027.",
+      "src": [
+        "E1",
+        "E4"
+      ]
+    },
+    {
+      "text": "NK trial enrolling slower than planned: many screen failures under strict persistence criteria, competition from marketed OXERVATE in a placebo-controlled trial, and academic-site contracting delays over GMO biosafety.",
+      "src": [
+        "E1",
+        "E2",
+        "E4"
+      ]
+    },
+    {
+      "text": "U.S. compliance is 'definitely on its way down', now roughly 50-60% as healed patients pause; CEO says patients on drug at a given moment is hard to pinpoint.",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "U.S. new-patient adds are slowing: Jefferies analyst cited about 30 reimbursement approvals in Q3; CEO guides 30-45 a quarter and says reaching community patients now takes longer.",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "Net income fell to $63.1M from $79.4M a year earlier (my arithmetic: about -21%), which management attributes to non-recurring tax benefits in Q3 2025.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Gross margin slipped to 94% from 96% because Europe and Japan product does not yet use the optimized manufacturing process approved in the U.S.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Japan first-year uptake was held back by mandatory two-week prescription renewals and long travel to centers; France is still unpriced, operating under early access with accrued revenue.",
+      "src": [
+        "E1",
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "text": "Two patients withdrew from the registrational ocular DEB study (travel, unwilling to commit to weekly dosing); CF enrollment was delayed because null-mutation patients fell sick.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "upside": [
+    {
+      "text": "Ex-U.S. Vyjuvek could exceed U.S. sales: CEO expects rest-of-world to be bigger than the U.S. over two to three years, on a steady linear ramp rather than a front-loaded one.",
+      "src": [
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "text": "Spain and Italy launches in early 2027: Spain pricing decision was expected before year-end, with some patients already funded regionally; Germany's full commercial impact starts in 2027.",
+      "src": [
+        "E1",
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "text": "Japan compliance should rise now that the two-week prescription rule lapsed in November 2026 (one year post-launch); France pricing decision expected around mid-2027; UK/NICE talks and distributor markets under way.",
+      "src": [
+        "E1",
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "text": "KB803 ocular DEB top-line in Q2 2027 with BLA filing shortly after (CMC ready); ocular complications affect about half of recessive and 10-15% of dominant DEB patients.",
+      "src": [
+        "E1",
+        "E4"
+      ]
+    },
+    {
+      "text": "KB407 CF repeat-dose data with FEV1 around mid-2027; FDA Complex Innovative Trial Design program, possible external controls and non-FEV1 endpoints (LCI, CT); registrational start targeted in 2027.",
+      "src": [
+        "E1",
+        "E4"
+      ]
+    },
+    {
+      "text": "KB801 NK: once-daily drop versus OXERVATE six times daily; CEO expects first-line use; site count being raised 2-2.5x with Europe added, allowing simultaneous U.S. and EU filings.",
+      "src": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "text": "Rare-dermatology franchise: Hailey-Hailey (about 10,000 U.S. patients, likely underdiagnosed) and Gorlin (10,000+); registrational starts for both targeted in 2027, KB111 pivotal cost at most about $50M including CMC.",
+      "src": [
+        "E1",
+        "E4",
+        "E5"
+      ]
+    },
+    {
+      "text": "Capital return and operating leverage: $400M buyback over two years that the CEO hopes to continue beyond; CEO says shares are dislocated from intrinsic value; 2026 opex guidance was lowered.",
+      "src": [
+        "E1",
+        "E4"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "Further timeline slippage: NK guidance drifted from '2027' to enrollment complete 'towards the end of next year'; management refused to say how many NK patients are enrolled (RBC question).",
+      "src": [
+        "E1",
+        "E2",
+        "E4"
+      ]
+    },
+    {
+      "text": "KB803 ocular DEB readout risk: patient-reported endpoint in a small crossover study, two dropouts counted in ITT, reliance on natural-history data to handle carryover; analysts pressed on placebo behaviour.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "NK trial placebo and competitive risk: OXERVATE is approved and aggressively marketed, 60-70% of sites overlap with its trials, and management could not compare its persistence criteria with OXERVATE's.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "HALITE-1 is open-label, single-arm, five patients; scale validation not complete until Q1 2027 and FDA alignment still needed; week-16 durability data incomplete, effect expected to last only two to four weeks.",
+      "src": [
+        "E5"
+      ]
+    },
+    {
+      "text": "Analysts challenged the Hailey-Hailey data on seasonality (dosing started July-August), investigator-chosen lesions, and worsened patient-reported pain in armpit and groin lesions; pivotal likely needs longer treatment.",
+      "src": [
+        "E5"
+      ]
+    },
+    {
+      "text": "U.S. growth may flatten: CEO describes the U.S. launch as front-loaded then tapering, with falling compliance; a competing cell-therapy graft for a DEB subset is now on the market.",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "European pricing and timing uncertainty: France follows a 13-month negotiation (about six months in at Nov 2); CEO cautioned on Nov 17 that Italy/Spain talks were 'still ongoing and things can happen'.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "R&D spend will rise with three registrational starts in 2027; 2027 opex guidance deferred to the January JP Morgan conference. Citi asked whether underspending on R&D ($15M a quarter) is slowing trials.",
+      "src": [
+        "E1",
+        "E5"
+      ]
+    }
+  ],
+  "gaps": [
+    "No TV, podcast or print interviews with management were found in the window after searching by CEO and R&D head name; the company IR site (ir.krystalbio.com) returns 403 to curl, so the event list rests on StockAnalysis plus the Nov 10 conference press release as reported by finviz/search results (Jefferies Nov 17, Evercore Dec 1, Citi Dec 2) and the Dec 16 HALITE-1 call.",
+    "The October 2026 Gorlin (KB113) data release was before the window and appears to have had no call; it is covered only through management's descriptions in E1, E3 and E4.",
+    "Spain: management commented in every session but inconsistently. Nov 2: pricing decision expected before year-end, some patients already on exceptional regional funding. Nov 17: 'close on pricing', talks ongoing. Dec 2 (Citi): CEO said pricing was 'finalized' with Italy and Spain. No transcript mentions Andalusia or the Dec 18 framework award; I did not open the tender page myself.",
+    "My arithmetic on the Andalusian award as supplied: EUR 123.375M / EUR 24,675 = 5,000 vials over 24 months, about EUR 61.7M a year if fully drawn, versus $32M of total international revenue in Q3. A framework cap is a ceiling, not committed volume.",
+    "France timing conflict: E1 says a 13-month negotiation with six months elapsed; E2 says 18 months from EMA approval with a decision due mid-2027. Both point to roughly mid-2027.",
+    "CF (KB407) conflict: E1 says three patients dosing and three more to be enrolled by year-end, interim data H1 2027; E4 says enrollment complete and data mid-year (transcript garbles the year as '2026').",
+    "KB707 lung cancer conflict: E1 says 70 patients dosed by mid-2027; E4 says enrollment finishes end of 2027.",
+    "Smaller inconsistencies: NK U.S. sites 22 (prepared remarks) vs 21 (Q&A); Hailey-Hailey natural-history enrollment 'over 70' (E3) vs 'over 50' (E4); scale built with six experts vs five (both in E5); KB803 data 'shortly after February' / H1 2027 (E1) vs Q2 2027 (E4).",
+    "Stock reaction to Q3 is unverified: search results cite conflicting moves (TIKR about -11%, finviz -3.7% pre-market, Simply Wall St +3.1%). StockAnalysis showed KRYS at $353.01 on Dec 24, 2026.",
+    "All transcripts are Quartr machine transcripts via StockAnalysis with some garbling and unnamed speakers; no second source was needed to resolve any figure used above. No 2027 revenue guidance was given in any session."
+  ]
+}

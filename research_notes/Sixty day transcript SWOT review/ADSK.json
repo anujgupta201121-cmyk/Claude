@@ -1,0 +1,299 @@
+{
+  "ticker": "ADSK",
+  "company": "Autodesk, Inc.",
+  "identity_note": "Autodesk (NASDAQ: ADSK), design/make/operate software (AutoCAD, Revit, Fusion, Forma, MaintainX); CEO Andrew Anagnost, CFO Janesh Moorjani; fiscal year ends January 31.",
+  "events": [
+    {
+      "id": "E1",
+      "date": "2026-11-24",
+      "event": "Q3 FY2027 earnings call",
+      "speakers": "Andrew Anagnost (CEO), Janesh Moorjani (CFO), Simon Mays-Smith (VP IR)",
+      "url": "https://stockanalysis.com/stocks/adsk/transcripts/740066-q3-2027/",
+      "access": "full",
+      "words_read": 10420,
+      "note": "StockAnalysis/Quartr text, read through operator's closing line; 14 analysts in Q&A."
+    },
+    {
+      "id": "E2",
+      "date": "2026-11-25",
+      "event": "CNBC 'Squawk on the Street' interview (about 3:55 video)",
+      "speakers": "Andrew Anagnost (CEO)",
+      "url": "https://www.cnbc.com/video/2026/11/25/autodesk-ceo-andrew-anagnost-weighs-in-on-company-earnings-ai-productivity-impacts.html",
+      "access": "not_accessible",
+      "words_read": 0,
+      "note": "Video only, no transcript. Tried: curl (Akamai 403 Access Denied), Playwright chromium (same Access Denied), YouTube search for the clip title (not posted), web.archive.org (no copy returned). Only the one-line teaser seen via search; nothing from it used."
+    },
+    {
+      "id": "E3",
+      "date": "2026-12-01",
+      "event": "UBS Global Technology and AI Conference fireside",
+      "speakers": "Janesh Moorjani (CFO), Steve Hooper (SVP Operations); host Taylor McGinnis (UBS)",
+      "url": "https://stockanalysis.com/stocks/adsk/transcripts/812427-30th-annual-ubs-global-technology-and-ai-conference/",
+      "access": "full",
+      "words_read": 5771,
+      "note": "Read to the host's close."
+    },
+    {
+      "id": "E4",
+      "date": "2026-12-09",
+      "event": "Barclays Global Technology Conference fireside",
+      "speakers": "Mike Haley (SVP Research), Simon Mays-Smith (VP IR); host Saket Kalia (Barclays)",
+      "url": "https://stockanalysis.com/stocks/adsk/transcripts/812487-barclays-24th-annual-global-technology-conference/",
+      "access": "full",
+      "words_read": 6554,
+      "note": "Read to the host's close. No CEO or CFO on stage."
+    },
+    {
+      "id": "E5",
+      "date": "2026-11-24",
+      "event": "Q3 FY2027 earnings press release (document, not a transcript)",
+      "speakers": "n/a",
+      "url": "https://finviz.com/news/427039/autodesk-inc-announces-fiscal-2027-third-quarter-results",
+      "access": "partial",
+      "words_read": 1500,
+      "note": "Read highlights, revenue by region/product, RPO header and guidance tables only (about a third of 4,833 words); used to confirm figures."
+    }
+  ],
+  "snapshot": "Q3 FY2027 (quarter ended Oct 31, 2026): revenue $2.16B, +17% reported / +14% constant currency; billings +12%; non-GAAP operating margin 39%; FCF $505M; non-GAAP EPS $3.20, all above guidance. FY27 guide raised at midpoint to billings $8.60-8.65B, revenue $8.36-8.375B, non-GAAP margin 39.2-39.3%; FCF held at $2.725-2.75B. Stock closed $255.70 on Nov 24, fell 3.5% to $246.79 on Nov 25, and closed $218.67 on Dec 24 (about -14.5% since the print, my arithmetic from StockAnalysis price history).",
+  "strengths": [
+    {
+      "text": "Q3 revenue $2.16B grew 17% reported, 14% constant currency; revenue and EPS above the high end of guidance; company signed its largest-ever enterprise business agreement in the quarter.",
+      "src": [
+        "E1",
+        "E5"
+      ]
+    },
+    {
+      "text": "AEC revenue $1,097M grew 19% (17% constant currency); construction growing above 20% per Barclays host, confirmed by IR; strength also called out in emerging markets.",
+      "src": [
+        "E1",
+        "E4",
+        "E5"
+      ]
+    },
+    {
+      "text": "Renewal rates are higher than last year and better than management expected after automating renewals; all Q3 EBA renewals expected to close did close, with 'pretty healthy' upsell.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "MaintainX delivered almost $33M revenue in its first quarter inside Autodesk, modestly above plan; two Q3 MaintainX deals with European AEC EBA customers.",
+      "src": [
+        "E1",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "text": "Non-GAAP operating margin 39%, up about 1 point despite MaintainX dilution; stock comp falling to about 9% of revenue in FY27 from about 11% in FY26.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Buyback raised to $1.5B for FY27 (from $1.4B in FY26), $350M repurchased in Q3; above the 50%-of-FCF return target (about 55% of FCF guide midpoint, my arithmetic).",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "Fusion had 'strong growth' with competitive displacements (John Zink, 300+ users, replaced a rival PLM); Americas and APAC new-business productivity rising after the sales reorganisation.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "New transaction model transition is complete: no billings impact this year beyond Q1 and Q3/Q4 revenue 'completely clean', so reported growth is now underlying.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Western Europe sales productivity is still not back to normal after the reorganisation (delayed by consultation rules); EMEA revenue grew only 11% constant currency versus Americas 18%.",
+      "src": [
+        "E1",
+        "E3",
+        "E5"
+      ]
+    },
+    {
+      "text": "Implied Q4 billings growth is only mid-to-high single digits (CFO's words) against last year's record cohort; implied normalised Q4 revenue growth about 10% versus about 12% in Q3 (KeyBanc analyst's maths, not disputed).",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "FCF guidance was not raised ($2.725-2.75B) despite the beat; Jefferies noted it implies Q4 FCF down year on year. MaintainX operating and financing costs are the stated cause.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "AutoCAD/AutoCAD LT grew 9% and Manufacturing 10% in constant currency, both below the 14% company rate; UBS host flagged the moderation. CFO blamed Europe mix and collection/EBA upsell.",
+      "src": [
+        "E3",
+        "E5"
+      ]
+    },
+    {
+      "text": "RPO and current RPO growth are being held down by the cut in multi-year discounts and wind-down of multi-year Maintenance renewals, expected to weigh 'for some time'.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Stronger US dollar is a new headwind: billings are unhedged, and the $29M underlying billings raise was partly offset by FX; GAAP margin flat year on year at 26% on MaintainX.",
+      "src": [
+        "E1",
+        "E4"
+      ]
+    },
+    {
+      "text": "AI is not yet a separate revenue line: agentic/headless automation is not being charged for yet, and consumption (Flex tokens) is only about 1.5-2% of revenue.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "Media and entertainment, 'completely blown up' by AI per the research head, is small and now folded into 'Other products' with operations, so it is no longer separately visible.",
+      "src": [
+        "E4",
+        "E5"
+      ]
+    }
+  ],
+  "upside": [
+    {
+      "text": "Guidance embeds 'prudence' on the largest-ever EBA renewal cohort, due mostly December-January, and on Western Europe; clean execution in Q4 would lift FY27 and the FY28 starting base.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "MaintainX guide left at $60M for FY27 after a $33M first quarter; FY28 plan extends it into EBAs, AEC and Europe/APAC with named-account teams merging. Operations TAM cited as above $70B.",
+      "src": [
+        "E1",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "text": "Consumption pricing: new four-tier Fusion packaging (launched November 2026, base tier $680/year) bundles AI tokens with paid Flex-pack top-ups; CEO says this model will spread to other products once proven.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "Monetising automation: a global engineering customer cut Revit drawing time over 90% in test (at least 50% net); Autodesk intends to charge for API/agent usage, building 'over time'.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Standalone Autodesk Assistant app due in 2027 targets the roughly 10 data consumers around each designer who do not buy Revit/AutoCAD today; 'machine seats' could carry more value than human seats.",
+      "src": [
+        "E4"
+      ]
+    },
+    {
+      "text": "Margin path: FY28 non-GAAP margin to improve 'modestly' from 39.2-39.3% even with a full year of MaintainX, and 41% in FY29 reaffirmed; about 300 staff on AI within existing spend.",
+      "src": [
+        "E1",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "text": "Sales productivity normalisation in Western Europe and at partners (who lag internal teams) would add new and expansion business; improvement reported every quarter since the reorganisation began.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Further tuck-in acquisitions around operations and continued return of at least 50% of FCF; small desktop AI models (within about a year) would lower inference cost.",
+      "src": [
+        "E1",
+        "E3",
+        "E4"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "FY28 growth headwinds named by management: loss of the roughly 1.5-point new-transaction-model revenue tailwind (a headwind in Q1-Q2 FY28), sales-reorg billings softness flowing into ratable revenue, and FX.",
+      "src": [
+        "E1",
+        "E4"
+      ]
+    },
+    {
+      "text": "CFO declined four times to frame FY28 billings or revenue; UBS host said investors took 'mixed interpretations'. FY27 began at 9-10% normalised growth (Citi's framing); a similar start would be a deceleration.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "FY28 cash flow: two more quarters of MaintainX margin and financing dilution, and US federal cash taxes resume as One Big Beautiful Bill benefits fade (none paid in FY27); no FCF guide given.",
+      "src": [
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "text": "Frontier AI labs moving into technical design software (Stifel, Barclays, UBS all asked); UBS raised disruption of low-end AutoCAD work and AI-native simulation rivals PhysicsX, World Labs and Project Prometheus.",
+      "src": [
+        "E1",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "text": "If AI makes each user far more productive, seat demand could shrink before usage pricing scales; CFO says consumption will take 'many years' to move the model and customers buy it conservatively.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "Macro and rates: UBS host flagged rising-rate sensitivity in construction and manufacturing. Guidance assumes a stable macro; CFO said 'no impact yet' but 'not completely immune'.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "Q4 concentration: results hinge on closing a very sizable EBA cohort in December-January; a slip would hit billings, upfront revenue and the FY28 base.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "Pricing power question: Griffin asked about price realisation two years into the new transaction model and the CFO gave no figure, saying price was 'a lesser factor'; Fusion migrants got two-year price protection.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "gaps": [
+    "CNBC Squawk on the Street interview with Anagnost (Nov 25, 2026) could not be read: video only and CNBC returned Access Denied to curl and Playwright; no transcript or write-up found.",
+    "Only two investor conferences were announced for the window (UBS Dec 1, Barclays Dec 9, per the Nov 25 press release). No Wells Fargo or Nasdaq London session was found for 2026; the task's examples appear not to apply.",
+    "Autodesk University 2026 was September 14-17 and Goldman/Citi conferences were September 9, all before the window; not read. The Q2 call (Aug 27) was also not needed because the latest earnings call is inside the window.",
+    "No activist, governance or new restructuring discussion occurred in any transcript read. Restructuring appeared only as a FY27 cash outflow roughly offset by the tax benefit. Media and entertainment demand was not discussed beyond one remark.",
+    "The investor relations site (investors.autodesk.com) blocks automated access, so the slide deck and Excel financials were not read; segment figures come from the press release as carried by Finviz.",
+    "MaintainX FY27 revenue figure of $60M is the analyst's (Baird) statement, which the CFO accepted but did not restate; billings contribution not disclosed.",
+    "Construction growth 'in excess of 20%' is the Barclays host's characterisation, answered 'Correct' by IR; no exact figure given.",
+    "Stock prices are from StockAnalysis price history; the percentage moves are my arithmetic. The cause of the December decline was not established from any transcript."
+  ]
+}

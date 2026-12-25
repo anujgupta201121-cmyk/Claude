@@ -1,0 +1,245 @@
+{
+  "ticker": "RHI",
+  "company": "Robert Half Inc.",
+  "identity_note": "NYSE: RHI, specialized talent solutions (contract and permanent placement) plus Protiviti consulting; CEO M. Keith Waddell, CFO Michael C. Buckley (both confirmed on the Q3 call).",
+  "events": [
+    {
+      "id": "E1",
+      "date": "2026-10-22",
+      "event": "Q3 2026 earnings call",
+      "speakers": "M. Keith Waddell (CEO), Michael C. Buckley (CFO)",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/22/robert-half-rhi-q3-2026-earnings-call-transcript/",
+      "access": "full",
+      "words_read": 6692,
+      "note": "pre-window. Motley Fool transcript read start to finish (prepared remarks and all 11 analyst Q&A turns to operator close). StockAnalysis and Equibles copies downloaded but not needed."
+    },
+    {
+      "id": "E2",
+      "date": "2026-11-13",
+      "event": "Q3 2026 investor presentation (slide deck posted for the J.P. Morgan conference; a document, not spoken remarks)",
+      "speakers": "Deck under name of M. Keith Waddell (CEO)",
+      "url": "https://www.roberthalf.com/content/dam/roberthalf/documents/us/en/non-indexed/investor-center/events-and-presentations/Robert%20Half%20Investor%20Presentation%20-%20Q3%202026%20%20.pdf",
+      "access": "full",
+      "words_read": 4689,
+      "note": "35-slide PDF converted with pdftotext and read in full. Several charts are images whose values did not extract."
+    },
+    {
+      "id": "E3",
+      "date": "2026-11-17",
+      "event": "J.P. Morgan Ultimate Services Investor Conference fireside chat",
+      "speakers": "M. Keith Waddell (CEO)",
+      "url": "https://finviz.com/news/414703/robert-half-to-participate-in-the-jp-morgan-ultimate-services-investor-conference",
+      "access": "not_accessible",
+      "words_read": 0,
+      "note": "Only the Nov 3 announcement exists publicly. Tried: StockAnalysis transcript list (earnings calls only); company IR events-and-presentations and events-calendar pages (no webcast link or transcript, deck only); Investing.com search and news pages via Playwright (blank page, blocked); Seeking Alpha transcript list via Playwright (bot wall); Quartr company page (not listed); SEC EDGAR filings since Oct 1 (no 8-K for it); five web searches for transcript or write-up (none; no Staffing Industry Analysts recap found)."
+    },
+    {
+      "id": "E4",
+      "date": "2026-12-22",
+      "event": "NYSE Live TV interview (published on Yahoo Finance) on the Dec 16 job-search survey",
+      "speakers": "Dawn Fay (Operational President), interviewed by Ashley Mastronardi",
+      "url": "https://finance.yahoo.com/video/robert-half-38-professionals-look-161953725.html",
+      "access": "full",
+      "words_read": 805,
+      "note": "Full video transcript on the Yahoo page, read to the end. Labor-market commentary only; no financial or guidance content."
+    }
+  ],
+  "snapshot": "Q3 2026 (reported Oct 22): revenue $1.359B, roughly flat adjusted; EPS $0.49 vs $0.43 (+14%), the first year-over-year EPS increase since 2022; talent solutions +2% adjusted, Protiviti -3%. Q4 guide: revenue midpoint $1.335B (+3% adjusted), EPS $0.36-$0.46 (midpoint $0.41, +30%). Staffing Industry Analysts reported shares up 20.7% to $45.49 intraday Oct 23; no management commentary after Oct 22 could be read.",
+  "strengths": [
+    {
+      "text": "Talent solutions returned to adjusted growth for the first time since 2022: +2% in Q3, with contract +1%, permanent placement +6% and US talent solutions $670M, +3%.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Q3 EPS $0.49 vs $0.43 a year ago (+14%), above the guidance midpoint; adjusted operating income $73M, 5.3% of revenue vs 4.5%.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Contract bill rates rose 3.6% year over year (2.3% in Q2); contract gross margin 39.3% vs 38.9%, half from conversions and half from wider spreads, per Waddell.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Protiviti beat internal forecast in every major solution area; technology consulting posted record quarterly revenue; adjusted gross margin 24.1% vs 23.0% after last quarter's cost actions.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Talent solutions adjusted operating income $36M (4.0% of revenue) vs $24M (2.8%); nine-month permanent placement margin 8.6% vs 5.8%, contract 2.2% vs 1.8%.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Zero debt, $321M cash and $2.8B total assets at Sept 30, 2026; Q3 return on invested capital 17% (deck shows 16.5%).",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Post-quarter trend held: contract revenue +2% in first two weeks of October (September +1%); permanent placement +5% in first three weeks of October.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Protiviti revenue fell 3% adjusted to $483M, with US Protiviti down 5%; nine-month Protiviti adjusted operating margin slipped to 4.3% from 5.3%.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Contract volumes are still down year over year ('increasingly less down', Waddell); the 1% contract growth came from bill rates, not hours, as Goldman's analyst probed.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Non-US talent solutions revenue $206M, down 1% adjusted; total enterprise revenue only flat on an adjusted basis.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Nine-month operating cash flow fell to $63M from $137M (receivables build), against $180M of dividends and $46.9M capex; the dividend is not covered by year-to-date cash flow (my arithmetic).",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "Share repurchases shown as $0 year to date in the deck; all $180M returned in 2026 was dividends, versus 61% buybacks over five years.",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "Margins remain far below history: contract nine-month margin 2.2% against 8.3-10.2% in 2012-2019; Protiviti 4.3% against a 16.5% peak in 2021 (years inferred from chart order).",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "Protiviti SG&A rose to 16.4% of revenue from 15.5%; adjusted enterprise SG&A 33.8% vs 33.5%.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "upside": [
+    {
+      "text": "AML remediation surge: Treasury regulators fined several large banks in the prior 90 days; Waddell called it the biggest change driving Protiviti back to growth in Q4, with 'multiple quarter legs'.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "AML work is contractor-heavy and margin accretive, sourcing contractors through talent solutions; Protiviti serves over 80% of the largest global financial institutions.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Operating leverage: Q4 midpoint EPS up 30% on 3% revenue growth; Waddell 'pretty bullish about margin possibilities' and said 'with some luck' more; $11M per quarter payroll savings.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Protiviti's stated plan remains double-digit operating margins versus 7.7% in Q3; long-term growth view mid-single to low-double digits, talent solutions mid-single digits.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "AI-generated applications raise the value of vetting: Waddell called validated talent an 'increasingly important competitive advantage'; Fay said AI lengthens hiring and 91% find job searching difficult.",
+      "src": [
+        "E1",
+        "E4"
+      ]
+    },
+    {
+      "text": "Permanent placement tailwind: Waddell sees perm outgrowing on easier comps and 4.2% unemployment; Dec 16 survey finds 38% of professionals plan a job search in first half 2027.",
+      "src": [
+        "E1",
+        "E4"
+      ]
+    },
+    {
+      "text": "SMB clients are 'starting to catch up' to enterprise; no cyclical 'clearing event' has occurred yet, so a broad-based upcycle would be additive to today's steady rise.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "Recovery is still selective: Barclays asked if demand had broadened; Waddell said it is 'primarily areas they cannot defer', with inflation and geopolitical concerns weighing.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Q1 2027 seasonal step-down: consolidated operating margin typically 1-2 points below Q4, Protiviti margin down mid-single-digit points, and tax rate guided to 36-40%.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Management declined to quantify the Q1 EPS impact when Truist asked; Waddell noted the Q1 tax rate was over 50% last year and 20% the year before.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Q4 guide is wide (EPS $0.36-$0.46; talent solutions margin 2-4%) and depends on holiday timing, especially for permanent placement; Waddell offered no specific swing factor.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Protiviti's rebound leans on regulator-driven AML projects whose duration 'depends on the client'; BMO asked whether they roll off in Q1; internal audit gets no benefit.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Macro shock: Baird cited fuel prices, interest rates and geopolitics; Waddell's resilience case rests on low unemployment and skills scarcity, untested in a downturn.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "AI spend has not yet produced organizational savings: Waddell said translating individual to organizational productivity has 'a lot of slip between cup and lip'; Jefferies asked about headcount, no figure given.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Information gap: the only investor event in the window, the Nov 17 J.P. Morgan fireside, has no public transcript, so there is no readable update on Q4 trends after Oct 22.",
+      "src": [
+        "E3"
+      ]
+    }
+  ],
+  "gaps": [
+    "J.P. Morgan Ultimate Services Investor Conference fireside (Nov 17, 2026, Waddell): no transcript, webcast replay or write-up found anywhere; nothing said there is reflected here.",
+    "All quantitative findings therefore date from the Oct 22 call (four days before the window) and the Nov 13 deck; the only spoken in-window event read is a four-minute labor-market TV interview with no financial content.",
+    "Q4 revenue guidance: the call transcript says $1.285B to $1.39B, but the stated $1.335B midpoint implies a $1.385B top end (my arithmetic); SIA rounds to $1.29B-$1.39B.",
+    "Stock reaction conflict: SIA reports +20.7% to $45.49 intraday Oct 23; a Zacks headline (article not read) says the stock gained 11.3%. Not verified against price data.",
+    "Buybacks: the deck shows $0 year-to-date repurchases; earlier notes cite $6.8M from the 8-K cash flow statement, which I did not re-read. Likely tax-withholding repurchases, unverified.",
+    "Deck charts for revenue history and growth rates are images; only the margin, cash flow and capital return figures extracted as text. Operating cash flow of $63M and $137M are read from chart labels.",
+    "Other Dawn Fay NYSE Live interviews exist but fall outside the window (Oct 8, 2026 on the 2027 Salary Guide; an earlier one on AI-generated resumes); both read, not used. No CNBC, Bloomberg or SIA interview with Waddell or Buckley was found in the window.",
+    "Protiviti CEO change (Cory Gunderson succeeding Joe Tarantino on Jan 1, 2027) appeared only in search results; it was not discussed on the Q3 call and no in-window interview with either was found."
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "ticker": "GDYN",
+  "company": "Grid Dynamics Holdings, Inc.",
+  "identity_note": "Nasdaq-listed AI and digital engineering services firm based in San Ramon, California; CEO Leonard Livschitz, CFO Anil Doradla (CTO Eugene Steinberg also spoke on the Q3 call).",
+  "events": [
+    {"id": "E1", "date": "2026-10-29", "event": "Q3 2026 earnings call", "speakers": "Leonard Livschitz (CEO), Eugene Steinberg (CTO), Anil Doradla (CFO); analysts from William Blair, JPMorgan, TD Securities, Needham, Jefferies", "url": "https://stockanalysis.com/stocks/gdyn/transcripts/720215-q3-2026/", "access": "full", "words_read": 8600, "note": "In window. Quartr-sourced text via StockAnalysis; read from the opening through the operator's close of Q&A and the CEO's closing remarks. Word count excludes page navigation."},
+    {"id": "E2", "date": "2026-12-22", "event": "2026 annual meeting of stockholders (virtual)", "speakers": "Lloyd Carney (Chairman), Leonard Livschitz (CEO), Anil Doradla (CFO)", "url": "https://stockanalysis.com/stocks/gdyn/transcripts/844276-agm-2026/", "access": "full", "words_read": 1250, "note": "Procedural only: three Class I directors elected (Livschitz, Marina Levinson, Shuo Zhang), Grant Thornton ratified, say-on-pay approved. No business commentary; no stockholder questions were taken ('no relevant questions received')."}
+  ],
+  "snapshot": "Q3 2026 revenue was a record $114.3M (+9.7% YoY, +5.7% QoQ), above the $112-114M guide; non-GAAP EBITDA was a record $22.9M (20% of revenue) against a $16.5-17.5M guide. Q4 guidance is revenue of $113.5-115.5M and non-GAAP EBITDA of $20-22M; management expects 'healthy double-digit growth' in 2027 but gave no figure. Stock reaction to the print was not verified; StockAnalysis showed a $15.37 close on Dec 24, 2026.",
+  "strengths": [
+    {"text": "Record Q3 revenue of $114.3M, +9.7% YoY and +5.7% QoQ, above the top of the $112-114M guidance range.", "src": ["E1"]},
+    {"text": "Non-GAAP EBITDA of $22.9M, 20% of revenue, versus $14.7M (13.6%) in Q2 and $12.7M (12.2%) a year ago; beat the $16.5-17.5M guide by more than $5M.", "src": ["E1"]},
+    {"text": "AI revenue grew 45% YoY, the third straight quarter above 45%, and is 'approaching 32%' of total revenue; exploratory AI projects are converting to multi-quarter production programs.", "src": ["E1"]},
+    {"text": "Non-GAAP gross margin 40.6%, up about 370 bps QoQ (36.9%) and from 33.8% a year ago, on better utilisation, non-billable efficiencies and working time.", "src": ["E1"]},
+    {"text": "Revenue decoupled from headcount: revenue +9.7% YoY while headcount fell 8.3% to 4,559 (from 4,971); annualised revenue per employee passed $100,000 for the first time.", "src": ["E1"]},
+    {"text": "TMT, the largest vertical at 32.3% of revenue, grew 29.3% YoY and 7.6% QoQ; retail (27.2%) grew 13.3% YoY and 8.5% QoQ; top-10 customers grew 8.6% QoQ.", "src": ["E1"]},
+    {"text": "Cash of $304.3M at Sept 30, 2026 (up from $298.4M); $37.5M of the $50M buyback used for about 5.5M shares, including $6.7M (0.9M shares) in Q3.", "src": ["E1"]},
+    {"text": "Sysco named Grid Dynamics Partner of the Year; CEO said the account reached that scale in about two years, built around a hyperscaler partnership, and is served globally.", "src": ["E1"]}
+  ],
+  "weaknesses": [
+    {"text": "Customer concentration rose: top five customers were 45.4% of revenue and top ten 63.3%, versus 40.1% and 58.3% a year earlier.", "src": ["E1"]},
+    {"text": "Q4 revenue guide of $113.5-115.5M is roughly flat on Q3's $114.3M at the midpoint (+0.2%, my arithmetic), after 5.7% sequential growth in Q3.", "src": ["E1"]},
+    {"text": "Q4 EBITDA guide of $20-22M implies about 18.3% margin at the midpoints (my arithmetic), a step down from Q3's 20%; CFO acknowledged Q3 had a working-time benefit and compounding effects.", "src": ["E1"]},
+    {"text": "Full-year 2026 growth is below double digits: CEO framed 2027 as a 'revert' to double-digit growth; Q2 revenue grew 7% and Q3 9.7% YoY.", "src": ["E1"]},
+    {"text": "Finance (22.5% of revenue) grew only 3.9% QoQ, the slowest of the named verticals, and no YoY figure was given for finance or CPG/manufacturing (10.9%, +5.8% QoQ).", "src": ["E1"]},
+    {"text": "Healthcare and pharma is just 1.8% of revenue and 'other' 5.3%; physical AI and robotics are still pre-scale, with the first humanoid deployment only 'on track for delivery'.", "src": ["E1"]},
+    {"text": "GAAP profitability remains thin: Q3 GAAP net income of $6.2M, or $0.08 per diluted share, versus $0.18 non-GAAP.", "src": ["E1"]}
+  ],
+  "upside": [
+    {"text": "Management expects a return to 'healthy double-digit' revenue growth in 2027, sustained in following years; CEO said this is achievable from existing top 10-20 clients without major new logos.", "src": ["E1"]},
+    {"text": "AI mix shift: as AI revenue moves from about 32% toward and past 40% of the total, management says overall growth will increasingly track the AI practice's growth rate (45% in Q3).", "src": ["E1"]},
+    {"text": "Margins called a structural 'new norm': the 300 bps Q4-over-Q4 expansion target was hit a quarter early, driven by AI mix, higher billing rates, location strategy and OpEx discipline.", "src": ["E1"]},
+    {"text": "Larger M&A in 2027: CEO said 'we are ready to acquire larger companies', backed by $304.3M of cash; CFO confirmed a board mandate to scale.", "src": ["E1"]},
+    {"text": "Fixed-price, AI-native 'software factory' delivery on GAIN platforms (Rosetta, Allium): a food distributor solution shipped in half the planned time with 40% fewer engineers, monetising IP alongside headcount.", "src": ["E1"]},
+    {"text": "Vendor consolidation at large clients is adding wallet share; CFO said Grid is 'not even a rounding error' in top-10 clients' spend and that small size is now a selling point.", "src": ["E1"]},
+    {"text": "Longer contracts and partner-led pipeline: deals now extend beyond a year, and hyperscaler and NVIDIA co-sell brings clients Grid could not previously reach; three robotics partners added in Q3.", "src": ["E1"]},
+    {"text": "New catalysts: business process consulting practice launched Oct 27, 2026; capital markets teams expanding in the US, UK and India; Analyst and Investor Day set for March 24, 2027.", "src": ["E1"]}
+  ],
+  "risks": [
+    {"text": "Margin durability was the main analyst challenge (Jefferies, Needham): CFO declined to give a 2027 margin run-rate, flagged Q1 as the seasonally lowest quarter, and said investments must be balanced.", "src": ["E1"]},
+    {"text": "Rising dependence on a few clients: top five at 45.4% of revenue; CEO acknowledged there have been years of fluctuation at top clients 'and it may happen in the future as well'.", "src": ["E1"]},
+    {"text": "2027 double-digit growth is a statement of intent, not guidance: CEO said it is 'too soon to guide', and analysts were told to wait for more colour.", "src": ["E1"]},
+    {"text": "Fixed-price mix raises delivery risk: CTO conceded every fixed-price project starts 'half understood and half specified', and Grid bids aggressive timelines with smaller teams.", "src": ["E1"]},
+    {"text": "Larger acquisitions carry execution and capital risk: CFO would not state minimum cash, leverage tolerance or deal size, and noted 'many close calls' on past deals.", "src": ["E1"]},
+    {"text": "Headcount will need to rise again as revenue grows, and investment in robotics, physical AI, cybersecurity and training continues, limiting further margin gains; utilisation is already in the 80s with no change expected.", "src": ["E1"]},
+    {"text": "Change-management risk, raised by JPMorgan: the factory model needs thousands of engineers to adopt new delivery methods, with more costly onshore architects required for fixed-price scoping.", "src": ["E1"]},
+    {"text": "Client AI budget scrutiny: CEO said boards are 'a bit worried' about token and AI spend and that some companies are 'very much overextended'; new verticals may not yield revenue for three to six months.", "src": ["E1"]}
+  ],
+  "gaps": [
+    "Only one substantive management event exists in the window (Q3 call, Oct 29). The Dec 22 annual meeting was procedural with no Q&A. Searches of the company IR page, press-release list and the web found no investor-conference session and no CEO or CFO interview between Oct 26 and Dec 25, 2026; I cannot rule out an unannounced or unwebcast broker conference.",
+    "AI revenue share: the call says 'approaching 32%' of revenue; a search snippet of the press release says 31%. I did not open the press release itself.",
+    "A search snippet attributed to a TipRanks summary mentions 'declining retail revenue'; the transcript states retail grew 13.3% YoY and 8.5% QoQ. The transcript figure is used.",
+    "Management did not disclose: finance and CPG/manufacturing YoY growth, the dollar value of AI revenue, exact utilisation (only 'an eight handle'), the billable versus non-billable split of the headcount cut ('pretty much all non-engineering'), pricing or bill-rate figures, or any 2027 numbers.",
+    "No explicit discussion of client-side pricing pressure from AI productivity; management's framing was the reverse (higher billing rates, premium for codified IP). No analyst pressed on price deflation.",
+    "Stock reaction to the Q3 print was not verified from a price source. A search snippet of a third-party article said shares had rallied before the print and flagged a flat Q4 guide; not read in full.",
+    "Beijing Teamsun's roughly 20% stake appears on the IR page but was not discussed in either event.",
+    "Hyperscaler partners were not named on the call beyond NVIDIA, Google DeepMind MuJoCo and 'a major hyperscaler' at Sysco; an AWS Partner Award press release dated Dec 2, 2026 was seen in the IR list but not read."
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "ticker": "AMTM",
+  "company": "Amentum Holdings, Inc.",
+  "identity_note": "NYSE: AMTM, government engineering/technology services contractor (merged with Jacobs' federal units in 2024); CEO John Heller, CFO Travis Johnson, COO Steve Arnette; fiscal year ended Oct 2, 2026.",
+  "events": [
+    {
+      "id": "E1",
+      "date": "2026-11-24",
+      "event": "Fiscal Q4 / FY2026 earnings call",
+      "speakers": "John Heller (CEO), Travis Johnson (CFO), Steve Arnette (COO, Q&A), Joe DeNardi (SVP IR)",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/11/24/amentum-amtm-q4-2026-earnings-call-transcript/",
+      "access": "full",
+      "words_read": 7822,
+      "note": "Motley Fool copy read start to finish, through operator's closing line (7,822 words of call text; 8,873 including Fool's summary header). StockAnalysis copy (https://stockanalysis.com/stocks/amtm/transcripts/706405-q4-2026/) also downloaded and reaches the same closing line; not separately read."
+    },
+    {
+      "id": "E2",
+      "date": "2026-11-27",
+      "event": "Motley Fool article on the week's stock move (not a management event)",
+      "speakers": "none (Scott Levine, author)",
+      "url": "https://www.fool.com/coverage/market-movers/2026/11/27/why-amentum-holdings-stock-surged-this-week/",
+      "access": "full",
+      "words_read": 600,
+      "note": "Third-party article, read in full; used only for stock reaction and consensus figures. Word count approximate."
+    },
+    {
+      "id": "E3",
+      "date": "2026-12-01",
+      "event": "Washington Technology contract coverage: ICBM task order win (Dec 1), BAE protest (Dec 10), NORAD/Leidos protest (Nov and Dec 21)",
+      "speakers": "none (no management quotes; reporters Ross Wilkers, Nick Wakeman)",
+      "url": "https://www.washingtontechnology.com/contracts/2026/12/bae-fights-loss-nuclear-missile-support-work-amentum/417707/",
+      "access": "full",
+      "words_read": 900,
+      "note": "Four short news articles read in full (others: /contracts/2026/12/amentum-wins-52b-nuclear-missile-engineering-task-order/417477/, /contracts/2026/12/amentum-leidos-continue-battle-600m-norad-contract/417931/, /contracts/2026/11/leidos-challenges-572m-norad-contract-went-amentum/416966/). Not interviews; word count approximate."
+    },
+    {
+      "id": "E4",
+      "date": "2026-12",
+      "event": "December investor conferences (Baird, UBS, Goldman, Citi) / CEO podcast or media interview",
+      "speakers": "n/a",
+      "url": "https://ir.amentum.com/events-and-presentations/default.aspx",
+      "access": "not_accessible",
+      "words_read": 0,
+      "note": "No such event appears to exist. The IR site's own event feed lists only five 2026 events (four earnings calls and Raymond James, Mar 4); IR press-release feed for Oct 26-Dec 25 has no conference notices; StockAnalysis lists no conference session after Mar 4, 2026; four web searches found no Heller/Johnson interview or podcast in the window (latest found: WT 360 podcast, Nov 2025). GovConWire search returned HTTP 403 (recorded as refused, not retried)."
+    }
+  ],
+  "snapshot": "FY26 (ended Oct 2): revenue $13.8B (+1% normalized), adjusted EBITDA $1.13B at 8.2% margin (+50 bps), adjusted EPS $2.51 (+13%), free cash flow $583M (+13%), net leverage 2.7x, backlog $48.3B. FY27 guide: revenue $13.8-14.05B (+1% midpoint; +4% ex-NASA insourcing), adjusted EBITDA $1.135-1.175B, adjusted EPS $2.50-2.70, FCF above $600M; first-ever $500M buyback. Per Motley Fool (S&P Global data), shares rose 22.2% from the Nov 20 close to $24.86 on Nov 25.",
+  "strengths": [
+    {
+      "text": "FY26 adjusted EBITDA margin rose 50 bps to 8.2% ($1.13B), 'well ahead of our original expectations', on mix shift, more fixed-price work, synergies and indirect cost control.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "FY26 free cash flow $583M (+13%), above the top of guidance; Q4 alone $370M. Adjusted EPS $2.51 (+13%), helped by lower interest expense.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Net leverage cut to 2.7x after $434M of FY26 debt repayment ($300M in Q4); integration objectives and cost synergy targets declared complete.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Backlog $48.3B (+2.4% despite $1.5B NASA de-booking), funded backlog $6.0B (+8%); book-to-bill 1.4x Q4 and 1.2x FY26 excluding the NASA de-booking.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Digital Solutions grew 8% in Q4 and 7% in FY26 normalized ($5.7B revenue); Global Engineering Solutions margin 8.5% with EBITDA up 4% and about 100 bps margin expansion.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Q4 wins: NGA campus support ($800M/10 years as stated on call), Navy NITE training ($700M/5 years), preferred supplier on $2.8B Sellafield JV; NITE and Army Germany already out of protest and started.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Post-call award: Air Force ICBM systems engineering and integration task order, potential $5.2B over 8.5 years to June 2035, won against one other bidder (trade press, not management).",
+      "src": [
+        "E3"
+      ]
+    },
+    {
+      "text": "Market response: stock up 22.2% in the earnings week to $24.86; Q4 EPS $0.71 beat $0.66 consensus (Motley Fool figures).",
+      "src": [
+        "E2"
+      ]
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Growth is thin: FY26 revenue rose only 1% normalized, both for Q4 ($3.6B) and the year; Q4 revenue $3.62B missed $3.70B consensus per Motley Fool.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "NASA insourcing forced a $1.5B backlog de-booking; remaining NASA run-rate about $1B a year and FY27 is 'a reset to the lower revenue level' (COO).",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Global Engineering Solutions revenue ($8.1B) is shrinking as historical programs ramp down; CFO called its FY26 growth 'more pressured'.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Digital Solutions margin is only 7.7% and merely 'stabilized' in second-half FY26; segment revenue guided down low-to-mid single digits in FY27.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Awards are slow: Heller said 'awards are slower... still take some time', citing war in the Middle East and administration policy changes; protests occur 'in just about every instance'.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Part of the Q4 cash beat was working-capital timing and lower cash taxes from tax planning, which the CFO said partly reverses as higher FY27 cash taxes.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Q1 FY27 starts weak: revenue guided to about $3.15B (down about 3% per UBS analyst's framing) and free cash flow an outflow of $75-100M.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "upside": [
+    {
+      "text": "Buyback not in guidance: EPS guide assumes flat 245M shares; management targets deploying about 50% of the $500M authorization in FY27 (about 4% of $6.1B market cap, my arithmetic) and will update guidance.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "$25B of pending awards (+25% y/y), with 'a good majority' expected to be decided in first-half FY27; FY27 guide needs only 6% of revenue from new business.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Nuclear: front-end global nuclear (about $500M per JPMorgan's question) guided to double-digit FY27 growth; SMR designs moving to production would bring 'a significant uptick' from FY28.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Savannah River power/data-center project: government talks on concept of operations and funding continue; Heller expects progress to discuss during FY27. Not quantified, so any award is incremental.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Margin runway: 20 bps of operational expansion in FY27 guide net of nuclear investment; CFO says mix shift and AI/back-office efficiency programmes can extend expansion beyond FY27.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "ICBM task order ($5.2B potential) was awarded Nov 30, after the call, so it was not named among FY27 drivers; if it survives protest it adds to backlog and revenue ramp.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "Growth re-acceleration: 4% ex-NASA called a 'good launch point' toward the 4-6% long-term range in FY28; NASA base expected to 'regrow' and $35B of FY27 bid submissions feed FY28+.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Balance sheet optionality: leverage targeted below 2.5x at FY27 year-end even after buybacks, leaving room for capability-focused acquisitions; Heller: 'the market undervalues Amentum'.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "Protests: BAE protested the $5.2B ICBM award on Dec 7 (GAO decision due by March 17); Leidos protests forced re-evaluation of the roughly $600M NORAD recompete Amentum had won, new award expected in spring.",
+      "src": [
+        "E3"
+      ]
+    },
+    {
+      "text": "Back-half-loaded year: UBS's Parsons noted the guide implies exiting FY27 at mid-single-digit growth, 'a fairly steep acceleration'; it depends on new-program ramps and fading completion headwinds.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Award timing: Heller said factors slowing awards have not disappeared; the $25B pending pool slipping past first-half FY27 would threaten the 6% new-business revenue still to be won.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Budget/CR: BofA asked about a continuing resolution extending into calendar 2027; management expects 'minimal to no impact' but 80% of revenue is U.S. government.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Growth sits at the bottom of the 4-6% long-term range even excluding NASA (BTIG's challenge); reported FY27 growth is just 1% and submits made in FY27 will not help until FY28.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Free cash flow growth is modest (above $600M vs $583M) with higher cash taxes; CFO did not size future tax payments when Citizens JMP asked about out-year FCF.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Nuclear and Savannah River timing: Heller gave no numbers on Savannah River and said SMR projects 'take time' to mature; Sellafield is preferred-supplier status, not yet a final award.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Margin trade-off: FY27 margin guide rises only about 10 bps at midpoint (8.2% to 8.3%) because of growth investments; M&A returning to the roadmap adds execution and leverage risk.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "gaps": [
+    "Only one management event exists in the window (Nov 24 earnings call). No investor-conference session, investor day, podcast or media interview by Heller or Johnson between Oct 26 and Dec 25, 2026 was found; the lead about December conferences (Baird, UBS, Goldman, Citi) could not be confirmed and the company's IR event feed lists none.",
+    "GovConWire site search returned HTTP 403 and was not pursued; any GovConWire/ExecutiveBiz video interview in the window would have been missed if it was not indexed by web search.",
+    "NGA contract value conflict: management said $800M over 10 years on the call; the company's Dec 22 press release headline says $630M (release body not read).",
+    "Motley Fool's stock article gives fiscal 2027 revenue guidance as $13.8-14.1B (call: $13.8-14.05B), a 'trailing P/E of 24.9' alongside '9.4 times forward earnings', and labels the $0.71 as GAAP EPS; the valuation figures look inconsistent and were not used.",
+    "Consensus figures (EPS $0.66, revenue $3.70B) and the 22.2% stock move come from Motley Fool only; not checked against a price feed.",
+    "The earnings press release, slides (nuclear growth chart for 2026-30 and 2030-35) and 10-K were not read; segment reported-basis declines and the Q1 'down 3%' figure are as characterised on the call.",
+    "Whether the ICBM award is included in the $48.3B backlog or FY27 guidance is not stated anywhere I read; it was awarded after the call.",
+    "Washington Technology articles describe the NORAD contract as $572M in one article and 'nearly $600M' in another."
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "ticker": "ETSY",
+  "company": "Etsy, Inc.",
+  "identity_note": "NYSE: ETSY, Brooklyn-based online marketplace for handmade/unique goods (Etsy marketplace only after Depop sale to eBay closed July 30, 2026). CEO Kruti Patel Goyal; CFO Lanny Baker (leaving March 1, 2027, successor search under way).",
+  "events": [
+    {
+      "id": "E1",
+      "date": "2026-10-28",
+      "event": "Q3 2026 earnings call",
+      "speakers": "Kruti Patel Goyal (CEO), Lanny Baker (CFO), Deb Wasser (VP IR); 14 analysts",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/28/etsy-etsy-q3-2026-earnings-call-transcript/",
+      "access": "full",
+      "words_read": 9135,
+      "note": "Read prepared remarks and all 14 Q&A exchanges to the operator's closing line (Motley Fool copy). StockAnalysis copy (9,669 words incl. page text) also downloaded and confirmed complete to the same closing line; not re-read."
+    },
+    {
+      "id": "E2",
+      "date": "2026-10-28",
+      "event": "Q3 2026 shareholder letter (20-page PDF, written document signed by CEO)",
+      "speakers": "Kruti Patel Goyal (CEO), signed",
+      "url": "https://investors.etsy.com/_assets/_ae9ecd82d9269d10753cb3c1381677ec/etsy/db/938/10106/shareholder_letter/Final_Q32026_Shareholder_Letter_.pdf",
+      "access": "full",
+      "words_read": 7207,
+      "note": "Not a transcript; company document read in full incl. financial tables. Source of opex, cash flow, balance sheet figures."
+    },
+    {
+      "id": "E3",
+      "date": "2026-11-23",
+      "event": "CEO written message to sellers on AI terms of use (not an investor event)",
+      "speakers": "Kruti Patel Goyal (CEO); James Ossman (VP Customer Operations) forum post",
+      "url": "https://community.etsy.com/forum/announcements-290/topic/updated-nov-23-our-recent-terms-of-use-update-192097/",
+      "access": "writeup_only",
+      "words_read": 2700,
+      "note": "Goyal's own message (etsy.com/seller-handbook/article/1402347260856) returned 403 to curl, blank page in Playwright, and no Wayback snapshot. Read instead: Ossman's Etsy Community post in full, plus write-ups quoting her: Fortune Dec 1 (fortune.com/2026/12/01/etsy-ai-terms-sellers-leaving-holiday-shopping/), Value Added Resource (valueaddedresource.net/etsy-revises-ai-training-terms/), Entrepreneur Dec 3, Technology.org Nov 27 (partly)."
+    },
+    {
+      "id": "E4",
+      "date": "2026-10-29",
+      "event": "Fortune article on Goyal (not an interview: quotes the earnings call)",
+      "speakers": "Kruti Patel Goyal quoted from E1",
+      "url": "https://fortune.com/2026/10/29/etsy-ceo-ai-listings-crack-down-buyers-return/",
+      "access": "full",
+      "words_read": 600,
+      "note": "Article body read in full; contains no new management remarks. Gives stock reaction (+4% on Oct 28) and buyer history (peak ~93M in 2023, 86.5M end-2025)."
+    },
+    {
+      "id": "E5",
+      "date": "2026-12-07",
+      "event": "8-K Item 7.01 (filing, no management remarks)",
+      "speakers": "n/a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1370637/000137063726000098/etsy-20261204.htm",
+      "access": "full",
+      "words_read": 515,
+      "note": "Board decided Dec 4 that Josh Silverman moves from Executive Chair to Chair effective Jan 1, 2027; Fred Wilson stays Lead Independent Director."
+    }
+  ],
+  "snapshot": "Q3 2026 (reported Oct 28): marketplace GMS $2.65B, +8.8% (+9.1% currency-neutral), revenue $692.5M +10.9%, take rate 26.2%, adjusted EBITDA $210.4M (30.4% margin), active buyers ~88M (+1.0%, first growth in two years). Q4 guide: GMS $3.46-3.52B (+5-7%), take rate ~25.6%, adj. EBITDA margin ~30%; FY26 GMS ~+7%. Shares rose about 4% on the day per Fortune (Stocktwits: up over 6% intraday to 3-year-plus highs); closed $74.45 on Dec 24, 2026 (StockAnalysis). No investor conference or management interview was found in the window.",
+  "strengths": [
+    {
+      "text": "Q3 marketplace GMS $2.65B, +8.8% (+9.1% currency-neutral), accelerating about 190 bps ex-FX from Q2; sixth straight quarter of sequential improvement. App GMS +10.4%, non-app +7.5%.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Active buyers grew year over year for the first time in two years: +1.0% to ~88M, +540K versus Q2; gross buyer additions +6.2%; trailing-twelve-month retention began to improve.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "GMS per active buyer +3.9% (third straight quarter of growth, accelerating); most valuable buyers grew sequentially for a second quarter; habitual and repeat buyers up modestly sequentially.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Revenue $692.5M, +10.9%; services revenue +15.0% to $224.3M; take rate 26.2%, +50 bps, mainly from Etsy Ads relevance gains (higher click-through and conversion), not more ad load.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Adjusted EBITDA $210.4M, +14.6%, margin 30.4% vs 29.4%; grew faster than revenue for a second quarter after the August restructuring. FY26 margin outlook raised to roughly 30%.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Marketing efficiency: GMS from marketing grew faster than spend, ROI up year over year; Etsy's Google CPCs falling while industry CPCs rise (Baker); half of TikTok impressions reached 18-29-year-olds.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Cash and investments $2.5B at Sept 30; Q3 free cash flow $236.4M (112% of adj. EBITDA); $394.6M of buybacks in Q3 (5.2M shares); $648.6M of 2019 Notes repaid Oct 1.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Active sellers grew at the fastest rate in two years with improving retention; GMS per seller also grew in Q3. Strength was broad-based across geographies, income cohorts and categories (home and living, jewelry, vintage, weddings).",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Purchase frequency is still modestly down year over year, as it has been all of 2026; Baker: total frequency is 'not yet' comping positive. Citizens and Piper Sandler analysts both pressed on it.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Growth is leaning on average order value and mix (higher-priced, physical over digital items) rather than more orders; new and reactivated buyers buy less often than established ones.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Marketing expense rose to $207.0M from $173.4M (+19%, my arithmetic), 29.9% of revenue vs 27.8%; total operating expenses +12.9% outpaced revenue +10.9%.",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "GAAP income from operations was flat at $111.4M vs $111.0M, so operating margin fell to about 16.1% from 17.8% (my arithmetic), weighed by $33.9M of restructuring charges.",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "Part of 2026 growth came from external factors (inflation and tariff effects on listing prices, favorable FX, soft comps) that Baker said have waned; FX has turned from benefit to modest headwind.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Seller trust took a hit: Oct 26 terms letting Etsy and partners train AI on seller content prompted shop closures before the holidays (e.g., Cognitive Surplus, 13 years, 67,000 sales); Goyal admitted poor communication.",
+      "src": [
+        "E3"
+      ]
+    },
+    {
+      "text": "Trailing-twelve-month free cash flow (continuing plus discontinued operations) fell 12.3% to $557.1M; stockholders' deficit was $677.8M and short-term debt $1.30B at Sept 30 (before the $648.6M Oct 1 repayment).",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "AI-generated and misleading listings remain a live problem: Etsy's own VP said buyers' inability to tell AI content is a top-three barrier to shopping more often (quoted in Technology.org); proactive enforcement only starts early 2027.",
+      "src": [
+        "E3"
+      ]
+    }
+  ],
+  "upside": [
+    {
+      "text": "Personalization added about 2 points to annualized GMS growth by Q3; Baker said Etsy has not 'even really started to crack the full code'. Buyer profiles cover four of five active buyers.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Etsy Ads: Etsy deploys only a portion of sellers' authorized ad budgets today; the letter cites 'significant unfulfilled demand' as the ads engine improves, a take-rate lever without added ad load.",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "On-site agents: Gifting Assistant beta (gifting is about 30% of GMS) is being extended to more use cases and entry points, with wedding-shopper tests starting; Goyal calls on-site AI the greatest opportunity over time.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Gen-AI shopping platforms are described as an increasingly important discovery channel bringing high-intent new and lapsed buyers who complete purchases on Etsy; Goyal stresses it is 'very early days'.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Frequency conversion: leading indicators (recommendation clicks, favoriting, cross-category orders, repeat visits) are rising; a turn in frequency would stack on AOV gains. Loyalty 'Stamps' program and premium support are in test.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Marketing is spent to an ROI threshold 'to the last dollar', so further efficiency (PLA segmentation, TikTok, YouTube, Reddit and Snapchat tests) can fund more buyer acquisition and reactivation in Q4 and 2027.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Capital return: $2.2B of buyback authorization remains and management expects to keep repurchasing at an accelerated rate; about $789M repurchased in the first nine months of 2026.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Guidance track record: Baker said 2026 has shown 'significant outperformance' versus start-of-year expectations; Q4 range of 5-7% is below Q3's 8.8%, leaving room if product benefits land on time (my inference).",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "Q4 guide implies deceleration: GMS +5-7% versus +8.8% in Q3, with tougher comparisons, a modest FX headwind, and take rate stepping down to about 25.6% from 26.2%. No 2027 guidance was given.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Holiday dependence: Baker said the roughly $100M-wide Q4 range reflects uncertainty over consumer behavior through the holidays and the timing of product benefits; consumers are 'slightly more selective'.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Seller backlash over AI-training terms: revised terms (effective Dec 16) keep a broad, perpetual license and, per Value Added Resource, no clear US opt-out; departures hit in peak season. GMS impact is unquantified.",
+      "src": [
+        "E3"
+      ]
+    },
+    {
+      "text": "AI-listing policy enforcement: Canaccord asked whether listing removals would hit GMS; Baker said no material near-term impact, but proactive image enforcement is deferred to early 2027, so any effect lands next year.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "Sustainability of the price and mix tailwind: Jefferies asked whether the shift to higher-value items lasts into next year; Goyal answered on quality, gave no number. Higher prices make buyers 'more selective' (Baker).",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Agentic commerce could move discovery off-site; Goyal says Etsy is 'not betting on any one platform'. Marketing reliance on Google, TikTok and AI partners leaves ROI exposed to external auction dynamics.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Leadership turnover: CFO Baker leaves March 1, 2027 with no successor named; IR head Deb Wasser retired; Silverman drops the executive role to become Chair on Jan 1, 2027.",
+      "src": [
+        "E1",
+        "E5"
+      ]
+    },
+    {
+      "text": "Margin headroom may be limited: management plans to 'gradually add product and engineering headcount' after cutting it in August, while holding roughly 30% adj. EBITDA margin; digital-versus-physical mix data was declined to Evercore.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "gaps": [
+    "No investor conference session, fireside chat or broadcast/podcast interview with Goyal or Baker was found between Oct 26 and Dec 25, 2026. Etsy's IR events calendar and press-release page list nothing after the Oct 28 call; StockAnalysis lists no conference transcript after Aug 12, 2026; several web searches for CNBC, Bloomberg, Yahoo Finance, Modern Retail and podcast interviews returned only coverage of the earnings call. I cannot rule out non-webcast conference meetings or an interview my searches missed.",
+    "Goyal's Nov 23 message to sellers was not read in the original (403 via curl, blank via Playwright, no Wayback snapshot). Quotes come from Fortune, Value Added Resource, Entrepreneur and Technology.org. Technology.org and the Retail Dive earnings write-up (403) were not fully read.",
+    "No holiday-season trading commentary from management exists in what I read beyond the Oct 28 guidance; nothing on Cyber Week results.",
+    "Active buyers: Etsy letter and call say approximately 88 million; Stocktwits says approximately 87.5 million. Stock reaction: Fortune says shares rose 4% on Oct 28; Stocktwits says up over 6% that morning at 3-year-plus highs. Closing move not independently verified.",
+    "Date conflict on the AI terms: Entrepreneur says terms changed 'late October'; Fortune and Value Added Resource say Oct 26. The AI listing-image policy was Oct 22 per Fortune.",
+    "Scale of seller departures is anecdotal (named shops in press reports); Etsy has not quantified it, and reported Q3 seller growth (+6.5% to 5.8M per Fortune) predates the backlash.",
+    "GMS figure rounding: call says $2.6B, letter table $2,646.9M. Q4 guidance comparisons to Q3 and the 'room to beat' reading are my inference, not management's."
+  ]
+}

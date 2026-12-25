@@ -1,0 +1,301 @@
+{
+  "ticker": "COUR",
+  "company": "Coursera, Inc.",
+  "identity_note": "Coursera (NYSE: COUR), online learning platform combined with Udemy since the May 11, 2026 close; CEO Greg Hart, CFO Mike Foley, IR head Cam Carey.",
+  "events": [
+    {
+      "id": "E1",
+      "date": "2026-10-29",
+      "event": "Q3 2026 earnings call",
+      "speakers": "Greg Hart (President & CEO), Mike Foley (CFO), Cam Carey (VP IR); analysts from Needham, Raymond James, William Blair, BofA, JPMorgan, KeyBanc",
+      "url": "https://stockanalysis.com/stocks/cour/transcripts/718708-q3-2026/",
+      "access": "full",
+      "words_read": 7424,
+      "note": "Quartr transcript via StockAnalysis, fetched with curl; read from operator opening to IR closing line. Not truncated."
+    },
+    {
+      "id": "E2",
+      "date": "2026-11-17",
+      "event": "RBC Capital Markets Global TIMT Conference fireside",
+      "speakers": "Mike Foley (CFO); host Rishi Jaluria (RBC)",
+      "url": "https://stockanalysis.com/stocks/cour/transcripts/801545-rbc-global-technology-internet-media-and-telecommunications-conference/",
+      "access": "full",
+      "words_read": 5113,
+      "note": "Quartr transcript via StockAnalysis; read to host's closing. Word count includes speaker labels."
+    },
+    {
+      "id": "E3",
+      "date": "2026-11-19",
+      "event": "Raconteur '2027 Playbook' print interview: The new rules of learning at work",
+      "speakers": "Greg Hart (CEO), interviewed by Jay Lesada",
+      "url": "https://www.raconteur.net/2027-playbook/the-new-rules-of-learning-at-work",
+      "access": "full",
+      "words_read": 1084,
+      "note": "Feature article with direct quotes, not a verbatim Q&A; full article text read. No financial figures beyond the 50/50 mix."
+    },
+    {
+      "id": "E4",
+      "date": "2026-11-19",
+      "event": "7th Annual Needham Virtual Tech Week",
+      "speakers": "Greg Hart (CEO), Mike Foley (CFO), Cam Carey (VP IR)",
+      "url": "https://investor.coursera.com/events-and-presentations/event-details/2026/Coursera-at-the-7th-Annual-Needham-Virtual-Tech-Week-2026-zFsHVBtxhO/default.aspx",
+      "access": "not_accessible",
+      "words_read": 0,
+      "note": "IR site describes it as virtual one-on-one investor meetings only: no webcast link, no attachment. Checked IR event feed, StockAnalysis transcript list (no entry), web search (no transcript). No public session appears to exist."
+    },
+    {
+      "id": "E5",
+      "date": "2026-12-07",
+      "event": "Raymond James TMT & Consumer Conference",
+      "speakers": "Cam Carey (VP IR) only",
+      "url": "https://investor.coursera.com/events-and-presentations/event-details/2026/Coursera-at-the-Raymond-James-TMT--Consumer-Conference-2026-6W_dHwygHk/default.aspx",
+      "access": "not_accessible",
+      "words_read": 0,
+      "note": "IR site describes it as IR-only investor meetings, no CEO/CFO, no webcast. Checked IR event feed, StockAnalysis list (no entry), web search (no transcript). No public session appears to exist."
+    },
+    {
+      "id": "E6",
+      "date": "2026-11-09",
+      "event": "Press release: limited-duration stockholder rights plan (not a spoken event; included because it is material and in-window)",
+      "speakers": "Board of Directors statement",
+      "url": "https://investor.coursera.com/news/default.aspx",
+      "access": "full",
+      "words_read": 1326,
+      "note": "Pulled from the IR press-release feed; first ~3,500 characters covering all plan terms read, remainder is boilerplate."
+    }
+  ],
+  "snapshot": "Q3 2026 (first full combined quarter): revenue $377M (+94% reported, about -3% normalized), adjusted EBITDA nearly $62M (16.3%), FCF nearly $5M after ~$28M merger costs, ~$776M cash and no debt. Q4 guide: revenue $358-366M, adjusted EBITDA $55-59M; FY26 revenue $1.229-1.237B; 2027 directional baseline is Enterprise flat to modestly down and Consumer down low double digits. Stock closed $4.66 on Oct 29 and $3.47 on Oct 30 (-25.5%, StockAnalysis price history); $4.08 on Dec 24.",
+  "strengths": [
+    {
+      "text": "Q3 adjusted EBITDA nearly $62M, 16.3% margin, up more than 800 bps year over year; non-GAAP gross margin 64%; Enterprise segment gross margin 81%, Consumer 66%.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Synergies far ahead of plan: more than $150M annualized gross cost savings in place by year-end 2026; $115M net run-rate target reached about eight months after close versus the original 24-month plan.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Recurring mix rising: Enterprise plus consumer subscriptions are nearly 90% of revenue, up 500 bps normalized; consumer subscription revenue about $131M, over 70% of the segment; paid subscribers above 1.6M, +30%.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Balance sheet: about $776M unrestricted cash and securities, no debt, after repurchasing roughly 18M shares for just over $100M in Q3; about $225M of the $500M authorization used by Nov 17.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Large-enterprise retention is strong: NRR is 'way above 100%' for large enterprise in North America and Japan; over 90% of Q3 logo churn came from accounts under $50K ACV.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "No revenue dis-synergies seen so far, even on renewals of overlapping customers (about 20% of ACV, low-single-digit % of customers); Foley calls the $35M gross-profit dis-synergy estimate 'theoretical'.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Content ecosystem expanding: 16 new partners and 25 professional certificates at FWD (Harvard Business School Online, GitHub, AMA); Anthropic added 10 courses; gen-AI enrollments above 40 per minute versus 25 in 2025.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Campus and Government enterprise sub-segments grew at 'nice healthy rates' in Q3; underlying monthly and annual consumer subscriptions (ex-terminal) growing at 'very solid double digits'.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Normalized revenue fell about 3% in Q3; Hart conceded the top-line trajectory, 'particularly in consumer, remains below our growth ambition'.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Consumer revenue down 9% normalized to $176M: core subscription growth is more than offset by declining terminal (single-certificate) subscriptions and Udemy transactional sales; leading funnel indicators 'softer than we want'.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "SEO traffic is declining; LLM-referred traffic converts at 2.5-3x the rate but does not offset the loss. Hart also cited weaker consumer confidence amid inflation.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Enterprise NRR 93% (91% in Q2), 'well below' ambition and not called a trend; customers 11,897, down 4%; mid-market, SMB and non-North America NGO retention 'quite a bit lower'.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Enterprise normalized growth only 2%; L&D budgets remain pressured as money shifts to AI investment, and the corporate (business) sub-segment has been 'a consistent challenge'.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Free cash flow only nearly $5M in Q3 after about $28M of merger and integration costs (ex-costs about $33M, my arithmetic); working capital is a drag as upfront billings shrink.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Earnings quality: adjusted EBITDA includes about $10M per quarter of purchase-accounting benefit in 2026; stock-based compensation and dilution are high enough that management pledged to 'significantly reduce' them.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Subscriber growth (+30%) is outpacing subscription revenue growth because new subscribers skew to lower-priced geographies. Demand for formerly popular skills such as Python has faded.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "upside": [
+    {
+      "text": "2027 baseline assumes no material Helix revenue and no cross-sell; any early Helix adoption or cross-sell would be upside. Broad Enterprise availability targeted for H1 2027, consumer later in 2027.",
+      "src": [
+        "E1",
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "text": "Customer research on both enterprise and consumer shows higher willingness to pay for Helix; Foley expects customers to migrate at renewal with a potential revenue uplift and says Helix can return NRR above 100%.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Dis-synergy cushion: the 2027 baseline embeds revenue dis-synergies that have not appeared in any renewal to date. KeyBanc's analyst suggested the flat-to-down Enterprise outlook looked conservative given +2% in Q3.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "AI reskilling demand: Hart cites Deloitte (43% of leaders ready on AI infrastructure vs 20% on talent); Foley calls a shift of enterprise spend toward workforce skilling 'almost inevitable' but 'still really early'.",
+      "src": [
+        "E1",
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "text": "Further cost leverage: one NetSuite, one Salesforce and one Workday instance in H1 2027; Helix funded with no opex increase; a unified AI-native architecture creates more leverage; commitment to keep expanding margin.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Capital return at a depressed price: about $275M of buyback authorization remaining (my arithmetic: $500M less ~$225M); roughly half the shares issued for Udemy already repurchased; structural SBC and dilution cuts promised.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Execution gap in Enterprise: Foley says above-100% large-enterprise NRR in North America and Japan shows better results are 'possible everywhere' as the merged sales teams operate as one through 2027.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Third-party interest: a holder accumulated about 14.7% of the stock 'in recent days' before Nov 9, prompting a one-year rights plan; the board says it does not preclude fair offers.",
+      "src": [
+        "E6"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "2027 directional baseline: Enterprise revenue flat to modestly down and Consumer down low double digits, with Q4 consumer decelerating further; formal guidance waits for the Q4 call after year-end renewals.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "2027 adjusted EBITDA dollars face headwinds: lower revenue, moderation of the ~$10M-per-quarter purchase-accounting benefit, and about one point of reported-margin pressure from deal timing. Margin target not yet given.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Helix is unproven and unpriced: still in design/build with alpha 'fairly soon'; no pricing or packaging disclosed; launch is 'metrics-driven', not on a hard timeline, so H1 2027 could slip.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Platform complexity: management must run Coursera and Udemy while building a third platform, has deliberately not merged content across the two, and Hart says 'we're still in the middle of that integration'.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "AI substitution: BofA asked whether AI reduces demand for skills training; Foley admits the market thesis is 'AI is going to replace all content', and no evidence yet that LLM traffic replaces lost SEO.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Free cash flow in 2027 will run below adjusted EBITDA: capitalized-commission purchase adjustment, merger costs through at least H1 2027, and working-capital drag from declining upfront billings.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Enterprise demand: Needham's analyst said L&D looked a lower enterprise priority at the HR Tech conference; year-end renewal cycle is pending; Foley does not expect NRR above 100% on current platforms.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Governance: $100M invested in LearnVector, founded by board chairman Andrew Ng, with an option but no obligation to use its technology; RBC called it the 'elephant in the room'. Rights plan may deter bidders.",
+      "src": [
+        "E2",
+        "E6"
+      ]
+    }
+  ],
+  "gaps": [
+    "Needham Virtual Tech Week (Nov 19, CEO and CFO) and Raymond James TMT & Consumer (Dec 7, IR only) were private investor meetings per the Coursera IR site; no webcast or transcript exists publicly, so nothing said there could be read.",
+    "The Q3 shareholder letter and 10-Q were not read; all Q3 figures come from the spoken call. The call rounds (revenue '$377M', EBITDA 'nearly $62M'); the release reportedly gives $376.7M and $61.5M.",
+    "Buyback total: 'more than $215M' through Oct 29 on the call versus 'about $225M' at RBC on Nov 17; consistent if repurchases continued, not independently verified.",
+    "Stock reaction: StockAnalysis price history shows -25.5% close-to-close on Oct 30 ($4.66 to $3.47); earlier notes cited a TIKR headline of -19% and a StockStory intraday -15.2%. Consensus comparisons for the Q4 guide were not verified from any transcript.",
+    "Identity of the ~14.7% holder behind the Nov 9 rights plan was not named in the press release and was not researched in SEC filings.",
+    "HBS 'Managing the Future of Work' podcast with Greg Hart was published Oct 23, 2026 (recorded September 2026), three days before the window; located with transcript but excluded and not read in full.",
+    "No TV, podcast or trade-press interview with Hart or Foley dated Oct 26 - Dec 25 was found other than Raconteur; searches covered CNBC, Bloomberg, Yahoo Finance and general podcast queries.",
+    "Raconteur is a written feature with selected quotes, not a verbatim interview transcript."
+  ]
+}

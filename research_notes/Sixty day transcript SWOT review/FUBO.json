@@ -1,0 +1,268 @@
+{
+  "ticker": "FUBO",
+  "company": "fuboTV Inc.",
+  "identity_note": "fuboTV Inc. (NYSE: FUBO), the Fubo and Hulu + Live TV virtual pay-TV business, backed by Disney; CEO Alisa Bowen (since July 2026), CFO John Janedis; fiscal year ends September 30.",
+  "events": [
+    {
+      "id": "E1",
+      "date": "2026-11-17",
+      "event": "Fiscal Q4 / FY2026 earnings call",
+      "speakers": "Alisa Bowen (CEO), John Janedis (CFO), Michael Guido (Head of IR)",
+      "url": "https://stockanalysis.com/stocks/fubo/transcripts/713020-q4-2026/",
+      "access": "full",
+      "words_read": 9263,
+      "note": "Quartr transcript via StockAnalysis; read from operator opening to operator closing line. No Motley Fool version of this call was found in search (the lead was wrong on source)."
+    },
+    {
+      "id": "E2",
+      "date": "2026-12-07",
+      "event": "Wells Fargo 10th Annual TMT Summit fireside",
+      "speakers": "Alisa Bowen (CEO); Wells Fargo analyst (unnamed in transcript)",
+      "url": "https://stockanalysis.com/stocks/fubo/transcripts/824494-10th-annual-wells-fargo-tmt-summit/",
+      "access": "full",
+      "words_read": 6162,
+      "note": "Quartr transcript via StockAnalysis; read to the closing thank-you. Investing.com not needed."
+    },
+    {
+      "id": "E3",
+      "date": "2026-12-08",
+      "event": "UBS Global Media and Communications Conference (one-on-one investor meetings only)",
+      "speakers": "Alisa Bowen (CEO), John Janedis (CFO)",
+      "url": "https://ir.fubo.tv/news/news-details/2026/Fubo-to-Participate-in-December-Investor-Conferences-Hosted-by-Wells-Fargo-and-UBS/default.aspx",
+      "access": "not_accessible",
+      "words_read": 0,
+      "note": "Per search results describing the company announcement, this was private one-on-one meetings with no public session; StockAnalysis transcript list shows no UBS entry. No transcript exists to read. I did not open the IR press release itself."
+    }
+  ],
+  "snapshot": "Fiscal Q4 (Sept quarter) revenue was about $1.5B in North America with adjusted EBITDA $12.3M, net loss $51.8M and free cash flow $36.1M; FY2026 pro forma adjusted EBITDA exceeded $110M versus $90-100M guidance. Management reaffirmed at least $300M adjusted EBITDA in fiscal 2028 and positive free cash flow in fiscal 2027 and 2028, gave no fiscal 2027 EBITDA guide, and ended subscriber reporting. Stock closed down 7.0% on Nov 17 ($6.87, after an intraday high of $8.50), rose 11.6% on Dec 7 and fell 8.6% on Dec 8; $5.75 on Dec 24 (StockAnalysis price history).",
+  "strengths": [
+    {
+      "text": "FY2026 pro forma adjusted EBITDA exceeded $110M, above the $90-100M guidance raised last quarter; upside led by better-than-expected advertising sales.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Q4 advertising revenue rose 22% year over year on a pro forma basis, with double-digit CPM growth and better fill after moving to the Disney ad server; Fubo was included in Disney's upfront.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Q4 free cash flow was $36.1M and operating cash flow $38.8M; cash and restricted cash of $272.4M beat the >$200M year-end goal, which the CFO called the strongest position in company history.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Q4 adjusted EBITDA of $12.3M versus $4.1M pro forma a year earlier; FY2026 reported revenue $6.1B versus $4.4B, pro forma $6.2B versus $6.1B.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Fubo CPMs have 'largely converged' with Hulu Live's, and entertainment (non-sports) inventory on Fubo is selling better through Disney's audience-based sales.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Local sports coverage held: Fubo entered the MLB, NHL and NBA seasons with 'substantially the same' RSN coverage as prior seasons; My Local Sports add-on launched in October.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "AI productivity: code-change velocity more than doubled in 12 months with engineering headcount roughly flat; some third-party software replaced with in-house tools.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Scale as the number two U.S. virtual pay-TV provider has already produced rate harmonisation with several programmers, plus non-price terms such as SVOD bundling and genre-pack flexibility.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Q4 net loss widened to $51.8M from $38.8M a year earlier (loss of $0.44 per share); FY2026 pro forma net loss was $134M.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "North America subscribers were 5.75M, flat sequentially and a 'modest decline' year over year; pro forma Q4 revenue was roughly flat at about $1.5B.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Thin margin: Q4 adjusted EBITDA of $12.3M on about $1.5B revenue is under 1% (my arithmetic: 0.8%); FY2026 about 1.8% on $6.2B pro forma revenue (my arithmetic).",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Rest-of-world is shrinking and tiny: Q4 revenue $7.8M versus $8.6M pro forma, subscribers 327,000 versus 342,000. Needham's Laura Martin called it a distraction and asked whether to shut it down.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Fubo still lacks the Warner Bros. Discovery networks; Bowen declined to discuss negotiations and reframed the gap as product differentiation versus Hulu Live.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Consumer awareness gap: Bowen said fewer potential subscribers know Fubo offers live news, local channels and 65,000 on-demand titles, which hurts retention outside sports seasons.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Q4 ad strength had help from political advertising and the NFL season start, per Bowen, so the 22% growth rate is flattered by seasonality.",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "Cost base remains dominated by content costs, which Bowen said AI efficiency 'is not going to change fundamentally'.",
+      "src": [
+        "E2"
+      ]
+    }
+  ],
+  "upside": [
+    {
+      "text": "Hulu + Live TV launched inside the Disney+ app the week before Dec 7, 2026, exposing it to Disney+ SVOD-only subscribers for cross-sell and upsell; Bowen gave no size estimate.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Fubo goes on sale inside ESPN's subscription sign-up flows in the first half of calendar 2027, reaching a pre-qualified live-sports audience; Fubo already appears in ESPN's Where to Watch.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "More ad upside: Bowen sees room on both CPM and fill; CFO expects full-year CPM parity with Hulu Live in fiscal 2027 and said in-season football pricing is up year over year.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Contracted wholesale rate step-up from Hulu + Live TV to fuboTV, from 95% in 2026 to 99% in 2028, is a built-in component of the $300M fiscal 2028 EBITDA target.",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "Disney+ and Hulu (with ads) added to Fubo Pro and Elite at no extra cost from the week of Nov 17; management's data show subscribers who activate bundled SVOD engage more and retain better.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Further programming synergies as renewal cycles come up, plus resource optimisation already identified and a still-open review of international operations.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Wholesale and partner distribution beyond Disney (for example the Latino pack and other genre bundles) and add-on merchandising to lift ARPU.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "High cash conversion: CFO said Hulu Live adjusted EBITDA all converts to free cash flow, with minimal taxes and fixed interest; product plans include multiview on all platforms in first half 2027 and seasonal auto-restart.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "No fiscal 2027 adjusted EBITDA guidance. B. Riley's Drew Crum asked why; CFO said only that improvement 'will not be linear' and is weighted to fiscal 2028, a back-end-loaded path from $110M to $300M.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Quarterly subscriber disclosure ends from fiscal Q1 2027, just as subscribers are flat to down, reducing visibility; Bowen told investors third-party estimates are 'relatively accurate'.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Secular decline: Needham asked how revenue grows as linear TV shrinks, and the Wells Fargo host assumed limited revenue growth and likely subscriber attrition; Bowen did not dispute the framing.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Disney integrations are unproven: Bowen called them 'just getting to the starting point', said they need test-and-learn and 'will take some time'; fiscal 2027 is the pivotal year.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Disney dependence: when BTIG asked about Disney's commitment and strategic role, Bowen said that 'may be a better question for Disney'. Ad sales, marketing funnels and wholesale rate all rely on Disney.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Skinny and genre bundles risk cannibalising full-price plans; Bowen acknowledged the industry is being careful not to accelerate cannibalisation of the core bundle.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "RSN and local-rights disruption continues as teams and leagues experiment with direct models; Fubo's differentiation depends on keeping coverage it does not own, and it will not buy rights.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Ad market supply: Wells Fargo host cited a flood of digital TV inventory pressuring CPMs; Wedbush noted ad load is already quite high, limiting room to add more.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "gaps": [
+    "UBS conference on Dec 8 was one-on-one meetings only; nothing said there is public. The stock fell 8.6% that day; cause not established from anything I read.",
+    "No interview, podcast or TV appearance by Bowen or Janedis inside the window was found in five web searches (Deadline, Variety, The Streamable, Front Office Sports, CNBC named). Absence of search hits is not proof none exists.",
+    "Lead said Motley Fool carried the Nov 17 call; search did not surface one. Lead said Investing.com for Wells Fargo; the StockAnalysis/Quartr copy was complete so Investing.com was not used. The same call is also on Benzinga (not read).",
+    "Stock reaction conflict: TheWrap says shares 'climbed 8%' after the call; StockAnalysis daily history shows Nov 17 close of $6.87, down 7.0%, after an intraday high of $8.50. From the Nov 16 close of $7.39 to $5.75 on Dec 24 is about -22% (my arithmetic).",
+    "On the call Needham's analyst cited '$1.7 billion' of North American revenue and quarter-over-quarter subscriber growth; the CFO reported about $1.5B and subscribers flat sequentially. I used the CFO's figures.",
+    "The transcripts give no prior-year North America subscriber number (a search summary said 6.01M; not verified in a document I read) and no ad revenue dollar figure, ARPU or churn.",
+    "Date detail: Bowen said the South Asian package launched 'yesterday' in remarks and 'today' in Q&A. The Disney+ launch of Hulu + Live TV is described only as 'last week' on Dec 7.",
+    "A search-result headline (TechTimes, Aug 15, 2026) refers to a cut 2028 target of $250M; I did not open it, and both in-window transcripts state 'at least $300 million' for fiscal 2028.",
+    "Shareholder letter, press release and 10-K were not read; figures here are as spoken on the calls."
+  ]
+}

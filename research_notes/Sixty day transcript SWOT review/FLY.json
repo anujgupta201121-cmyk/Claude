@@ -1,0 +1,236 @@
+{
+  "ticker": "FLY",
+  "company": "Firefly Aerospace Inc.",
+  "identity_note": "Nasdaq: FLY, Texas space and defense company (Alpha and Eclipse rockets, Blue Ghost landers, Elytra orbiters, SciTec defense software); CEO Jason Kim, CFO Darren Ma, IR director Michael Sheetz.",
+  "events": [
+    {
+      "id": "E1",
+      "date": "2026-11-10",
+      "event": "Q3 2026 earnings call",
+      "speakers": "Jason Kim (CEO), Darren Ma (CFO), Michael Sheetz (IR); 12 analysts",
+      "url": "https://stockanalysis.com/stocks/fly/transcripts/730331-q3-2026/",
+      "access": "full",
+      "words_read": 11600,
+      "note": "StockAnalysis/Quartr text fetched with curl; read from operator opening to operator's closing line. Covers the Nov 6 AST SpaceMobile agreement in detail (no separate AST deal call found). Word count includes roughly 700 words of page navigation."
+    },
+    {
+      "id": "E2",
+      "date": "2026-11-12",
+      "event": "Yahoo Finance Invest conference panel 'From Rockets to Revenue: Sizing Up the Space Economy' (1:00 PM ET)",
+      "speakers": "Jason Kim (CEO), with Jonny Dyer (Muon Space CEO) and Thomas DiFazio (Roundhill)",
+      "url": "https://finance.yahoo.com/markets/stocks/article/from-spacexs-ipo-to-orbital-data-centers-execs-say-industrys-future-still-in-earliest-innings-150310371.html",
+      "access": "writeup_only",
+      "words_read": 900,
+      "note": "No transcript or video located: Yahoo Invest 2026 page lists the session but no video link; YouTube search page returned no parsable results; two web searches found nothing. Read the Nov 14 Yahoo Finance write-up in full (about 900 words, only a few Kim quotes). Date confirmed from the Invest 2026 schedule page."
+    }
+  ],
+  "snapshot": "Q3 2026 revenue was $110.7M (+259% y/y) with a non-GAAP net loss of $75.4M ($0.45/share), record backlog of about $1.7B, and FY2026 revenue guidance narrowed up to $440-450M from $420-450M. Four days earlier Firefly signed a >$1.3B engine IP, supply and services agreement with AST SpaceMobile. Per Proactive, shares slipped about 1% to $23.36 pre-market on Nov 11; StockAnalysis showed a $19.97 close on Dec 24, 2026.",
+  "strengths": [
+    {
+      "text": "Q3 revenue $110.7M, up 259% from $30.8M; second straight quarter above $100M; nine-month revenue $309.2M, up 203%.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Backlog reached a record of about $1.7B, up from $1.5B in Q2 and $1.3B a year earlier; over $300M of new Q3 contracts more than replaced revenue recognized.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "AST SpaceMobile agreement signed Nov 6, valued above $1.3B over three years: about $800M IP license ($400M cash plus 10-14M AST shares), $250M services, $250M for 36 engines. Firefly retains IP ownership.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "SciTec defense software is winning adjacent programs: $94M Space Force GBRD phase one, onboarding to the $981M NITE-STAR IDIQ, a $66M test IDIQ and an ABMS extension; FORGE is operational, total value $800M and counting.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Alpha order book grew: first European contract (SSC Space, two launches from Esrange), Synspective for up to 10 launches through 2030, a third hypersonic task order, Lockheed agreement extended.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "GAAP gross margin rose to 22.9% from 20.3% in Q2 on mix; free cash outflow narrowed to $85.3M from $106.3M; liquidity $839.7M including an undrawn $305M revolver.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Five Moon missions are in work at once; new Austin clean room quadrupled spacecraft floor space; Firefly was onboarded to NASA's $10B CLPS 2 program for larger cargo landers.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Miranda engine entered qualification with more than 175 hot fires and 4,230 seconds across 20 engines; Kim cited four engine tests within three hours on the day of the call.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Launch revenue was only $4.7M of $110.7M in Q3; Alpha revenue is booked only when a launch occurs, and Flight 8 has moved out of 2026.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Alpha Flight 8, the Block II debut, slipped to Q1 2027 after a national security customer's manifest change; Kim said the preference had been to launch before year-end.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Losses widened sequentially: non-GAAP operating loss $78.7M vs $70.4M, net loss $75.4M vs $67.7M, adjusted EBITDA loss $69.5M vs $61.2M in Q2.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Non-GAAP operating expenses rose to $104M from $94.3M on Block II and Eclipse R&D; Alpha costs are still expensed in R&D because it has not reached technical feasibility.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Cash is draining: Q3 free cash outflow $85.3M against $534.7M of cash and short-term investments, about six quarters at that rate before the revolver or AST cash (my arithmetic).",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Revenue fell sequentially from Q2, which Ma said included an accelerated national security hardware order; gross margin remains only in the low-to-mid 20s.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Share count is creeping up: 171.6M at quarter end vs 168.4M weighted, with about 1M more per quarter expected; stock compensation was $15.3M in Q3.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "upside": [
+    {
+      "text": "AST IP and services revenue is recognized over three years starting in earnest in 2027 and should lift gross margin from the mid-20s; engine deliveries add revenue from year two. All booked in launch.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "AST cash funds new test bays, hiring and bulk long-lead buys that Kim says speed up Eclipse, which shares the Miranda engine; Ma said AST delays would not affect Firefly's revenue recognition.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Alpha cadence step-up in 2027: Flights 9-12 have structures built or in production and 24 Reaver chambers (about six ship sets) in flow; 2027 launch target comes on the Q4 call.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Launch pricing power: Kim said recent Alpha deals are priced above the $22M Victus Sol contract and that scarce medium-lift capacity supports higher Eclipse pricing; demand is 'the most supply-constrained' in company history.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "GBRD follow-on phases could add $400-500M beyond the $94M first phase, with NITE-STAR task orders through 2032 and a shift toward fixed-price work that Kim says can expand margins.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Three CLPS 1.0 awards are pending (a far-side south pole mission possibly in Q4 2026, lunar imaging, and a landing mission in 2027), plus CLPS 2 task orders.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Q4 guidance implies $130.8-140.8M of revenue (my arithmetic: $440-450M less $309.2M), a record quarter; Ma cited spacecraft and software strength offsetting the launch slip.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Commercial and defense add-ons: Starcloud AI compute and Zeno payloads on lunar missions, DIU deorbit contract, Space Force cislunar demand Kim sizes at 10-25% of Moon traffic, and a 'robust' M&A pipeline.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "Block II is unflown and Flight 8 timing depends on customer readiness, range and weather; another slip or a failure would stall launch revenue and the Flights 9-12 ramp.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Management declined to give a 2027 Alpha launch count when JPMorgan asked whether five was a fair baseline; Kim answered with production data only.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Eclipse first-launch timing was not confirmed: asked directly whether it still flies in 2027, Kim said only that the team is 'heads down' on delivering the first stage to Northrop.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Cash burn will 'tick up through next year' on AST-related R&D, capex and infrastructure; Ma gave no figure when Wells Fargo asked for incremental capex.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "AST will eventually build Miranda engines itself. Barclays asked what Firefly gave up; Kim did not say whether later AST engines pay royalties, nor describe formal limits on AST selling launches (KeyBanc's question).",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Part of the AST consideration is 10-14M AST shares, set by a forward VWAP and subject to lockups, so realized value moves with AST's stock price.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Margin questions went unanswered: Ma gave no incremental margin for AST revenue (Deutsche Bank) and no launch gross margin target for Alpha or Eclipse (Needham).",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "National security launch certification is not started: Kim said Firefly will onboard to NSSL only once it can name its launch year; Blue Ghost Mission 2 launches 'next year' without a date.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "gaps": [
+    "Only one full transcript exists in the window. No transcript or video of the Nov 12 Yahoo Finance Invest panel was found; E2 rests on a short write-up with few direct Kim quotes.",
+    "On the Q3 call IR said management would attend 'multiple investor events in November and December', but no 2026 conference announcement, webcast or transcript was found. The Firefly IR site (investors.fireflyspace.com and gcs-web mirror) returned Access Denied to curl and Playwright, so the events page could not be checked directly. StockAnalysis lists no conference transcripts for FLY.",
+    "No separate investor call for the Nov 6 AST SpaceMobile agreement was found; management comments on it come from the Q3 call. No CNBC, Bloomberg, SpaceNews, Payload or podcast interview with Kim or Ma dated inside the window was found (the Payload podcast is June 2, 2026; the Yahoo/AOL Alpha interview is Aug 12, 2026).",
+    "Kim referred to a fireside chat with JPL director Dave Gallagher 'which you can watch online'; its date is unknown and it was not located.",
+    "Figures on the call are non-GAAP unless stated. Earnings Whispers (read as secondary) gives GAAP net loss of $94.2M and says liquidity fell from $940.3M; the earlier notes' $0.56 GAAP EPS was not verified against the release.",
+    "Stock reaction: Proactive reported about -1% pre-market on Nov 11 and a roughly 23% jump on the AST deal day (Nov 6); closing moves were not verified from price data.",
+    "The transcript calls the lunar program 'Eclipse 2' in places where CLPS 2 is clearly meant (transcription errors); 'Vira' engine is spelled 'Vera' in some secondary sources."
+  ]
+}

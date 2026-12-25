@@ -1,0 +1,281 @@
+{
+  "ticker": "KELYA",
+  "company": "Kelly Services, Inc.",
+  "identity_note": "Kelly Services (Nasdaq: KELYA/KELYB), Troy, Michigan staffing and workforce-solutions provider; CEO Chris Layden (joined Sept 2025), CFO Troy Anderson; IR head Scott Thomas; controlled by Hunt Equity Opportunities (92% of voting B shares).",
+  "events": [
+    {
+      "id": "E1",
+      "date": "2026-11-05",
+      "event": "Q3 2026 earnings call",
+      "speakers": "Chris Layden (CEO), Troy Anderson (CFO), Scott Thomas (VP Corporate Affairs); analysts Joe Gomes (Noble), Kartik Mehta (Northcoast), Kevin Steinke (Barrington), Marc Riddick (Sidoti)",
+      "url": "https://stockanalysis.com/stocks/kelya/transcripts/726466-q3-2026/",
+      "access": "full",
+      "words_read": 7251,
+      "note": "StockAnalysis/Quartr text, read to operator's closing line. Motley Fool copy not needed."
+    },
+    {
+      "id": "E2",
+      "date": "2026-11-18",
+      "event": "18th Annual Southwest IDEAS Conference presentation (Dallas)",
+      "speakers": "Troy Anderson (CFO), Scott Thomas (VP Corporate Affairs); three unnamed audience questioners",
+      "url": "https://stockanalysis.com/stocks/kelya/transcripts/789998-18th-annual-southwest-ideas-conference/",
+      "access": "full",
+      "words_read": 5539,
+      "note": "StockAnalysis/Quartr text, read through audience Q&A to closing remarks. Layden did not present."
+    },
+    {
+      "id": "E3",
+      "date": "2026-12-09",
+      "event": "Wells Fargo 10th Annual TMT Summit presentation (11:00 a.m. PT) and one-on-ones",
+      "speakers": "'Management' (not named in the Nov 11 release)",
+      "url": "https://finviz.com/news/420888/kelly-announces-participation-in-upcoming-investor-conferences",
+      "access": "not_accessible",
+      "words_read": 0,
+      "note": "No transcript located. Tried: StockAnalysis transcript list (event not listed; latest entry Nov 18); Quartr company page (not listed); ir.kellyservices.com events and event-detail pages (HTTP 403, refused, not retried); two web searches for a transcript or replay (none). Only the press release announcing participation was read."
+    },
+    {
+      "id": "E4",
+      "date": "2026-12-10",
+      "event": "Sidoti Small-Cap Virtual Conference (one-on-one meetings only)",
+      "speakers": "'Management' (not named)",
+      "url": "https://finviz.com/news/420888/kelly-announces-participation-in-upcoming-investor-conferences",
+      "access": "not_accessible",
+      "words_read": 0,
+      "note": "Release says one-on-ones only, no presentation; no transcript exists on StockAnalysis or Quartr; IR site 403."
+    },
+    {
+      "id": "E5",
+      "date": "2026-12-14",
+      "event": "Truist Securities Human Capital Virtual Conference (one-on-one meetings only)",
+      "speakers": "'Management' (not named)",
+      "url": "https://finviz.com/news/420888/kelly-announces-participation-in-upcoming-investor-conferences",
+      "access": "not_accessible",
+      "words_read": 0,
+      "note": "Release says one-on-ones only, no presentation; no transcript exists on StockAnalysis or Quartr; IR site 403."
+    }
+  ],
+  "snapshot": "Q3 2026 (reported Nov 5): revenue $927M (-0.8% y/y; underlying +2.3%), adjusted EBITDA $21.3M (+29%), margin 2.3% (+50 bps), adjusted EPS $0.07 vs $0.17. Q4 guide revised down to revenue flat to +1% (including ~3 points from an extra week) and 3.8%-4.0% adjusted EBITDA margin; full year mid-single-digit revenue decline, 2.6%-2.7% margin. Finviz's news feed tags the Nov 5 session at -16.91%; StockAnalysis showed $11.63 at the Dec 24 close.",
+  "strengths": [
+    {
+      "text": "Q3 underlying revenue grew 2.3%, above the 1%-2% guide, and adjusted EBITDA margin expanded 50 bps to 2.3%: both first y/y improvements in at least four quarters.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "ETM posted its first y/y growth since the segment was formed: underlying +7.7% (460 bps better than Q2), adjusted EBITDA margin 3.1%, up 130 bps.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Talent Solutions revenue rose 11.6%, third straight quarter of growth, with double-digit MSP and RPO gains; underlying ETM staffing grew about 7% on better fill rates.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "SET revenue grew sequentially for a second quarter; outcome-based solutions were 40% of SET revenue; life sciences grew again, engineering returned to growth; SET margin 6.6%.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Gross profit rose slightly to $194.4M on lower revenue; gross profit rate 21.0% (+20 bps). Layden attributes it to selling on value rather than price in recent MSP wins.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Cost base shrinking: adjusted SG&A excluding D&A fell 2.5% in Q3; full-year core adjusted SG&A now projected down $25M-$30M (about 4%) despite technology and Growth Office investment.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Permanent placement revenue up three consecutive quarters; a global MSP programme with a semiconductor client of nearly 40 years was renewed and expanded; Education had 100% competitive renewal rate.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Liquidity $256M ($22M cash, $234M credit availability); dividend held at $0.075 a quarter; buyback authorization refreshed to $50M with an open-ended term.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Education revenue fell 6.4% in Q3, below management's expectation: K-12 enrollment declines are consolidating or closing classrooms and cutting substitute demand, outweighing new business and renewals.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Q4 expectations were revised down. Revenue flat to +1% includes about 3 points from an extra week, so the like-for-like guide is roughly -2% to -3% (my arithmetic).",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "One large, still-active ETM client stepped demand down late in Q3, with a further step-down expected in Q4; CFO called it 'a little bit unexpected'.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Cash burn and leverage: $55M of cash used in Q3; debt $122.5M versus about $100M at year-end 2025; no share repurchases in the quarter.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Reported Q3 diluted loss of $0.05 a share; adjusted EPS fell to $0.07 from $0.17 on discrete tax items; $5.3M of integration and restructuring charges, with more expected.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Margins remain low: full-year adjusted EBITDA margin guided to 2.6%-2.7%, only flat to +10 bps; ETM's 2025 margin of 1.4% is, per the CFO, 'under where it should be'.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Therapy demand is solid but Kelly 'has not yet captured it at the pace we expect'; BPO revenue declined modestly on project timing; SET underlying still -0.8%.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Full-year revenue still down mid-single digits; D&A rose to $15.2M from $12.6M on technology spend and accelerated trade-name amortization from the rebrand.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "upside": [
+    {
+      "text": "Medium-term margin target: CFO says Kelly 'should be able to get somewhere' near 4% over the next few years, with ETM 3%-4%, SET 7%-8% and Education 5%-6%.",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "Q4 guide implies 180-200 bps of margin expansion to 3.8%-4.0%, and management intends further expansion and growth in 2027 through mix and efficiency.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Early-stage staffing recovery: Layden says demand is rising across industrial, logistics, pharma and advanced mobility; Kelly exited September with y/y growth across the whole business.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "AI and digital-infrastructure build-out plus reshoring: Kelly Digital Infrastructure launched in September; Kelly staffs power, racks and telecom work around data centres. CFO sees AI as no headwind 'at this point'.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Education white space: about 70% of districts still insource substitute management; therapy is under 10% of Education at roughly double K-12 margin, in a fragmented market.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "One Kelly cross-selling via the Growth Office and the enterprise CRM launched June 2026; an IT-infrastructure client grew from one line of business to four, domestic to multinational.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "M&A restart after two years without a deal: CFO sees private-equity and founder sellers emerging; targets are outcome-based, SET, low-cost delivery and therapy tuck-ins rather than scale.",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "Structural cost levers: Workday went live for employees in October 2026 with the rest of the business over two years; global delivery is under-penetrated; Grace Boost automates recruiter work.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "Education recovery timing is vague ('coming quarters'). Analysts Gomes and Steinke challenged it, Steinke noting enrollment pressure looks nationwide; Layden cited districts' fuel and food costs as added headwinds.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "School choice and immigration policy are shrinking public-school enrollment; CFO calls the public-to-charter shift, with Kelly 'a bit concentrated in Florida', a near-term headwind with a lag before recapture.",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "Large-client concentration: 2025 was hit by three large ETM clients and federal cuts; one of those clients is weakening again and management gave no size for the Q4 impact when asked.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Growth consumes working capital: CFO expects roughly neutral free cash flow in 2026 and debt back near $100M by year-end, which requires a strong Q4 cash inflow.",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "Credibility: the CFO said Kelly has 'a little bit of a spotty track record' on delivering what it says; two weeks earlier Q4 expectations had been revised down.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "AI as demand headwind: an investor argued AI lets clients do more with less labour; CFO conceded early effects on software developers, call centres and office roles, areas he says Kelly largely avoids.",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "CFO declined to quantify incremental EBITDA margins when asked by Mehta, citing ongoing investment; restructuring charges and multi-year technology spend will continue.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Macro and structure: CFO says staffing is 'fairly macro-driven' and has not regained pre-COVID levels after three years of decline; perm hiring is 'not robust'; Kelly is a controlled dual-class company.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "gaps": [
+    "Dec 9 Wells Fargo TMT Summit presentation: no transcript or replay obtained (not on StockAnalysis or Quartr; ir.kellyservices.com returned HTTP 403 and was not pursued). Anything management said after Nov 18, including any intra-quarter update, is unread.",
+    "Dec 10 Sidoti and Dec 14 Truist were one-on-one meetings only per the Nov 11 release; no public record exists.",
+    "No TV, podcast or print interview with Chris Layden or Troy Anderson in the window was found. Staffing Industry Analysts and Crain's Detroit site searches returned HTTP 403, so those two outlets were checked only through web search, which showed nothing dated in the window.",
+    "The IDEAS transcript has the CFO saying 'the guide here is $2.6 billion-$2.7 billion this year'. That does not fit Q3 revenue of $927M or 2025 revenue of $4.3B (Nov 11 release boilerplate); it is probably a mistranscription of the 2.6%-2.7% margin guide. StockAnalysis's summary repeats it as revenue guidance; treat it as unreliable.",
+    "The transcript calls the MSP data layer 'Sevenzo'; a Kelly release headline of Oct 29 calls it 'Sevayo'. Name not used in bullets.",
+    "The -16.91% Nov 5 move is the tag on Finviz's news feed, not checked against price history. Consensus comparison (EPS $0.07 in line) comes from an Earnings Whispers headline, not a transcript.",
+    "Segment dollar revenue, operating and free cash flow year-to-date were not stated on the call and were not taken from the 10-Q or release.",
+    "The Nov 11 release named no executives for the conferences; the IDEAS transcript shows Anderson and Thomas only, so the CEO was not heard after Nov 5."
+  ]
+}

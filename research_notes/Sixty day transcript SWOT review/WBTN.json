@@ -1,0 +1,292 @@
+{
+ "ticker": "WBTN",
+ "company": "WEBTOON Entertainment Inc.",
+ "identity_note": "WEBTOON Entertainment (Nasdaq: WBTN), NAVER-majority-owned webcomic/webnovel platform (WEBTOON, LINE MANGA, Wattpad); Founder & CEO Junkoo Kim, President Yongsoo Kim, CFO David J. Lee.",
+ "events": [
+  {
+   "id": "E1",
+   "date": "2026-11-09",
+   "event": "Q3 2026 earnings call",
+   "speakers": "Junkoo Kim (Founder & CEO), Yongsoo Kim (President), David Lee (CFO), Michael Pak (SVP Strategic Finance); analysts from Evercore, Goldman Sachs, JPMorgan, Deutsche Bank",
+   "url": "https://stockanalysis.com/stocks/wbtn/transcripts/729277-q3-2026/",
+   "access": "full",
+   "words_read": 5918,
+   "note": "StockAnalysis/Quartr text, read through operator's closing line. Q&A was short (4 analysts). No Motley Fool transcript for Q3 2026 was found in search (lead not confirmed); StockAnalysis copy was complete."
+  },
+  {
+   "id": "E2",
+   "date": "2026-11-09",
+   "event": "Q3 2026 shareholder letter (8-K Ex. 99.2) and earnings release (Ex. 99.1)",
+   "speakers": "Junkoo Kim (signed letter)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997859/000199785926000098/a261106_2026q3xsharehold.htm",
+   "access": "full",
+   "words_read": 2715,
+   "note": "Written document, not a transcript. Letter body read in full from EDGAR; the press release (Ex. 99.1) was only checked for specific figures (cash flow, outlook footnote), not read end to end."
+  },
+  {
+   "id": "E3",
+   "date": "2026-12-01",
+   "event": "UBS Global Technology and AI Conference fireside (30th annual)",
+   "speakers": "Yongsoo Kim (President); host Jay Sole (UBS)",
+   "url": "https://stockanalysis.com/stocks/wbtn/transcripts/799347-30th-annual-ubs-global-technology-and-ai-conference/",
+   "access": "full",
+   "words_read": 2809,
+   "note": "Short, scripted-sounding session. One audience question was not captured in the transcript (only the answer, on creator contracts/IP ownership)."
+  },
+  {
+   "id": "E4",
+   "date": "2026-12-07",
+   "event": "Raymond James TMT and Consumer Conference fireside",
+   "speakers": "David Lee (CFO, President of Wattpad); host Andrew Marok (Raymond James)",
+   "url": "https://stockanalysis.com/stocks/wbtn/transcripts/799359-raymond-james-tmt-and-consumer-conference/",
+   "access": "full",
+   "words_read": 5103,
+   "note": ""
+  },
+  {
+   "id": "E5",
+   "date": "2026-12-17",
+   "event": "Business+IT (sbbit.jp) print interview with Yongsoo Kim by Atsuo Nakayama, in Japanese: Disney deal and 'creative ecosystem' growth strategy",
+   "speakers": "Yongsoo Kim (President; Co-CEO LINE Digital Frontier)",
+   "url": "https://www.sbbit.jp/article/cont1/189288",
+   "access": "not_accessible",
+   "words_read": 0,
+   "note": "curl with browser UA: 403; Playwright chromium: 403; WebFetch returned only a summary of page 1 and reported page 2 is members-only (free registration). No text file obtained; nothing from it is used in the bullets."
+  }
+ ],
+ "snapshot": "Q3 2026 (reported Nov 9): revenue $362.8M, -4.0% reported / +0.2% constant currency, adjusted EBITDA $2.2M, net loss $7.5M, cash $548.4M and no debt. Q4 guide: revenue $371-381M (+9% to +12% constant currency), adjusted EBITDA $0-5M. Stock reaction not cleanly verified: secondary articles put it about flat next day ($9.95 vs $9.93) and $8.60 by Nov 30; StockAnalysis showed $9.09 on Dec 24.",
+ "strengths": [
+  {
+   "text": "Korea revenue +13.5% constant currency to $173.4M in Q3; MPU +5.2% to 3.9M, ARPPU +21.1% cc, paying ratio 15.1%. Management says growth is funnel-wide, not one or two hits.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Advertising revenue +30.1% constant currency (+26.2% reported) to $49.7M in Q3, driven by Korea and Rest of World direct and programmatic sales.",
+   "src": [
+    "E1",
+    "E4"
+   ]
+  },
+  {
+   "text": "Gross margin up 3.6 points to 25.5% (gross profit $92.6M, +11.8%) on lower third-party transaction fees and ad mix; operating loss narrowed $5.7M to $9.2M; G&A flat.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "The Remarried Empress live-action series (Studio N, in-house) launched Nov 3 and was cited as No. 1 TV show on Disney+ worldwide and No. 1 in 45 countries.",
+   "src": [
+    "E2",
+    "E3",
+    "E4"
+   ]
+  },
+  {
+   "text": "Overgeared: anime ranked No. 1 on Prime Video Japan; Nexon-published MMORPG launched Nov 26 and hit No. 1 on Google Play top-grossing in Korea in its first weekend.",
+   "src": [
+    "E2",
+    "E3"
+   ]
+  },
+  {
+   "text": "Marvel Comics app (35,000+ Marvel, Star Wars, 20th Century comics) launched Nov 16; WEBTOON built and operates it and recognises all revenue and cost. Disney is also a shareholder.",
+   "src": [
+    "E1",
+    "E3"
+   ]
+  },
+  {
+   "text": "$548.4M cash plus $13.3M short-term deposits, no debt; CFO says double-digit growth can be self-funded.",
+   "src": [
+    "E1",
+    "E2",
+    "E4"
+   ]
+  },
+  {
+   "text": "AI products showing early usage: byUs chat passed 28.4M conversations in 17 weeks in Korea; auto-translation lifted non-English CANVAS episode reads almost 40%.",
+   "src": [
+    "E1",
+    "E2"
+   ]
+  }
+ ],
+ "weaknesses": [
+  {
+   "text": "Japan revenue -18.0% reported / -11.4% constant currency to $147.3M in Q3; MAU -12.1% to 22.3M, MPU -12.9% to 2.0M; paid content, ads and IP all declined.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Total Q3 revenue fell 4.0% reported and grew only 0.2% constant currency; paid content $275.5M was -3.9% reported, +1.0% cc.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Global MPU -3.1% to 7.5M, paying ratio down 28bp to 4.7%; app MAU -8.2% even as total MAU rose 2.7% to 159.6M (growth came from Wattpad).",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "IP adaptations revenue -27.5% to $37.6M on a tough film comp and revenue timing slipping into Q4; management concedes the line is inherently lumpy.",
+   "src": [
+    "E1",
+    "E4"
+   ]
+  },
+  {
+   "text": "Profit is thin: adjusted EBITDA $2.2M (0.6% margin) vs $5.1M a year ago, hit by FX losses; net loss $7.5M; Q3 operating cash flow $6.2M vs $16.5M.",
+   "src": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "text": "Rest of World monetization is weak: MPU -8% to 1.6M, paying ratio 1.4% (-21bp), revenue +1.3% to $46.2M; paid content declined there.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "CFO admitted ad build-out outside Korea has been 'painfully slow'; Japan advertising declined in Q3.",
+   "src": [
+    "E1",
+    "E4"
+   ]
+  }
+ ],
+ "upside": [
+  {
+   "text": "Japan recovery: under 20% penetration vs about 50% in Korea; JPY 10B (~$63M) content plan over three years, Hiroshi Mori leading since Sept 1; narrower Japan paid-content decline expected in Q4.",
+   "src": [
+    "E1",
+    "E2",
+    "E4"
+   ]
+  },
+  {
+   "text": "Advertising outside Korea: CFO calls it a 'closer-in game changer' than crossover IP; Google Ad Manager now on Wattpad, direct sales team hired, offerwall and header bidding being built.",
+   "src": [
+    "E2",
+    "E4"
+   ]
+  },
+  {
+   "text": "Marvel Comics app: 2026 focus is migrating Marvel Unlimited subscribers, 2027 is subscriber growth, with more Disney portfolio content planned; first three Marvel Originals in production.",
+   "src": [
+    "E1",
+    "E2",
+    "E3"
+   ]
+  },
+  {
+   "text": "RI Games (60% owned, consolidated from Nov 26): pipeline of Overgeared, Doom Breaker, Omniscient Reader games over four years, timed with anime. Q4 guide counts only de minimis game revenue.",
+   "src": [
+    "E1",
+    "E3",
+    "E4"
+   ]
+  },
+  {
+   "text": "Shift from licensing to co-production: ~15-title anime slate with HAYATE and Crunchyroll, 10 titles with Warner Bros. Animation, $100M adaptation fund with NAVER; CFO's ambition is crossover IP at multiples of $1.4B revenue.",
+   "src": [
+    "E2",
+    "E3",
+    "E4"
+   ]
+  },
+  {
+   "text": "AI features not in the base case: byUs launched in Japan in October, first short-animation titles due 2027, auto-translation to more languages. CFO labels these upside to 2027.",
+   "src": [
+    "E1",
+    "E2",
+    "E3"
+   ]
+  },
+  {
+   "text": "Global Drops: The Warrior's Ballad hit No. 1 daily revenue in 7 of 9 language markets within 24 hours; first Japan-origin Global Drop due later in 2026.",
+   "src": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "text": "Mix-driven margin expansion: CFO says growth in ads and non-Korea paid content is accretive and gross margin gains are sustainable, though some will be reinvested in marketing.",
+   "src": [
+    "E1",
+    "E4"
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "text": "Japan may not turn: management said the Japanese digital comic market itself has slowed; original content has a long development cycle; no date given for return to growth.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Deutsche Bank's analyst challenged a second Japan Chief Business Officer change in a short period; management framed it as a return of a former leader.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Q4 double-digit guide leans partly on IP revenue shifted from Q3; analyst asked for the split and management did not quantify it. 2027 guidance was not given when asked.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Games are hit-driven, as the CFO himself said citing Zynga. RI Games cost KRW 150B for 60% (my sum of two closings) and a path to full ownership adds further outlay.",
+   "src": [
+    "E2",
+    "E3",
+    "E4"
+   ]
+  },
+  {
+   "text": "Direct-investment model (co-financing anime, live action, games) puts more capital at risk than licensing; adjusted EBITDA guide is only $0-5M and nine-month operating cash flow was -$11.9M.",
+   "src": [
+    "E1",
+    "E2",
+    "E3"
+   ]
+  },
+  {
+   "text": "Marvel app economics undisclosed: Goldman's analyst asked about unit economics and P&L contribution and got launch details only; subscriber migration from Marvel Unlimited is an execution risk.",
+   "src": [
+    "E1",
+    "E3"
+   ]
+  },
+  {
+   "text": "Paying-user erosion outside Korea (MPU down in Japan and Rest of World) with marketing spend rising to $39.1M; FX swings (won, yen) hit reported revenue and EBITDA.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Creator sentiment on AI and NAVER majority control are listed risk factors; a derivative-suit settlement awaits final court approval on Feb 18, 2027 (8-K, Dec 4).",
+   "src": [
+    "E2",
+    "E4"
+   ]
+  }
+ ],
+ "gaps": [
+  "Dec 17 Business+IT (sbbit.jp) interview with Yongsoo Kim could not be read: site returns 403 to curl and Playwright, and page 2 is members-only. Not used.",
+  "No Motley Fool transcript of the Q3 2026 call was located; the StockAnalysis/Quartr copy was complete so this did not limit reading.",
+  "No TV, podcast or English/Korean trade-press interview with Junkoo Kim, Yongsoo Kim or David Lee dated Oct 26 - Dec 25, 2026 was found on the Marvel app, The Remarried Empress or Overgeared; coverage found was press-release based. ir.webtoon.com returned Access Denied to curl, so the IR events list was not checked directly.",
+  "RI Games in Q4 guide: Yongsoo Kim said the double-digit growth 'excludes' RI Games revenue; David Lee said 'a very small portion was included'; the press release says the outlook includes RI Games contributions. Treated as de minimis.",
+  "The call transcript names the byUs title 'Barbie's Time'; the shareholder letter says 'Garbage Time' (letter taken as correct). The letter gives Remarried Empress premiere as Nov 3; Korean press says Nov 4 (likely time zone).",
+  "Stock reaction is from search snippets of secondary articles (StockStory) and not verified against price data.",
+  "Remarried Empress and Overgeared ranking claims are management statements at conferences; no third-party chart source was read. Netflix No. 1 claims for 'Teach You a Lesson' and 'Agent Kim Reactivated' likewise.",
+  "The Dec 4 8-K on the derivative settlement and the Nov 30 8-K on the RI Games second closing were read for facts; the settlement stipulation exhibits (terms, any payment) were not read."
+ ]
+}

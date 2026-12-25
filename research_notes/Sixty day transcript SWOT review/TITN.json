@@ -1,0 +1,58 @@
+{
+  "ticker": "TITN",
+  "company": "Titan Machinery Inc.",
+  "identity_note": "Titan Machinery (NASDAQ: TITN), largest CNH (Case IH / New Holland / Case Construction) dealer network; fiscal year ends January 31. CEO Bryan Knutson, CFO Bo Larsen.",
+  "events": [
+    {"id": "E1", "date": "2026-11-18", "event": "2026 Stephens Annual Investment Conference (NASH2026) fireside", "speakers": "Bo Larsen (CFO); host Jeff Lick (Stephens, does not cover TITN); two audience questioners", "url": "https://stockanalysis.com/stocks/titn/transcripts/801979-2026-stephens-annual-investment-conference-nash2026/", "access": "full", "words_read": 5850, "note": "Quartr transcript via StockAnalysis; read to host's closing line. Held six days before Q3 results, so no Q3 numbers were given."},
+    {"id": "E2", "date": "2026-11-24", "event": "Fiscal Q3 FY2027 earnings call (quarter ended Oct 31, 2026)", "speakers": "Bryan Knutson (CEO), Bo Larsen (CFO); analysts from B. Riley, Baird, Northland, Craig-Hallum", "url": "https://stockanalysis.com/stocks/titn/transcripts/741011-q3-2027/", "access": "full", "words_read": 5800, "note": "Quartr transcript via StockAnalysis; read prepared remarks and all Q&A through operator's closing line."}
+  ],
+  "snapshot": "Fiscal Q3 FY2027 (reported Nov 24, 2026): revenue down 15.3% to $545.7M, gross margin up 250 bps to 19.7%, net income $1.2M ($0.05/share, flat y/y), adjusted EBITDA $15.4M vs $17.2M. FY2027 guidance reaffirmed at adjusted EBITDA $17-29M and adjusted diluted loss per share $1.25-$1.75, with Australia raised, domestic ag raised, construction and Europe trimmed. Stock closed $20.38 on Nov 24 (-1.8% on the day, intraday range $18.60-$23.39) and $20.36 on Dec 24 versus $23.07 on Oct 26 (StockAnalysis price history).",
+  "strengths": [
+    {"text": "Q3 gross profit fell only 3.3% to $107.4M on a 15.3% revenue decline; gross margin rose 250 bps to 19.7% and consolidated equipment margin rose 250 bps to 10.6%.", "src": ["E2"]},
+    {"text": "Inventory $872.7M at Oct 31, down $138M (13.7%) y/y; aged used equipment is being sold and replaced with fresher high-demand new cash-crop equipment. Focus has moved from reduction to mix.", "src": ["E1", "E2"]},
+    {"text": "Floorplan and other interest expense fell 25.4% to $8.2M in Q3; full-year now guided to about $33M versus $43.1M last year. Adjusted debt to tangible net worth 1.6x against a 3.5x covenant.", "src": ["E2"]},
+    {"text": "Domestic ag pre-tax income held at $5.9M vs $6.1M despite equipment revenue down 20.7%; FY segment revenue outlook raised to down 10-15% from down 15-20% (down 12% year to date).", "src": ["E2"]},
+    {"text": "Australia revenue up 55.7% to $46.5M (43.8% constant currency); backlog building since August after good rainfall; FY growth outlook raised to 25-30% from 15-20%; pre-tax loss narrowed to $1.1M from $3.8M.", "src": ["E1", "E2"]},
+    {"text": "Construction same-store sales up 3.6% to $79.5M on infrastructure and data-center activity; rental utilization rising; FY equipment margin implied up 380 bps, already at the high end of normal; pre-tax loss $0.5M vs $1.7M.", "src": ["E1", "E2"]},
+    {"text": "Parts revenue essentially flat y/y despite growers' fix-as-fail behavior; parts and service have supplied up to 70% of gross profit dollars in the downturn (parts margin low-30s%, service low-to-mid-60s%).", "src": ["E1", "E2"]},
+    {"text": "Used equipment values have held steady all year and are improving in some categories; the gap between new and used values is no longer widening, ending the write-down pain of 2024 to mid-2025.", "src": ["E1", "E2"]}
+  ],
+  "weaknesses": [
+    {"text": "Revenue down 15.3% to $545.7M with same-store sales down 12.6%; adjusted EBITDA fell to $15.4M from $17.2M; the full year is still guided to an adjusted loss of $1.25-$1.75 per share.", "src": ["E2"]},
+    {"text": "Europe revenue down 48.5% constant currency to $61M and pre-tax income fell to break-even from $3.5M; FY outlook cut to down 35-40%. Germany wind-down removes about $43M for the year; Romania lapped EU subvention funds.", "src": ["E2"]},
+    {"text": "Ukraine softened in Q3: attacks on Black Sea ports disrupted grain exports and significantly slowed equipment sales, where Titan had entered the year expecting modest growth.", "src": ["E2"]},
+    {"text": "Operating expenses flat at $100.6M while revenue fell 15%; healthcare and variable compensation added high-single-digit millions y/y. Analysts at Baird and Craig-Hallum pressed on this; CFO said headcount cuts are largely done.", "src": ["E2"]},
+    {"text": "Domestic ag equipment margin guided to finish the year at 7.7%, still below the 8-12% normal range; Europe equipment margin about 10.5-10.6%, down almost 300 bps, with the most inventory work left.", "src": ["E2"]},
+    {"text": "Large ag industry volume this year is about half the 25-year average (prior year about 40% below); high-horsepower volume is the lowest since the 1970s, per the CFO.", "src": ["E1"]},
+    {"text": "Service revenue down modestly on lower warranty work and deferred non-essential repairs; construction FY growth trimmed to 2.5-7.5% from 5-10% because farmer customers are not buying (up about 2% year to date).", "src": ["E2"]},
+    {"text": "Year-end tax-driven buying is absent because growers lack excess income; demand rests on replacement need and technology upgrades, with corn yields average to below average in the Dakotas and Nebraska.", "src": ["E2"]}
+  ],
+  "upside": [
+    {"text": "Replacement cycle: fleet is the oldest in decades after three years far below average volumes. Management's early read for next year is flat to up modestly; CFO puts low probability on another step down.", "src": ["E1", "E2"]},
+    {"text": "Equipment margin normalization: CFO expects domestic ag to reach the bottom of the 8-12% range next year, plus improvement in Europe and Australia, though a smaller gain than this year's (FY 8.8% vs 7.3%).", "src": ["E2"]},
+    {"text": "A sustained commodity price lift from year-round E15, biodiesel crush capacity, sustainable aviation fuel, South American weather, Chinese buying or a weaker dollar would turn demand; equipment volumes track net farm income.", "src": ["E1", "E2"]},
+    {"text": "Australia: strong Q4 expected on backlog and record crops in places; New Holland added at 6 of 15 Case IH stores, with more dual-branding and consolidation opportunity ahead.", "src": ["E1", "E2"]},
+    {"text": "CNH-Kobelco construction deal (close expected by end of calendar 2027): Kobelco excavators fill Case's product gap, and CNH gets $700M, ultimately $1B, to reinvest in ag, which CEO calls a real positive.", "src": ["E2"]},
+    {"text": "Self-help: AI-based used equipment valuation, service diagnostic tools for about 750 US techs, a new CRM launching soon, extended warranty and preventative maintenance contracts to lock in parts and service share of wallet.", "src": ["E1"]},
+    {"text": "Denser Upper Midwest footprint: CFO says the next couple of years will feature more acquisitions than divestitures; region-level incentives and shared inventory target 'higher highs and higher lows' and eventual shareholder returns.", "src": ["E1"]},
+    {"text": "Lower floorplan interest and leaner inventory mean higher profit even in a flat demand year, per the CFO; FY interest saving is about $10M (my arithmetic: $43.1M less $33M).", "src": ["E1", "E2"]}
+  ],
+  "risks": [
+    {"text": "Farmer profitability in 2027 looks similar to 2026: corn, soybean and wheat prices low while fertilizer (a supply issue), diesel and seed stay high. The late-summer commodity rally has already faded.", "src": ["E1", "E2"]},
+    {"text": "The downturn could run a fourth year, as in fiscal 2015-2018; CFO concedes further deterioration is possible, and the catalysts cited (farm bill, E15, biofuels) are described by the CEO as longer-term plays.", "src": ["E1", "E2"]},
+    {"text": "Q4 equipment margin guided down to about 8.4% from 10.6% in Q3 on a higher mix of large pre-sold units; B. Riley's analyst questioned how sustainable the margin gain is.", "src": ["E2"]},
+    {"text": "Ukraine and wider Europe remain volatile: port attacks are ongoing, inventory there still needs the most work, and Romania (almost half of Europe) depends on conditions and subsidy programs.", "src": ["E1", "E2"]},
+    {"text": "Interest rates: CFO said rates will probably rise a bit; most equipment purchases are financed, and he called it a headwind at the margin. Elevated input costs were tied to the 'Iran war'.", "src": ["E1"]},
+    {"text": "Little cost room left: Baird asked whether the implied Q4 opex drop signals fiscal 2028 savings; CFO said it is accrual timing and headcount work is done. FY opex about $384M, 17.5-18% of sales.", "src": ["E2"]},
+    {"text": "OEM dependence: Case Construction passes to Kobelco control with benefits unquantified; the CEO did not answer Craig-Hallum's question on sales or margin impact. Deere and CNH program aggressiveness shifts quarter to quarter.", "src": ["E1", "E2"]},
+    {"text": "Construction growth is tied to data-center and infrastructure activity in five Upper Midwest states and to farmer buyers; CFO noted some states are rethinking data-center policy after the elections.", "src": ["E1"]}
+  ],
+  "gaps": [
+    "Only two events with management speaking were found in the window (Stephens conference Nov 18 and Q3 call Nov 24). No TV, podcast or trade-press interviews with Knutson or Larsen were found in web searches; the company IR events page returned almost no text to curl, so a missed conference appearance cannot be fully excluded.",
+    "Topics in the brief that management did not discuss in either transcript: tariffs, government/ad hoc farmer payments, and any new divestiture or store closure. Footprint comments were limited to the already-completed Germany exit and prior sale of outlying US locations.",
+    "Formal fiscal 2028 guidance was deferred to the March 2027 year-end call; 'flat to up modestly' is an informal early read.",
+    "No domestic Q4 revenue guide, cash flow, capex or buyback figures were given on the call. Slides, press release and 10-Q were not read (not transcripts).",
+    "Stock moves are from StockAnalysis daily price history. The stock fell 9.65% on Dec 7, 2026; I did not identify the cause.",
+    "Word counts are for transcript body only, measured with wc on the Quartr text served by StockAnalysis; a second source was not needed as both files reached their closing lines."
+  ]
+}

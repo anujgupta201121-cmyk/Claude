@@ -1,0 +1,247 @@
+{
+  "ticker": "IAA",
+  "company": "RB Global, Inc. (NYSE/TSX: RBA) - owner of IAA",
+  "identity_note": "SUBSTITUTION: no company trades as IAA on a US exchange (IAA, Inc. was acquired by RB Global in March 2023; stockanalysis.com/stocks/iaa resolves to RB Global). Researched RB Global (RBA), owner of IAA. CEO Jim Kessler; CFO Steve Steinberg (promoted, announced Oct 8, 2026).",
+  "events": [
+    {
+      "id": "E1",
+      "date": "2026-11-09",
+      "event": "Q3 2026 earnings call",
+      "speakers": "Jim Kessler (CEO), Steve Steinberg (CFO), Sameer Rathod (VP IR & Market Intelligence)",
+      "url": "https://stockanalysis.com/stocks/rba/transcripts/723954-q3-2026/",
+      "access": "full",
+      "words_read": 5791,
+      "note": "StockAnalysis/Quartr text, read start to operator's closing line. Motley Fool copy (fool.com/earnings/call-transcripts/2026/11/09/rb-global-rba-q3-2026-earnings-call-transcript/) downloaded and used only to check two garbled phrases."
+    },
+    {
+      "id": "E2",
+      "date": "2026-11-09",
+      "event": "Q3 2026 earnings press release (8-K Ex. 99.1) - document, not a spoken event; used for figures",
+      "speakers": "Jim Kessler (quoted)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001046102/000162828026071893/rbaq320268kex991.htm",
+      "access": "full",
+      "words_read": 5020,
+      "note": "Read the results, outlook, sector GTV/lots and income statement tables; skimmed boilerplate and reconciliations."
+    }
+  ],
+  "snapshot": "Q3 2026 (reported Nov 9): GTV +20% to $4.68B (+14% organic), automotive GTV +18% to $2.53B, service revenue +10% to $927.9M, adjusted EBITDA +13% to $370.9M, adjusted EPS $1.03 (+11%). FY26 guidance raised to GTV +14-15% (from 9-11%) and adjusted EBITDA $1,525-1,545M (low end up from $1,495M). RBA closed $95.77 on Nov 9, +2.4% on the day (StockAnalysis price history); $91.19 on Dec 24.",
+  "strengths": [
+    {
+      "text": "Automotive (IAA) GTV grew 18% to $2,528.9M in Q3; lots sold up 8% to 652.2K and average price per vehicle up about 8%, strong in both salvage and remarketed vehicles.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Management says IAA again gained net salvage market share in Q3 while industry volumes were 'somewhat stable'; Kessler credits share gains as a big part of 2026 growth.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "GSA contract is flowing through: U.S. remarketed vehicles now about 24% of automotive unit volume, with attractive per-unit revenue and profit using existing yards.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Heavy equipment and transportation GTV up 19% to $1,932.7M (9% organic), lots up 24%; growth led by North American regions and international unreserved auctions.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Operating leverage held: adjusted EBITDA +13% to $370.9M versus service revenue +10%; SG&A fell to $211.8M from $217.8M despite 20% GTV growth.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Inventory business improved: inventory sales revenue +40% to $346.5M, inventory return +56% to $18.1M, inventory rate up 54 bps to 5.2% on HE&T performance.",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "Balance sheet and returns: leverage 1.8x adjusted net debt/adjusted EBITDA after $350M of Q3 buybacks (3.9M shares); $500M repurchased year-to-date, $500M remaining.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "FY26 outlook raised again: GTV growth 14-15% (was 9-11%); adjusted EBITDA $1,525-1,545M, 9.7% growth at midpoint.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Service revenue take rate fell 186 bps to 19.8% (21.7% a year ago); nine-month take rate 20.2%, down 153 bps. Service revenue grew half as fast as GTV.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Auto salvage take rate itself fell about 40 bps: roughly 30 bps from 'commercial choices to add profitable volume' (pricing given to win volume) and 10 bps from customer mix.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Automotive lot growth slowed to 8.4% from 10.6% in Q2 even with the new customer win in for a full quarter; Stephens' Jeff Lick called it 'a little light' (analyst challenge).",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Salvage industry volume is not growing: CCC total loss frequency flat year over year at 22.8%; management cannot yet point to any pickup in assignments.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Marketplace services revenue fell 5% to $80.8M (DDI Technologies divested Q4 2025); acquisitions and divestitures cost about 40 bps of take rate.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Enterprise equipment customers are disposing less: cycling large prior-year fleet realignments and holding fleets longer because end-market activity is strong.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Adjusted EPS grew 11%, slower than EBITDA's 13%, held back by higher net interest expense and a higher adjusted tax rate. GAAP net income included a one-time $18.2M IAA excise tax refund.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Adjusted EBITDA guidance top end unchanged at $1,545M despite GTV guide rising about 4 points; my arithmetic: adjusted EBITDA/GTV fell to 7.9% from 8.4%.",
+      "src": [
+        "E2"
+      ]
+    }
+  ],
+  "upside": [
+    {
+      "text": "Total loss frequency tailwind: repair-cost inflation still outpaces used-vehicle inflation, and private auto insurance inflation has declined, which historically brings back claims and salvage assignments (Rathod: leading indicators 'have inflected in our favor').",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Whole-car/remarketed 'slightly distressed' vehicles: Kessler is 'really excited' to grow it; early buyer crossover between salvage and GSA buyers supports higher ASPs across IAA inventory.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Fee harmonization began in Q4 2026 on acquired businesses (J.M. Wood, Blackmon and similar equipment deals), a multi-year effort to lift them toward legacy Ritchie take rates.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Service attachment on BigIron and agriculture: financial services, transportation and data planned, which should raise take rates from acquired levels over time.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "One Marketplace: Buy Now and Make Offer launched on rbauction.com in late October 2026, adding fixed-price and negotiated sales to capture more of sellers' disposition spend.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "M&A pipeline: Kessler 'very excited', sees 'a lot of opportunity' globally; 1.8x leverage leaves capacity. No targets or timing given.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Q4 implied adjusted EBITDA of about $404-424M (my arithmetic: guidance less $1,120.8M nine-month actual) versus $370.9M in Q3; outlook assumes no named upside items and management guided take rate flat.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "New leadership structure (announced Oct 8, 2026) is pitched as translating 'directly to the P&L' through faster decisions, service revenue growth and margin expansion over five years.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "FinCEN report (mid-October 2026) on suspicious transactions at auctions: two analysts pressed. Kessler would not directly say whether RB Global is under investigation, only 'if we had anything to disclose, we would disclose it'.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Buyer-compliance exposure is ongoing by management's own account: 'as you close one hole, another hole opens'; tighter know-your-customer rules could affect IAA's international buyer base (my inference on the buyer impact).",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Take rate may keep falling: Q4 guided 'broadly consistent' with Q3's 19.8%, and growth is deliberately skewed to lower-rate GSA, acquired and real estate volume.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Salvage share gains are being partly bought with price (30 bps of take rate); management said share will have 'pluses and minuses' and gave no carrier-level detail.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Baird's Craig Kennison challenged whether harmonizing take rates leaves segments uncompetitive; fee increases on acquired customers risk attrition, which is why retention comes first.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Guarantee/at-risk contracts rose 61% (NBCM analyst Sytchev's figure); CFO says 'nothing systemic', but more principal exposure if equipment prices fall.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "No 2027 visibility: management declined to comment on enterprise customers' 2027 disposition plans (CIBC question) and gave no 2027 outlook; the HE&T business is 'lumpy'.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Newly promoted CFO and a reshaped leadership team create execution and continuity risk; ASP strength, about half of automotive GTV growth by my arithmetic, is a macro factor that can reverse.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "gaps": [
+    "SUBSTITUTION: IAA is not a listed ticker. All findings are for RB Global (RBA); IAA results are only disclosed as the Automotive sector GTV and lots, with no segment profit.",
+    "Only one management speaking event exists in the Oct 26 - Dec 25, 2026 window: the Nov 9 Q3 call. RB Global's IR events feed lists no conference appearances after the March 3, 2026 Raymond James conference; SEC filings in the window show only the Nov 9 8-K and 10-Q; web searches found no interviews or podcasts with Kessler, Steinberg or Rathod. An unlisted bank conference appearance cannot be ruled out.",
+    "Not addressed on the call, so not covered here: Copart by name or any quantified salvage share figure; named insurance carrier wins or losses (only 'the new agreement'/'big contract win' and GSA); tariffs; catastrophe volumes; cash flow or debt detail beyond 1.8x leverage.",
+    "The mid-October 2026 FinCEN report referenced by Barclays and Northcoast was not located (one web search of FinCEN listings found no salvage-auction item); its contents are unverified and I know it only from the analysts' questions.",
+    "The 61% rise in guarantee contracts is an analyst's figure from the call; I did not verify it in the 10-Q, which I did not read.",
+    "The Q3 slide deck and the 10-Q were not read. Sector names changed in Q2 2026: 'CC&T' is now 'Heavy Equipment & Transportation' with prior periods recast.",
+    "Press release says prior EBITDA outlook was $1,495-1,545M; the call gave only '9.7% growth at the midpoint'. No conflict found between the transcript and the release."
+  ]
+}

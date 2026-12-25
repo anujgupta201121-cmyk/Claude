@@ -1,0 +1,263 @@
+{
+ "ticker": "NMRK",
+ "company": "Newmark Group, Inc.",
+ "identity_note": "Nasdaq: NMRK, commercial real estate adviser controlled by Cantor Fitzgerald. CEO Barry Gosin (stepping down Dec 31, 2026; successor not yet named in any filing found), CFO Michael Rispoli, COO Lou Alvarado.",
+ "events": [
+  {
+   "id": "E1",
+   "date": "2026-10-29",
+   "event": "Q3 2026 earnings call",
+   "speakers": "Barry Gosin (CEO), Mike Rispoli (CFO), Lou Alvarado (COO), Jason McGruder (IR)",
+   "url": "https://stockanalysis.com/stocks/nmrk/transcripts/718505-q3-2026/",
+   "access": "full",
+   "words_read": 4495,
+   "note": "In window. Quartr text via StockAnalysis, read to operator's closing line. Short call: six analysts."
+  },
+  {
+   "id": "E2",
+   "date": "2026-10-29",
+   "event": "Commercial Observer write-up of Q3 call",
+   "speakers": "Quotes from Gosin and call",
+   "url": "https://commercialobserver.com/2026/10/newmark-q3-earnings-revenue/",
+   "access": "writeup_only",
+   "words_read": 450,
+   "note": "Not a separate event; read for segment dollar figures. Misattributes an Alvarado quote to Gosin and omits that the $2bn 2029 target is management and servicing only."
+  },
+  {
+   "id": "E3",
+   "date": "2026-10-30",
+   "event": "Bisnow write-up of Q3 call",
+   "speakers": "Quotes from Rispoli and Gosin",
+   "url": "https://www.bisnow.com/news/national/capital-markets/newmark-cuts-outlook-despite-record-third-quarter-earnings",
+   "access": "writeup_only",
+   "words_read": 350,
+   "note": "Not a separate event. Publication date approximate. Contains errors: prints revenue as $937M and describes the 2027 +/-10% as revenue, not earnings."
+  },
+  {
+   "id": "E4",
+   "date": "2026-10-29",
+   "event": "Q3 2026 earnings release (8-K Ex. 99.1), outlook table and share count only",
+   "speakers": "n/a (document)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1690680/000162828026068053/nmrkex991secversion.htm",
+   "access": "partial",
+   "words_read": 1500,
+   "note": "Not a transcript. Read only the outlook table and share-count table (about 10% of 12,900 words) to verify prior guidance."
+  }
+ ],
+ "snapshot": "Q3 2026 (reported Oct 29): record third-quarter revenue $973.2M (+12.7%), adjusted EBITDA $166.4M (+14.6%), adjusted EPS $0.48 (+14.3%). FY26 guidance was cut to revenue $3.7-3.8B (from $3.775-3.875B), adjusted EBITDA $629-667M (from $656-694M), adjusted EPS $1.80-1.90 (from $1.87-1.98), with an informal view that 2027 earnings land within +/-10% of 2026. Stock: closed $10.76 on Dec 24, 2026 (StockAnalysis); a StockStory report of a 7.2% drop to $11.20 right after the release is unverified against a closing price.",
+ "strengths": [
+  {
+   "text": "Management services, servicing fees and other revenue rose 18.3% in Q3, the fifth consecutive record quarter; helped by organic outsourcing growth, Valuation & Advisory and six acquisitions since Q3 2025.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Leasing revenue rose 26.5% to $308.6M, its best third quarter ever, led by AI, data centre and technology tenants plus industrial and office on the West Coast and in Texas.",
+   "src": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "text": "Investment sales volumes rose 33.4% in Q3, led by senior and affordable housing, industrial and retail; management says Newmark ranks number two in US investment sales for the first nine months of 2026.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Recurring businesses are about 40% of year-to-date revenue, up from 24% in 2017; US commercial and multifamily origination share has gone from under 2% in 2014 to around 10%.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Trailing 12-month adjusted free cash flow $336.8M; employee loan issuance fell 36.9% in the first nine months as capital shifts from recruiting to acquisitions.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Balance sheet: $240M cash, $877.5M corporate debt, 1x net leverage at September 30, 2026.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Bought back 3.9M shares for $59.4M late in Q3 (about $15.23 a share, my arithmetic); board reauthorised the $400M buyback on October 28, 2026.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Gained over 70 basis points of combined Fannie Mae and Freddie Mac market share over the trailing 12 months.",
+   "src": [
+    "E1"
+   ]
+  }
+ ],
+ "weaknesses": [
+  {
+   "text": "FY26 guidance cut on October 29: revenue midpoint down $75M, adjusted EBITDA down $27M at both ends, adjusted EPS to $1.80-1.90 from $1.87-1.98, blamed on timing and certainty of deal closings.",
+   "src": [
+    "E1",
+    "E4"
+   ]
+  },
+  {
+   "text": "Capital markets revenue fell 4.4% in Q3 to $288.2M from $301.3M, the only segment to decline, as lower origination activity offset the rise in investment sales.",
+   "src": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "text": "GSE industry activity fell about 30% in Q3; multifamily debt shifted to non-GSE lenders, and the CFO does not expect the agencies to reach their caps this year or a Q4 pickup.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Deals are taking longer to close: the COO said a further 50 basis point rise in rates gives buyers room to retrade and has pushed cap rates up and values down.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Q3 adjusted free cash flow was down about 10% year on year excluding last year's roughly $42M net settlement, which the CFO put down to timing.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Expenses grew faster than revenue in Q3: total expenses up 13.5% against revenue up 12.7% (10.8% excluding pass-through items); adjusted tax rate rose to 12.9% from 12.1%.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Only about 13% of revenue comes from outside the US, against more than double or triple that share at large full-service peers.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "No CEO successor had been named on the call, two months before Gosin's December 31 exit after 47 years; internal and external candidates were still being evaluated.",
+   "src": [
+    "E1",
+    "E3"
+   ]
+  }
+ ],
+ "upside": [
+  {
+   "text": "Management and servicing target of more than $2B of annual revenue in 2029, which management says implies double-digit growth; recurring businesses expected to keep growing double digits in 2027.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "CFO's 2027 upside case: capital markets pain in the first half, then recovery in the seasonally largest second half, puts earnings at the high end of +/-10%; base case is 'a pretty good year'.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "International expansion across nearly all service lines over the next 18-24 months, which management says also makes Newmark more credible for global occupier outsourcing mandates it is now pitching and winning more often.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Data centres: Gosin called the pipeline 'incredibly robust' and said nobody has walked, 'they've just moved the table'; the COO sees data centre leasing ramping with running room in powered land.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Further buybacks flagged given 1x leverage and the lower share price, under the reauthorised $400M programme; acquisitions in recurring businesses are excluded from guidance and the 2027 range.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "GSE volumes could recover in 2027: the CFO noted the agencies have a mandate to push more volume, though he framed it as a hope.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Operating leverage in management services: the COO said fixed costs are already spent, so margin should improve as revenue grows and cross-selling from leasing and capital markets continues.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Analyst view (Jade Rahmani, KBW): the capital markets outlook looks too severe given improving office fundamentals and healthy industrial, retail and hospitality; multifamily, about 35% of the market, is the main problem.",
+   "src": [
+    "E1"
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "text": "CFO's downside case for 2027: sustained rate volatility and a rising 10-year Treasury through next year could cut capital markets by 20-30% and earnings by up to 10% from 2026.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Management expects industry capital markets volumes to be down through at least the first half of 2027, with slower Q1 and Q2 depending on elections and rates.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Leasing growth expected to slow to single digits in 2027 from strong double digits; Class A vacancy is in single digits across major markets, so supply of space is the constraint.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Data centre deals are being delayed by local opposition and the election; Gosin called it temporary, but timing is uncertain and management declined to quantify data centre leasing in Q3.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "CEO succession: Gosin said a choice would come within 60 days; Piper Sandler's Goldfarb asked whether an outsider could preserve the culture and got no substantive answer.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Goldman's Blouin asked about decremental margins if capital markets falls sharply; the COO did not quantify them and said investment spending and global expansion will continue regardless.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Large institutional portfolio and M&A advisory deals are lumpy and hard to time; Q4 is normally the largest capital markets quarter, so slippage would hit the reduced FY26 range.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Adjusted earnings tax rate guided to 13-15% for FY26 against 11.4% in 2025, a drag on EPS growth; outlook also assumes no meaningful share price change from the October 28 close.",
+   "src": [
+    "E1",
+    "E4"
+   ]
+  }
+ ],
+ "gaps": [
+  "Only one management speaking event was found in the window: the October 29 Q3 call. StockAnalysis lists no conference sessions for NMRK after the September 16, 2026 annual meeting, and web searches found no investor conference appearance or CEO/CFO interview (CNBC, Bloomberg, Commercial Observer, Bisnow, The Real Deal) dated October 26 - December 25, 2026.",
+  "The company IR site (ir.nmrk.com events and press release pages) returned 'Your request was blocked' to both curl and Playwright, so the official events calendar could not be checked. nmrk.com press release page returned no usable text to curl.",
+  "CEO successor: the SEC submissions feed shows no 8-K after October 29, 2026 (only a 10-Q on Nov 6, 13G filings and a Form 4 on Dec 17), and searches found no announcement, so as of this review no successor appears to have been named despite the year-end target. Not confirmed from the company's own press page.",
+  "Cantor and Lutnick family governance or ownership was not discussed at all on the Q3 call, so nothing on it appears in the quadrants. The release share-count table shows Cantor units of 19.0M in the 252.7M fully diluted count. The 10-Q was downloaded but not read.",
+  "Free cash flow conflict inside the transcript: prepared remarks say trailing 12-month adjusted free cash flow rose 16% to $336.8M; in Q&A the CFO is transcribed as saying 'up almost 36%'. Likely a transcription error; 16% used.",
+  "Bisnow prints Q3 revenue as $937M (transcript and release: $973.2M) and describes the 2027 +/-10% view as revenue; the CFO said earnings. Commercial Observer attributes Alvarado's 'Capital Markets is not going away' answer to Gosin.",
+  "Stock reaction not verified: StockStory's 7.2% drop to $11.20 is an intraday report from a search snippet, and Earnings Whispers gives an October 28 close of $12.06; neither was checked against price history. Dec 24 close of $10.76 is from the StockAnalysis page header.",
+  "Margins by segment, the dividend, and the mix of data centre revenue were not given on the call."
+ ]
+}

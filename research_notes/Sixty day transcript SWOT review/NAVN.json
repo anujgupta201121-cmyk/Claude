@@ -1,0 +1,273 @@
+{
+  "ticker": "NAVN",
+  "company": "Navan, Inc.",
+  "identity_note": "Navan (NASDAQ: NAVN), AI-powered corporate travel and expense platform, formerly TripActions; CEO and co-founder Ariel Cohen, CFO Aurélien Nolf, President Michael Sindicich.",
+  "events": [
+    {
+      "id": "E1",
+      "date": "2026-12-08",
+      "event": "Q3 FY2027 earnings call (quarter ended Oct 31, 2026)",
+      "speakers": "Ariel Cohen (CEO), Aurélien Nolf (CFO), Michael Sindicich (President), Erin Rheaume (IR)",
+      "url": "https://stockanalysis.com/stocks/navn/transcripts/748308-q3-2027/",
+      "access": "full",
+      "words_read": 9413,
+      "note": "Quartr transcript via StockAnalysis, read from operator opening to operator closing line, including 10 analyst Q&A turns and 3 retail-shareholder questions. Spoken prepared remarks were short; the longer written prepared remarks and slides sit on investors.navan.com, which returned 403."
+    },
+    {
+      "id": "E2",
+      "date": "2026-12-08",
+      "event": "Q3 FY2027 earnings press release with financial tables (supporting document, not a spoken event)",
+      "speakers": "Quotes from Ariel Cohen (CEO), Aurélien Nolf (CFO)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/navan-announces-strong-third-quarter-210500041.html",
+      "access": "full",
+      "words_read": 5089,
+      "note": "Business Wire release as carried by Yahoo Finance; highlights, outlook, income statement, balance sheet, cash flow and non-GAAP reconciliations read. SEC EDGAR copy returned 403 (undeclared automated tool); Benzinga copy 403."
+    },
+    {
+      "id": "E3",
+      "date": "2026-12-09",
+      "event": "Skift article on the earnings call: 'Navan Says the Ground Stop Proved What Personal AI Agents Can't Do'",
+      "speakers": "Ariel Cohen (CEO), quoted from E1",
+      "url": "https://skift.com/2026/12/09/navan-says-the-ground-stop-proved-what-personal-ai-agents-cant-do/",
+      "access": "partial",
+      "words_read": 450,
+      "note": "Paywalled after the third paragraph; read the Skift Take, opening paragraphs and the open 'Key Points/Summary' box (roughly a third of the article). Not an interview: it reports the call."
+    },
+    {
+      "id": "E4",
+      "date": "2026-12-02",
+      "event": "BTN Group Business Travel Hall of Fame induction speech by Ariel Cohen, Plaza Hotel, New York",
+      "speakers": "Ariel Cohen (CEO); Shai Weiss (Navan director) introduced",
+      "url": "https://navan.com/blog/ariel-cohen-inducted-into-btn-hall-of-fame",
+      "access": "writeup_only",
+      "words_read": 330,
+      "note": "No transcript; Navan's own blog write-up dated Dec 4, 2026. No financial content."
+    }
+  ],
+  "snapshot": "Q3 FY2027 (Oct quarter): revenue $273M (+40%), GBV $3.8B (+46%), payment volume $1.6B (+43%), non-GAAP operating margin 19%, first positive GAAP operating income ($2M), GAAP net loss $9M. FY2027 guide raised to revenue $963-965M (+37%) and non-GAAP operating income $100-101M; preliminary FY2028 view is mid-30s% revenue growth with margin expansion. Stock closed $28.75 on Dec 8 and $33.84 on Dec 9 (+17.7%), $32.70 on Dec 24 (StockAnalysis price history).",
+  "strengths": [
+    {
+      "text": "Q3 revenue $273M, +40% (29% growth a year earlier); usage revenue $251M (+40%), subscription $22M (+48%); GBV $3.8B (+46%); payment volume $1.6B (+43%).",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Non-GAAP gross margin 78% vs 74%; non-GAAP operating income $52M, 19% margin vs 13%; first-ever positive GAAP operating income, $2M vs a $79M loss.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "New signed GBV in the sales-led motion reached a record $4.4B over the trailing 12 months, +72%; Q3 growth came mostly from customers signed in fiscal 2026.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Strongest enterprise quarter: six new S&P 500 customers, a Fortune 50 food-and-beverage/consumer goods company (largest customer ever), United Airlines, Dentsu International, Investec, Wise; 80% of sales-led wins were non-tech companies.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Ava most recently resolved about 64% of customer interactions; over 80% of AI calls run on Navan's own models (over 50% last quarter); management credits this for the gross margin gain.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Retention and cross-sell: 98% gross revenue retention reported last year and 'trending positively'; about half of sales-led customers use three or more products; Netflix added expense management.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Product-led growth revenue roughly doubled year over year; sales-led payback is under two years; CSAT 96%, NPS 45, Navan Edge NPS 76.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Balance sheet at Oct 31, 2026: cash $593M plus short-term investments $167M (my sum: $760M) against $136M warehouse facilities and a $6M ABL; interest expense fell to $2.9M from $15.5M.",
+      "src": [
+        "E2"
+      ]
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Still a GAAP net loss: $9.5M in Q3 and $59.1M for nine months, after a $4.0M debt extinguishment loss and $3.5M tax expense in the quarter.",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "Free cash flow was negative $1.3M in Q3 and only $8.6M for nine months, far below $92.6M of nine-month non-GAAP operating income; receivables absorbed $49.9M in Q3.",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "Stock-based compensation-related charges were $41.2M in Q3, about 15% of revenue (my arithmetic), and $122.4M for nine months; diluted non-GAAP share count 282M.",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "The 19% Q3 non-GAAP operating margin included a $4.6M one-time item; excluding it the margin was 17%, per the CFO. The item was not described.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Usage yield (revenue as a share of GBV) keeps falling: GBV grew 46% versus revenue 40%; analysts tied the pressure to Reed & Mackay migration and enterprise mix.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Thin presence at the very top: an analyst cited industry data showing one or two of the top 100 corporate travel budgets; management said it has deliberately not chased the largest accounts.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "Q4 is seasonally weak: guide implies non-GAAP operating income of $7.5-8.5M, a 3% margin, versus 19% in Q3; revenue steps down to $237-239M from $273M.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Litigation-related costs appeared for the first time as a non-GAAP exclusion, $0.7M in Q3; acquisition-related costs were $5.8M and $24.5M of cash went to an acquisition.",
+      "src": [
+        "E2"
+      ]
+    }
+  ],
+  "upside": [
+    {
+      "text": "Signed-but-unramped backlog: the largest-ever customer is 'not yet anywhere' in the financials, and much of the $4.4B signed GBV is still to launch; CFO says most selling for FY2028 growth is done.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Guidance history suggests conservatism: FY2027 began in March at 24% growth and $60M non-GAAP operating income and now stands at 37% and over $100M. The mid-30s FY2028 view is preliminary.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Payments: growth has accelerated each quarter since the IPO per Needham's analyst; most volume comes from FY2026 adopters; a further warehouse credit line was added on better terms.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Meetings and events: integrated product now being sold, with customers signing for next year's events; management sizes it at about 30% of business travel and may start reporting on it next year.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Mega-enterprise entry: the food-and-beverage win is intended as a 'landmark', referenceable account; RFP volume is up triple-digit percent year to date, with rising win rates and ASPs.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Navan Edge is the fastest-growing product ever by revenue and bookings with 'consumer-grade' repeat use, yet no significant FY2027 contribution is assumed; engagement metrics are not disclosed.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Further margin levers: management expects gross margin to keep expanding and sees leverage in G&A and R&D; FY2027 revenue growth plus margin equals 47 on the CFO's 'rule of 40' maths.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Navan Anywhere distribution: booking through Slack (launched), closed beta in WhatsApp and iMessage, and access via Google, OpenAI and Claude; direct airline and Hilton connections feed its models.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "Tough comparisons: Goldman's analyst asked how Navan 'comps the comp' in year two; the answer was qualitative. Mid-30s FY2028 growth is a preliminary range, with formal guidance due at Q4 results.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Citi's analyst asked how much of FY2028 is already booked versus dependent on new RFPs and whether the methodology differed; the CFO gave no split, saying only 'it's early days'.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Management declined to guide usage yield for FY2028, calling it 'not an interesting metric'; faster enterprise and PLG growth mechanically lowers yield, so revenue may keep lagging GBV.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Price dependence: airfares are 'significantly higher' than last year since the Q1 Middle East crisis and Q4 guidance assumes stable elevated prices; a fare decline would cut GBV growth.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Agentic competition: analysts asked about consumer personal agents; Skift's take is that mocking the 'cute bot' holds only until such bots gain the same authorized supplier access.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "Sales and marketing will keep rising to fund FY2029 growth, and Edge marketing is in that line; the BofA question on how much gross margin upside remains went unquantified.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Payments carries credit and funding exposure: corporate card receivables rose to $273M from $206M since January, funded by $136M of warehouse facilities; provision for doubtful accounts was $8.7M over nine months.",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "Execution and legal: ramping the largest-ever global account while protecting NPS, migrating Reed & Mackay customers to Navan Pro (question not answered), and litigation costs that were not discussed on the call.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "gaps": [
+    "investors.navan.com returned 403 for every request, so the written prepared remarks, supplemental slides (including new cohort-stacking charts the CFO pointed to) and the IR events calendar were not read.",
+    "No investor conference session in the window was found: StockAnalysis lists nothing for NAVN between the Sep 10 Goldman Sachs conference and the Dec 8 call, and web searches found no November or December conference announcement. The IR events page could not be checked, so this is not confirmed. An analyst referred to having management 'on the road' (date unknown).",
+    "No dedicated interview with Ariel Cohen or Aurélien Nolf dated Oct 26 - Dec 25 was found on CNBC, Bloomberg, Skift, BTN or podcasts. The Travolution 'Big Interview' with Nolf was conducted Jul 9, 2026 and published Jul 20, so it is outside the window and not used. A Business Travel News Europe article on Navan's large-enterprise strategy returned 403; its date is unknown.",
+    "Skift article (E3) is paywalled; about a third was readable.",
+    "Litigation was not raised on the call. The only evidence read is the $0.7M 'litigation-related costs' line in the release; the status of the IPO securities class action (McCown v. Navan, N.D. Cal.) was seen only in web-search snippets dated Feb-Apr 2026 and is unverified. The 10-Q was not read (SEC EDGAR refused the request).",
+    "The $4.6M one-time item in Q3 non-GAAP operating income was not explained on the call and is not identifiable in the release tables.",
+    "Conflicts between call and release: Cohen said United chose Navan for employee 'business travel', while the release limits it to hotel and lodging; Cohen said Netflix added expense management and travel payments, while the release says it already used travel payments and added expense management. Cohen called the largest customer a food and beverage company; the release says Fortune 50 consumer goods company.",
+    "Free cash flow, SBC and balance-sheet figures come from the release tables, not from the call, where none of them was discussed. No FY2028 margin or free cash flow number was given.",
+    "Acquisition in the quarter ($24.5M cash) was not named in anything read."
+  ]
+}

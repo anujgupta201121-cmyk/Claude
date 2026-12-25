@@ -1,0 +1,267 @@
+{
+ "ticker": "EFOR",
+ "company": "Everforth, Inc. (formerly ASGN Incorporated)",
+ "identity_note": "NYSE: EFOR, IT consulting/digital engineering firm renamed from ASGN (name-change 8-K filed April 24, 2026; same SEC CIK 890564). CEO Ted Hanson, President Shiv Iyer, CFO Marie Perry, all on the Oct 28 call.",
+ "events": [
+  {
+   "id": "E1",
+   "date": "2026-10-28",
+   "event": "Q3 2026 earnings call (prepared remarks and full Q&A)",
+   "speakers": "Ted Hanson (CEO), Shiv Iyer (President), Marie Perry (CFO), Kimberly Esterkin (IR); analysts from BMO, Jefferies, William Blair, UBS, Wells Fargo, Truist, Baird",
+   "url": "https://stockanalysis.com/stocks/efor/transcripts/718661-q3-2026/",
+   "access": "full",
+   "words_read": 8084,
+   "note": "StockAnalysis/Quartr transcript, complete through the operator's closing line. Company prepared-remarks PDF (3,220 words) also downloaded as a cross-check."
+  },
+  {
+   "id": "E2",
+   "date": "2026-10-28",
+   "event": "Q3 2026 earnings release (8-K Ex. 99.1) and supplemental materials deck",
+   "speakers": "Written documents; quote from Ted Hanson",
+   "url": "https://www.sec.gov/Archives/edgar/data/890564/000089056426000054/earningsrelease-q326.htm",
+   "access": "full",
+   "words_read": 6611,
+   "note": "Not a transcript. Release 3,303 words plus supplemental PDF 3,308 words (https://s21.q4cdn.com/619356522/files/doc_financials/2026/q3/Everforth-Q3-2026-Supplemental-Materials.pdf). Used for segment tables the call did not recite."
+  },
+  {
+   "id": "E3",
+   "date": "2026-11-16",
+   "event": "Press releases: $500M senior notes due 2031 offering announced (Nov 16) and withdrawn (Nov 18)",
+   "speakers": "Written company statements, no executive quoted",
+   "url": "https://s21.q4cdn.com/619356522/files/doc_news/Everforth-Inc--Announces-Withdrawal-of-Proposed-Senior-Notes-Offering-2026.pdf",
+   "access": "full",
+   "words_read": 851,
+   "note": "Not a transcript; no call was held. Launch release read from the SEC 8-K exhibit (529 words), withdrawal from the company PDF (322 words). Withdrawal release is dated Nov 18 (7:55 pm per the IR feed); the stock reaction came Nov 19."
+  },
+  {
+   "id": "E4",
+   "date": "2026-12-22",
+   "event": "Press release and 8-K: brand unification, about $305M trademark impairment, narrowed Q4 2026 guidance",
+   "speakers": "Written; quote from Ted Hanson",
+   "url": "https://www.sec.gov/Archives/edgar/data/890564/000089056426000062/pressrelease122226.htm",
+   "access": "full",
+   "words_read": 1955,
+   "note": "Not a transcript; no call was held. Press release 1,164 words plus 8-K body 791 words (Items 2.06 and 7.01)."
+  }
+ ],
+ "snapshot": "Q3 2026 (reported Oct 28): revenue $1,031.4M, up 2.0% y/y, adjusted EBITDA $106.3M (10.3% margin, vs 11.1% a year earlier), adjusted EPS $1.11 vs $1.31; all above or at the top of guidance. On Dec 22 the company narrowed Q4 guidance to revenue $975-985M and adjusted EBITDA $97.5-102.5M (margin midpoint 10.2%, from 10.0%) and announced a ~$305M non-cash trademark write-off. Per StockAnalysis's price history the stock closed $38.74 on Oct 28, fell 4.5% on Oct 29, fell 10.1% to $29.03 on Nov 19 after the notes offering was pulled, and closed $36.64 on Dec 24.",
+ "strengths": [
+  {
+   "text": "Q3 revenue $1,031.4M and adjusted EBITDA $106.3M both beat the top of guidance; 10.3% margin was at the top of the range. Revenue grew 2.0% y/y, the first clear growth quarter in the 2024-2026 table.",
+   "src": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "text": "Federal awards of $584.4M gave a 1.9x quarterly book-to-bill; backlog rose to about $2.9B (2.5x trailing revenue) and federal revenue grew 3.8% y/y to $311.5M.",
+   "src": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "text": "TMT revenue up 14.6% y/y and 8.6% sequentially to $157.1M, driven by frontier AI labs and hyperscalers; data-center services work spans the four largest hyperscalers and now extends to robotics.",
+   "src": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "text": "Security and risk bookings up over 40% year to date versus the first nine months of 2025, with the pipeline up mid-teens since quarter end.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Partner-influenced bookings are approaching the high-40s to 50% range among top consulting partners; average consulting deal size has risen for three straight quarters, per Iyer.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Adjusted EBITDA margin has climbed each quarter in 2026: 8.6% in Q1, 9.6% in Q2, 10.3% in Q3; commercial segment margin recovered from 8.6% to 10.9%.",
+   "src": [
+    "E2"
+   ]
+  },
+  {
+   "text": "Debt reduced by $52.8M in Q3, including $9.0M of the 2028 notes bought at a discount; cash $147.5M and about $227M of revolver availability at Sept 30.",
+   "src": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "text": "Dec 22 update held the $980M Q4 revenue midpoint and raised the adjusted EBITDA margin midpoint to 10.2% from 10.0%; adjusted EPS range moved to $1.02-1.10 from $0.95-1.11.",
+   "src": [
+    "E4"
+   ]
+  }
+ ],
+ "weaknesses": [
+  {
+   "text": "Profitability is still well below last year: Q3 adjusted EBITDA $106.3M vs $112.6M, adjusted EPS $1.11 vs $1.31, GAAP net income $23.1M vs $38.1M; nine-month adjusted EPS $2.70 vs $3.40.",
+   "src": [
+    "E2"
+   ]
+  },
+  {
+   "text": "Gross margin fell 110 bps y/y to 28.3%; commercial down 130 bps to 31.9% on less permanent placement, Mexico currency effects and a mix shift to lower-margin cloud and infrastructure work.",
+   "src": [
+    "E2"
+   ]
+  },
+  {
+   "text": "Free cash flow $46.5M in Q3 vs $72.0M a year earlier, only about 44% of adjusted EBITDA against a 60-65% full-year target; nine-month free cash flow $101.9M vs $194.4M.",
+   "src": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "text": "Net leverage 3.1x against a target of 2.5x or below; long-term debt $1,391.0M vs $1,169.4M at year-end 2025 after the Quinnox deal; no share repurchases in Q3.",
+   "src": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "text": "Three of five commercial industries shrank y/y: Healthcare down 7.2%, Consumer & Industrial down 2.3%, Financial Services down 1.9%. Commercial growth overall was only 1.2%.",
+   "src": [
+    "E2"
+   ]
+  },
+  {
+   "text": "Defense and Intel, the largest federal customer group, fell to $121.5M from $130.7M a year earlier (about 7% down, my arithmetic); federal trailing-twelve-month book-to-bill is still 0.9x.",
+   "src": [
+    "E2"
+   ]
+  },
+  {
+   "text": "Commercial consulting quarterly book-to-bill dropped to 0.9x in Q3 from 1.4x in Q2, taking the trailing figure to 1.1x from 1.2x. The call cited only the trailing 1.1x.",
+   "src": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "text": "Legacy staffing brands (CyberCoders, Creative Circle) are still declining year over year and only 'sequentially stable'; management does not view them as near-term growth drivers.",
+   "src": [
+    "E1"
+   ]
+  }
+ ],
+ "upside": [
+  {
+   "text": "Hanson said Q3's $584.4M of federal awards get little or no credit in Q4 revenue guidance and should have a bigger impact from Q1 2027 as the work ramps.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Three-year plan targets adjusted EBITDA margin of 12.5% or slightly higher by end-2028, helped by $80M of transformative cost savings; Hanson: 'no glass ceiling' as commercial mix improves.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Strategic planning costs are falling: $12.8M in Q1, $9.8M in Q2, $8.3M in Q3, $6.0-7.5M guided for Q4, then 'normalized' in 2027, which should lift free cash flow conversion.",
+   "src": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "text": "Commercial cybersecurity described as 'just scratching the surface', leveraging federal credentials into healthcare and financial services, plus AI-governance-as-a-service offerings.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Quinnox offshore platform is producing early revenue synergies and longer-duration managed-services contracts; management says it gives a seat at tables the company previously could not reach.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "New work is booking at better gross margins with more fixed-fee and outcome-based pricing, per Hanson; Google Cloud named as a partnership with room to grow.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Brand unification under one Everforth name (board approved Dec 21) is pitched as improving cross-selling and efficiency; Q4 SG&A guidance fell to about $205.4M from $210.9M.",
+   "src": [
+    "E4",
+    "E2"
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "text": "Refinancing: the $500M 2031 notes deal was pulled Nov 18 because terms 'do not reflect the strength of its business'. $541.0M of 4.625% notes still mature May 2028; stock fell 10.1% on Nov 19.",
+   "src": [
+    "E3",
+    "E2"
+   ]
+  },
+  {
+   "text": "Any new financing is likely to cost more than 4.625% (my inference from the withdrawal); interest expense already rose to $20.2M in Q3 from $17.4M a year earlier.",
+   "src": [
+    "E3",
+    "E2"
+   ]
+  },
+  {
+   "text": "Q4 revenue midpoint of $980M is flat with Q4 2025's $980.1M (my comparison) and adjusted EBITDA midpoint $100M is below last year's $107.9M. Baird's Marcon pressed on the deceleration; Hanson rejected 'conservatism'.",
+   "src": [
+    "E1",
+    "E2",
+    "E4"
+   ]
+  },
+  {
+   "text": "Dec 22 update cut the Q4 gross margin range to 28.0-28.4% from 28.4-28.7%; the higher EBITDA margin comes from lower SG&A, so mix pressure on gross margin is continuing.",
+   "src": [
+    "E4",
+    "E2"
+   ]
+  },
+  {
+   "text": "Client budgets for 2027 expected to be 'steady' and the 'same as 2026', with no view until January-February; guidance assumes no deterioration in markets served.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "About $305M trademark write-off produces a Q4 GAAP net loss of roughly $4.92 per share; the release flags risks in executing the brand transition and retaining employees and customers.",
+   "src": [
+    "E4"
+   ]
+  },
+  {
+   "text": "Federal concentration: more than 70% of federal work is defense, intel and national security; civilian growth came from 'a couple accounts', federal revenue is guided down sequentially in Q4, and awards are lumpy.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "ServiceNow practice (GlideFast) is growing more slowly than Workday and Salesforce, and rates have been flat since mid-year, so growth depends on volume and mix.",
+   "src": [
+    "E1"
+   ]
+  }
+ ],
+ "gaps": [
+  "No investor conference, fireside, investor day or business-update call by Everforth was found in the Oct 26 - Dec 25 window. The company IR events feed lists only the Oct 28 earnings call for the second half of 2026, and StockAnalysis lists no conference transcript after the June 3 William Blair session.",
+  "No TV, podcast or print interview with Ted Hanson, Shiv Iyer or Marie Perry in the window turned up in three web searches. So only one event with spoken management commentary exists; E2-E4 are written documents, read in full but not transcripts.",
+  "There was no call for the notes withdrawal or the Dec 22 guidance update, so management has not been questioned publicly on the failed refinancing, the alternatives for the 2028 notes, or the impairment.",
+  "Federal wins announced after the call (NGA extension with potential value above $200M on Nov 3, a $163M DARPA MXO contract on Nov 17, SEC CyberWatch recompete on Dec 9) were seen only as headlines in the IR feed; their text was not read, so they are not in the upside bullets.",
+  "Q4 net income guidance low end: the Oct 28 release says $17.9M, the call transcript has the CFO saying $19.7M; probably a transcription error. Superseded by the Dec 22 net loss guidance.",
+  "The 10-Q filed Oct 30 was not read.",
+  "Price conflict: StockAnalysis's price-history table shows a Dec 24 close of $36.64 (+1.66%), while the header of its transcripts page showed $37.87 (+3.36%) for the same date. Snapshot uses the history table.",
+  "The stock fell 8.7% on Nov 3 and rose 8.0% on Nov 4 (StockAnalysis history); no cause was identified.",
+  "Motley Fool and other transcript copies were not needed and not fetched; no source refused a request."
+ ]
+}

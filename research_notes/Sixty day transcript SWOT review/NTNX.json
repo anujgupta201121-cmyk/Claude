@@ -1,0 +1,299 @@
+{
+  "ticker": "NTNX",
+  "company": "Nutanix, Inc.",
+  "identity_note": "Nutanix (NASDAQ: NTNX), hybrid cloud / infrastructure software, July fiscal year end. CEO Rajiv Ramaswami (announced Nov 24, 2026 he will step down once a successor starts, no later than Apr 30, 2027); CFO Rukmini Sivaraman.",
+  "events": [
+    {
+      "id": "E1",
+      "date": "2026-11-24",
+      "event": "Fiscal Q1 FY2027 earnings call (quarter ended Oct 31, 2026)",
+      "speakers": "Rajiv Ramaswami (CEO), Rukmini Sivaraman (CFO), Rich Valera (IR)",
+      "url": "https://stockanalysis.com/stocks/ntnx/transcripts/739358-q1-2027/",
+      "access": "full",
+      "words_read": 9800,
+      "note": "Quartr transcript via StockAnalysis; read prepared remarks and all Q&A (11 analysts) to operator's closing line. File is 10,283 words including about 500 words of page navigation."
+    },
+    {
+      "id": "E2",
+      "date": "2026-11-24",
+      "event": "Form 8-K (Item 5.02 CEO transition terms), Q1 earnings release (Ex. 99.1) and CEO succession press release (Ex. 99.2)",
+      "speakers": "Written documents; quotes from Ramaswami, Sivaraman, Virginia Gambale (Board Chair)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1618732/000117184326007693/f8k_112426.htm",
+      "access": "full",
+      "words_read": 3500,
+      "note": "Not a transcript: primary filings. Read Item 5.02 and Ex. 99.2 in full; in Ex. 99.1 read the narrative, outlook, and the ARR, RPO and buyback tables, not every reconciliation table."
+    },
+    {
+      "id": "E3",
+      "date": "2026-11-30",
+      "event": "UBS Global Technology and AI Conference (Scottsdale)",
+      "speakers": "Not confirmed",
+      "url": "",
+      "access": "not_accessible",
+      "words_read": 0,
+      "note": "Participation announced on the Q1 call. No transcript located: not listed on StockAnalysis or Quartr company page (Playwright); GuruFocus and Investing.com returned Cloudflare verification; MarketScreener/Zonebourse and ir.nutanix.com returned Access Denied (curl and Playwright); Seeking Alpha returned a bot check; five web searches found only 2025 events."
+    },
+    {
+      "id": "E4",
+      "date": "2026-12-07",
+      "event": "Raymond James TMT and Consumer Conference (New York)",
+      "speakers": "Not confirmed",
+      "url": "",
+      "access": "not_accessible",
+      "words_read": 0,
+      "note": "Same sources and failures as E3. No transcript or write-up found."
+    },
+    {
+      "id": "E5",
+      "date": "2026-12-10",
+      "event": "Barclays Global Technology Conference (San Francisco)",
+      "speakers": "Not confirmed",
+      "url": "",
+      "access": "not_accessible",
+      "words_read": 0,
+      "note": "Same sources and failures as E3. Searches return only the Dec 11, 2025 Barclays session."
+    },
+    {
+      "id": "E6",
+      "date": "2026-12-11",
+      "event": "2026 Annual Meeting of Stockholders",
+      "speakers": "Rajiv Ramaswami (CEO), Brian Martin (Chief Legal Officer)",
+      "url": "https://stockanalysis.com/stocks/ntnx/transcripts/827020-agm-2026/",
+      "access": "full",
+      "words_read": 560,
+      "note": "Procedural only: four proposals passed incl. 2016 Equity Incentive Plan amendment; no business commentary, no questions."
+    },
+    {
+      "id": "E7",
+      "date": "2026-11-26",
+      "event": "Trade-press write-ups of results and CEO exit, quoting Ramaswami's employee email (Blocks & Files Nov 26; SiliconANGLE Nov 24)",
+      "speakers": "Rajiv Ramaswami (quoted)",
+      "url": "https://www.blocksandfiles.com/hci/2026/11/26/nutanix-announces-good-q3-results-as-ceo-announces-he-plans-to-depart/5312069",
+      "access": "writeup_only",
+      "words_read": 2300,
+      "note": "Second article: https://siliconangle.com/2026/11/24/rajiv-ramaswami-to-step-down-as-nutanix-begins-hunt-for-its-next-ceo/. No sit-down interview with the CEO or CFO in the window was found (CNBC, Bloomberg, CRN, The Register, theCUBE searched)."
+    }
+  ],
+  "snapshot": "Q1 FY27 (Oct quarter): revenue $772.4M (+15%, guide $755-765M), ARR $2.633B (+15%), non-GAAP operating margin a record 32.1%, FCF $209M. FY27 revenue guide unchanged at $3.18-3.23B; margin raised 50bp to 24.5-25.5% and FCF raised $25M to $875-975M; Q2 revenue guide $820-830M. The CEO's planned departure was announced the same day; SiliconANGLE reported the stock down 8% after-hours after a 5%+ fall in the regular session (close on Dec 24: $50.28).",
+  "strengths": [
+    {
+      "text": "Q1 revenue a record $772M, +15% y/y, above the $755-765M guide; every guided metric beat the high end of its range.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "ARR $2.633B, +15% y/y. RPO $3.30B versus $2.67B a year earlier, up about 24% (my arithmetic from the release table).",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Non-GAAP operating margin 32.1% against 19.7% a year ago and a 26-28% guide; non-GAAP opex fell 5% y/y to $436M; gross margin 88.5%.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Free cash flow $209M (27% margin) versus $174.5M a year ago; cash and short-term investments $2.468B, up from $2.361B at Q4.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "External storage is landing large deals: the biggest Q1 win was a North American Fortune 100 financial firm keeping Dell PowerFlex arrays; significant wins also on PowerStore, Everpure and NetApp.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Several seven-figure deals with managed service providers in the Americas and EMEA; largest new logo was a medical technology company replacing its incumbent and adding NKP and NC2 on Azure.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Gartner named Nutanix a Leader in its new Server Virtualization Magic Quadrant (highest on ability to execute) and, for a third year, in Distributed Hybrid Infrastructure.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Server lead times have stabilized, and a lower-than-expected share of orders carried future start dates, which helped Q1 revenue along with strong opening RPO.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Bookings declined slightly y/y; Guggenheim calculated RPO bookings down about 2%. CFO blamed a larger-than-normal reallocation of sales accounts and fewer large deals closing than expected.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "New logos weak: Blocks & Files counts 410 adds (32,770 total), the lowest since the start of FY2022. Morgan Stanley flagged adds below last quarter and last year's Q1.",
+      "src": [
+        "E1",
+        "E7"
+      ]
+    },
+    {
+      "text": "Net dollar retention slipped to 105%. CFO cited higher starting deal sizes for new customers and the soft Q1 bookings, and declined to guide NRR.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Full-year revenue guide not raised despite the Q1 beat; SiliconANGLE says the $3.205B midpoint trails the $3.22B consensus.",
+      "src": [
+        "E1",
+        "E7"
+      ]
+    },
+    {
+      "text": "Server pricing remains elevated and still rising, with memory and CPU shortages; management calls it a continuing headwind to customer purchases and new logos.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "AI revenue is 'still relatively small'; CEO concedes Nutanix is 'not viewed at this point as the AI platform company yet.'",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Buyback is modest: $50M repurchased in Q1 plus $74M for RSU tax withholding, against $209M FCF and $2.47B cash; management frames it as managing dilution.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Oppenheimer noted the Q1 upside came more from support and services than product, with product growth decelerating; CFO said not to read into the split.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "upside": [
+    {
+      "text": "External storage is, per the CEO, likely the single biggest growth driver over the next year: it opens the roughly 80% of deployed infrastructure on arrays. NetApp support went GA at the end of Q1.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "VMware migrations remain 'a big chunk' of pipeline and tend to be full migrations; in-place migration on existing hardware removes the hardware-cost obstacle. Timing follows customers' renewal cycles.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Full-year software bookings expectation is unchanged from August, backed by a strong large-deal pipeline; the account reallocation is 'largely behind us' and new logos are guided up sequentially in Q2.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Margin guide looks conservative: 32.1% in Q1 and 27-28% for Q2 imply roughly 20% in the second half to land at 25% for the year (my arithmetic).",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "If the lower share of future-start-date orders persists as server lead times stabilize, bookings convert to revenue faster; the CFO said it is too early to count on.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "AI demand building: APJ government agency chose Nutanix for internal GPU-as-a-service; customers spending over $100M a year on frontier models are exploring open-weight models on owned or rented GPUs.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Neoclouds as a route to market for multi-tenant enterprise inference (first named partner ChronoScale, others in several countries); Ryax acquisition adds GPU scheduling; Netris, NVIDIA and Supermicro tie-ups.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Reseller alignment with Dell is improving now that external storage is supported; Cisco continues to resell. A new CEO with an AI-platform mandate could be a catalyst.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "CEO transition: Ramaswami leaves when a successor starts or by Apr 30, 2027, then advises to Sep 30, 2027. No successor named, and the hard date could arrive first. No reason given beyond 'right time.'",
+      "src": [
+        "E1",
+        "E2",
+        "E7"
+      ]
+    },
+    {
+      "text": "Q3 revenue guided down mid-to-high single digits from Q2, a steeper drop than the last two years; that implies about $760-785M (my arithmetic) and leaves the year back-end loaded.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Large-deal timing: fewer closed in Q1 than expected, and the unchanged bookings plan depends on that pipeline closing during a leadership change and after a sales account reshuffle.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Hardware cost and supply: memory and CPU shortages persist and prices keep ticking up. External storage coverage is 'not yet complete' (IP-attached only; Fibre Channel not covered).",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "William Blair's challenge: enterprise AI factories are being built three-tier, so HCI may matter less and the Nutanix brand may be a hurdle. The CEO agreed on architecture and admitted the branding work remains.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Competitive response: Broadcom's new vSphere Essentials targets the low end, Nutanix's tier-three customers; CEO says no impact yet and too early to judge. AI gateway space is 'fairly crowded.'",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Piper Sandler's challenge: FY2029 investor-day targets lean on AI and containers, while reported wins are still VDI and databases. Management gave no attach rates or external-storage metrics when asked twice.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Opex ramps through the year (sales hiring, AI, cloud-native, sovereignty) after the August reduction in force; Q1 margin came from many small efficiencies that management did not call repeatable.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "gaps": [
+    "Three investor conferences fell in the window and none could be read: UBS (Nov 30), Raymond James (Dec 7), Barclays (Dec 10). No transcript was found on StockAnalysis or Quartr, and GuruFocus, Investing.com, MarketScreener, Seeking Alpha and ir.nutanix.com blocked automated access. Anything management said after Nov 24 on the CEO search, bookings recovery or guidance is therefore missing.",
+    "No sit-down interview with Ramaswami or Sivaraman in the window was found on CNBC, Bloomberg, CRN, The Register or theCUBE; only articles quoting the call and the employee email. The email mentions an employee town hall on Dec 1, which is not public.",
+    "The assignment named Wells Fargo and Nasdaq London as possible conferences; the Q1 call listed only UBS, Raymond James and Barclays.",
+    "Stock reaction (down 8% after-hours, after a 5%+ fall in the regular session) comes from SiliconANGLE only; the next-day closing move was not verified.",
+    "The customer count (410 adds, 32,770 total) comes from Blocks & Files, not the call or the release narrative; that article's headline mislabels the quarter as Q3.",
+    "Management did not quantify external storage, AI or Kubernetes revenue, VMware-sourced pipeline, or partner-sourced revenue. Capital return beyond the $50M Q1 buyback was not discussed on the call, and no analyst asked.",
+    "Arithmetic labelled as mine: RPO growth of about 24%, the implied second-half operating margin of about 20%, and the implied Q3 revenue range."
+  ]
+}

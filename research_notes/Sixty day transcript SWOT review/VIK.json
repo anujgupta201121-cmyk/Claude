@@ -1,0 +1,235 @@
+{
+  "ticker": "VIK",
+  "company": "Viking Holdings Ltd",
+  "identity_note": "NYSE: VIK, river/ocean/expedition cruise operator. Leah Talactac is President and CEO (since May 2026), Linh Banh is CFO; Torstein (Tor) Hagen is now Executive Chairman, not CEO.",
+  "events": [
+    {
+      "id": "E1",
+      "date": "2026-11-17",
+      "event": "Q3 2026 earnings call",
+      "speakers": "Leah Talactac (President & CEO), Linh Banh (CFO), Tor Hagen (Executive Chairman), Carola Mengolini (VP IR)",
+      "url": "https://stockanalysis.com/stocks/vik/transcripts/736392-q3-2026/",
+      "access": "full",
+      "words_read": 8650,
+      "note": "Quartr transcript via StockAnalysis; read prepared remarks and all Q&A through operator's closing line. Page is 8,956 words including site navigation; transcript body about 8,650. Two short passages are garbled in the source (a sentence cut off mid-way about rebooked guests; CEO echo interruption)."
+    },
+    {
+      "id": "E2",
+      "date": "2026-10-02",
+      "event": "Seatrade Cruise News print interview with CEO aboard Viking Mars, New York (article by Anne Kalosh)",
+      "speakers": "Leah Talactac (President & CEO)",
+      "url": "https://www.seatrade-cruise.com/people-opinions/viking-ceo-leah-talactac-in-the-spotlight",
+      "access": "writeup_only",
+      "words_read": 1400,
+      "note": "pre-window (24 days before window start); included as the nearest management interview. Article, not a verbatim Q&A; read in full via Playwright. Its booking figures (53% of 2027 as of August) are superseded by E1."
+    }
+  ],
+  "snapshot": "Q3 2026 (reported Nov 17): revenue $2.18B, +9.2%; adjusted EBITDA $674M, -4.3%; adjusted EPS $1.11; occupancy 91.3% vs 96.0%; low water on Rhine/Main/Danube cut revenue and adjusted gross margin by about $100M each. No formal guidance; management lowered its 2027 net-yield goal to low-to-mid single digits (from mid) because goodwill vouchers reduce 2027 river pricing. Benzinga reported both revenue and EPS missed consensus yet shares turned up 1.67% to $91.79 in early trading on Nov 17; StockAnalysis showed $96.94 at the Dec 24 close.",
+  "strengths": [
+    {
+      "text": "Ocean is strong: 2026 is 96% sold at $765/PCD vs $717; nine-month ocean adjusted gross margin +16.6% to $1.8B, net yield +5.5% to $624, occupancy 96%.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "2027 ocean already 77% booked on 18% more capacity: $3.2B of advance bookings at $873/PCD vs $785 a year earlier (about +11%, my arithmetic).",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Consolidated 2027 core products 68% booked with $5.8B advance bookings on roughly 15% capacity growth; first half of 2027 described as well sold.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Balance sheet: $4.1B cash, undrawn $1.0B revolver, net debt $2.3B, net leverage 1.2x at Sept 30; bond maturities 2028 and beyond; 2027 scheduled amortization $233M.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Capital return has started: $350M of shares repurchased in Q3 under the $1.0B authorization, leaving $650M (my arithmetic).",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Guest loyalty held through disruption: no scheduled river cruise cancelled; over 60% of guests who cancelled have rebooked, mostly 2027 river; 2027 past-guest repeat rate about 52-53%.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Market position: over 50% of North American outbound river market and about 27% of luxury ocean; capacity now evenly split river/ocean. Ranked #1 river and ocean line by Conde Nast Traveler for a sixth year.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Year-to-date still up despite Q3: nine-month adjusted gross margin +11.3% to $3.5B and net yield +4% to $621; Q3 capacity PCDs +10.2%.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Q3 adjusted EBITDA fell 4.3% to $674M even with revenue +9.2%; occupancy dropped to 91.3%, with Q3 net yield $612.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Low water hit about 70% of river capacity cruise days in Q3; about 12% of guests on affected sailings cancelled; roughly $100M lost revenue and $100M lost adjusted gross margin.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "River segment barely grew: nine-month river adjusted gross margin +1.9% to $1.4B and net yield +1.6% to $599 on 5.4% more capacity; occupancy 91.3%.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "2026 river advance bookings fell versus the August update to about $2.8B because of cancellations; consolidated 2026 bookings ($6.2B, 93% sold) also declined sequentially.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Vessel expenses excluding fuel per capacity PCD rose 5% year over year in Q3, while net yield was pressured.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Voucher overhang: about $165M of cancellation vouchers and about $265M of goodwill future cruise vouchers issued by Nov 8; goodwill vouchers reduce reported river advance bookings when redeemed.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "2027 river is the laggard: 56% booked at $957/PCD vs $919 (about +4%, my arithmetic); Stifel's analyst noted that growth slowed from 9% last quarter. Normal booking cadence for Rhine/Main/Danube was disrupted.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "upside": [
+    {
+      "text": "Underlying 2027 river pricing is better than reported: CFO agreed with Stifel that excluding goodwill vouchers river bookings per PCD would be up about 6-7%, not 4%.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Water levels recovering: rain in mid-November, management expected more typical conditions through December and some ships running end to end again, which would limit Q4 damage and further voucher issuance.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "15% core capacity growth in 2027 (ocean +18%, river +13%) should itself drive EBITDA growth, per the CFO; long-term goal remains mid-single-digit yield growth.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "40% of the $165M cancellation vouchers not yet rebooked sit in deferred revenue and are not in booked figures; UBS's analyst framed this as Viking being more sold than slides show.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Voucher holders may trade up: CFO believes guests with vouchers upgrade cabins or add excursions and extensions. 50% of goodwill vouchers already redeemed, about 60% of those into 2027.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Order book and options: options secured for 10 more European river vessels and four ocean ships since August; ocean to be about 70% of newbuild capacity through 2036, targeting share above 27% of luxury ocean.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "New markets: two more vessels planned for Egypt, two for India, one for Vietnam/Cambodia; Mandarin-language river fleet growing from four to six vessels in 2027 and the Mandarin ocean ship sailed full.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Excess cash: 2027 committed ship capex is only about $300M net of financing against $4.1B cash; Wells Fargo's analyst noted cash will keep piling up, leaving room for buybacks or selective M&A.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "2027 yield goal cut to low-to-mid single digits from mid; Barclays' analyst argued the math implies slower pricing power, and the CFO pointed to remaining shoulder-season inventory plus vouchers.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Q4 2026 impact unquantified: as of mid-November about 70% of river capacity days were affected and cancellations rose to about 20% of guests on affected sailings; management said too early to estimate.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Concentration: Rhine, Main and Danube are about two-thirds to 70% of river capacity. Management calls 2026 atypical, not a new normal; a repeat low-water season would hit yields and river bookings again.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "More vouchers to come: goodwill vouchers were as high as 50-60% of fare for severely disrupted guests; management did not answer Goldman's request for assumed year-end issuance behind the 2027 yield goal.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Second-half 2027 river still has to be sold; analysts asked whether customers will wait a season before returning. Management declined to generalize and could not isolate any effect from European political instability.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Ocean booking momentum decelerated: Citi's analyst said recently added bookings looked softer; CFO said the year-over-year lead narrowed from 11% to 9%, calling it natural curve progression.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Buybacks are not committed: CEO said the $1.0B authorization is opportunistic with no timeframe, and investing in fleet growth remains the first priority.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Shipyard and competition: MSC reportedly may take a majority of Meyer's German yards including Neptun Werft, which builds Longships, and MSC's Explora is entering river cruising; CEO said too early to speculate.",
+      "src": [
+        "E2"
+      ]
+    }
+  ],
+  "gaps": [
+    "Only one management event fell inside the window (Q3 call, Nov 17). Viking's IR calendar lists no investor conference between Oct 26 and Dec 25, and web searches found no in-window TV, podcast or trade-press interview with Talactac, Banh or Hagen. Hagen spoke only twice briefly on the call.",
+    "Task premise correction: Torstein Hagen is no longer CEO; he became Executive Chairman in May 2026 and Leah Talactac (former CFO) is CEO, Linh Banh CFO.",
+    "E2 (Seatrade, Oct 2) and a Luxury Travel Advisor piece (Sept 1) are pre-window; E2 is an article, not a transcript. The Seatrade write-ups of the Q3 call were blocked by Cloudflare (curl and Playwright) and were not read; not needed since the call itself was read in full.",
+    "No sponsor secondary offering was discussed on the call. An EDGAR full-text search for Oct 26 - Dec 25 showed 6-Ks and several Form 144 notices (proposed insider/holder sales, Nov 4 - Dec 3) but no 424B prospectus; I did not open the Form 144s, so sellers and sizes are unverified.",
+    "2028 bookings and pricing, expedition performance, fuel cost, and China/India/Egypt financial contribution were not quantified on the call. Egypt and India appeared only as planned vessel additions.",
+    "Consensus conflict: Benzinga (via Webull) gives the Q3 EPS estimate as $1.27; a Quartr/search summary showed $1.20. Both agree actual was $1.11 and that revenue ($2.184B) missed (about $2.201B per Benzinga). Q3 net yield change of -0.8% and vessel operating expenses +17.6% come from Benzinga's press-release summary, not the call.",
+    "Order-book detail conflict: on the call the CEO cited options secured for 10 river vessels and four ocean ships; Benzinga's release summary says Viking exercised options for four river Longships for 2029 delivery. These may be separate items; I did not read the press release itself.",
+    "Stock reaction is from one intraday Benzinga report (+1.67% at $91.79 on Nov 17); closing-day move not verified."
+  ]
+}

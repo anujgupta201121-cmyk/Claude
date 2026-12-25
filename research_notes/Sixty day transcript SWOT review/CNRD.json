@@ -1,0 +1,299 @@
+{
+  "ticker": "CNRD",
+  "company": "Conrad Industries, Inc.",
+  "identity_note": "OTC-quoted (OTCID: CNRD) Gulf Coast shipbuilder, Morgan City, Louisiana; not an SEC registrant. President and CEO Cecil A. Hernandez; SVP and CFO Scott A. Thomas; Executive Chairman John P. (Johnny) Conrad, Jr. (19.8% holder).",
+  "events": [
+    {
+      "id": "E1",
+      "date": "2026-11-16",
+      "event": "Quarterly Financial Report for Sept 30, 2026 (41 pages: statements, notes, MD&A, OTCID disclosure). Not a transcript.",
+      "speakers": "Certified by Cecil A. Hernandez (CEO) and Scott A. Thomas (CFO)",
+      "url": "https://www.otcmarkets.com/file/company/financial-report/609635/content",
+      "access": "full",
+      "words_read": 18087,
+      "note": "Read end to end from the text extracted from the OTC Markets PDF on Dec 24. OTC Markets was down for maintenance on Dec 25 so the PDF could not be re-downloaded; figures match the company release and trade-press quotations. Statements dated Nov 10, certified Nov 16."
+    },
+    {
+      "id": "E2",
+      "date": "2026-11-16",
+      "event": "Press release: Third Quarter 2026 Results and Backlog. Not a transcript.",
+      "speakers": "None quoted; contact Scott Thomas (CFO)",
+      "url": "https://conradindustries.com/wp-content/uploads/2026/11/ThirdQuarter2026Results.pdf",
+      "access": "full",
+      "words_read": 299,
+      "note": "Company PDF."
+    },
+    {
+      "id": "E3",
+      "date": "2026-12-02",
+      "event": "Press release: PEMA robotic welding system for Deepwater South yard",
+      "speakers": "Johnny Conrad (Executive Chairman) quoted; Jukka Rantala (Pemamek)",
+      "url": "https://conradindustries.com/wp-content/uploads/2026/12/Conrad_Pema_Signing.pdf",
+      "access": "full",
+      "words_read": 502,
+      "note": "Only named-executive quote in the window. DredgeWire reprint dated Dec 7."
+    },
+    {
+      "id": "E4",
+      "date": "2026-11-26",
+      "event": "WorkBoat article on Q3 results and backlog",
+      "speakers": "Quotes 'managers' and 'company leaders' from the quarterly report; no interview",
+      "url": "https://www.workboat.com/conrad-industries-announces-3q-results-increased-backlog",
+      "access": "full",
+      "words_read": 526,
+      "note": "Paraphrase of E1; no new management comment."
+    },
+    {
+      "id": "E5",
+      "date": "2026-11-24",
+      "event": "Baird Maritime article on Q3 results and backlog",
+      "speakers": "None; no interview",
+      "url": "https://www.bairdmaritime.com/security/naval/naval-auxiliary-support/conrad-industries-signs-newbuild-contracts",
+      "access": "full",
+      "words_read": 384,
+      "note": "Adds contract end dates not in E1: YRBM work 'expected to run to July 2029'; Army Corps barge completion 'estimated for May 2028'."
+    },
+    {
+      "id": "E6",
+      "date": "2026-12-21",
+      "event": "HigherGov report: Navy Service Craft and Boat multiple-award contracts, shared ceiling up to $3.5B; Conrad Shipyard named as an awardee",
+      "speakers": "None; third-party report of a Defense Department announcement",
+      "url": "https://www.highergov.com/news/shipbuilders-awarded-navy-service-craft-and-boat-c-6506284/",
+      "access": "full",
+      "words_read": 620,
+      "note": "Not a Conrad statement. Conrad has not announced it."
+    },
+    {
+      "id": "E7",
+      "date": "2026-12-16",
+      "event": "Zacks initiation of coverage, Neutral (summary article, not the full report)",
+      "speakers": "None; analyst view",
+      "url": "https://www.newsbreak.com/zacks-investment-research-321723880/5073984474254-zacks-initiates-coverage-of-conrad-industries-with-neutral-recommendation",
+      "access": "writeup_only",
+      "words_read": 392,
+      "note": "Summary only; the full Zacks report was not obtained."
+    },
+    {
+      "id": "E8",
+      "date": "2026-09-16",
+      "event": "Press release: LCU 1700 prototype agreement (and Marine Log article of Sept 21)",
+      "speakers": "Cecil A. Hernandez (CEO) quoted",
+      "url": "https://conradindustries.com/wp-content/uploads/2026/09/Conrad_Shipyard_Awarded_Prototype_Agreement_to_Build_LCU_1700_Craft_and_Strengthen_Maritime_Industrial_Base.pdf",
+      "access": "full",
+      "words_read": 793,
+      "note": "pre-window. Included because it is the only CEO quote on the largest 2026 award. Release 429 words, Marine Log 364."
+    }
+  ],
+  "snapshot": "No transcript exists: Conrad holds no earnings calls and gave no interviews in the window. Q3 2026 revenue fell 16% to $69.9M and net income to $1.3M ($0.26 a share) from $5.5M, while backlog rose to $364.8M from $213.9M at year-end, plus $33.4M signed since; no guidance is given. Shares closed $27.93 on Nov 13, $27.33 on Nov 17 after the release, and $26.86 on Dec 24.",
+  "strengths": [
+    {
+      "text": "Backlog of $364.8M at Sept 30, 2026 versus $213.9M at Dec 31, 2025 and $196.0M a year earlier; $327.2M of new construction contracts signed in nine months versus $123.4M.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Cash rose to $62.7M from $27.5M at year-end on $39.9M of nine-month operating cash flow; debt is $250K and the $20M revolver and new $10M capex line are undrawn.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Navy berthing-barge (YRBM) programme now 15 units worth about $359.9M after a $122.4M May 2026 modification; seventh barge completed October 2026, eighth due Q1 2027.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Won an $89.6M Navy prototype agreement in September 2026 for two LCU 1700 landing craft, with options for two more, to be built at Orange, Texas.",
+      "src": [
+        "E1",
+        "E8"
+      ]
+    },
+    {
+      "text": "Loss-contract overhang shrinking: forward-loss provision on the balance sheet fell to $6.1M from $19.7M; charges were $3.2M in nine months versus $8.5M in all of 2025.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Still profitable through the volume trough: nine-month net income $7.8M ($1.55 a share), EBITDA $13.9M; book equity $109.1M, about $21.73 a share (per-share figure is my arithmetic).",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Repair and conversions revenue rose 18.5% in Q3 to $8.5M; repair hours up 32.7%. Management says improved financial results since 2024 have improved bonding capacity.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Q3 revenue down 16.3% to $69.9M and nine-month revenue down 18.6% to $207.9M; vessel construction hours fell 32.1% in Q3 and 27.9% year to date.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Q3 gross margin fell to 5.9% from 11.0%; vessel construction margin 5.5% versus 10.1%, as lower volume raised overhead allocations and forward losses were booked on 'a limited number' of projects.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Q3 net income fell 76% to $1.3M from $5.5M; nine-month net income fell 49% to $7.8M from $15.2M (percentages are my arithmetic).",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "SG&A rose 43.8% in Q3 to $2.9M on professional fees, bonuses and bad-debt allowance; credit-loss allowance rose to $384K from $100K.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Repair gross margin fell to 8.6% from 20.2% in Q3 despite higher revenue; management cites product mix.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Production gap: several powered vessels were completed 'before newly awarded backlog entered production'; only about 18.3% of backlog is expected to be completed by year-end 2026.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "No capital returned: no dividends in 2025 or 2026 and no buybacks since 2017 despite $62.7M cash and $2.0M of repurchase authorisation.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Disclosure is thin: no calls, no guidance, no investor relations firm, 100 holders of record; reports are unaudited at quarter-end and not filed with the SEC.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "upside": [
+    {
+      "text": "Backlog conversion: $364.8M plus $33.4M signed after quarter-end is roughly $398M (my sum), to be recognised over 12 to 33 months as new work enters production and absorbs overhead.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "LCU 1700 follow-on: two option craft, and the agreement has Conrad refining manufacturing plans 'to support future high-rate production'; Hernandez cited 'future serial construction'.",
+      "src": [
+        "E1",
+        "E8"
+      ]
+    },
+    {
+      "text": "Navy Service Craft and Boat multiple-award contract, shared ceiling up to $3.5B: HigherGov lists Conrad among builders receiving more than one contract. Task orders, not committed revenue.",
+      "src": [
+        "E6"
+      ]
+    },
+    {
+      "text": "Further YRBM orders: the Navy has added units in 2025 and twice in 2026; management says larger projects 'may provide a more stable backlog over longer periods'.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Capital deployment: cash is about $12.50 a share against a $26.86 price (my arithmetic); the report says management and the Board are reviewing cash position, financing and 'strategic partnerships'.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Productivity: a PEMA multi-robot welding system at Deepwater South, due in Q4 2027, within a $15.0M 2026 capex programme partly eligible for grants. Johnny Conrad: 'We are investing in how we build.'",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "LNG bunkering: ABS approval in principle for a 12,000-cubic-metre LNG bunkering tug-barge designed with Samsung Heavy Industries for US construction. No order yet.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Strategic optionality: the report states 'the Company considers strategic transactions'; executive change-of-control agreements were signed Oct 2025. Any transaction is my inference.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "Fixed-price execution on new, more complex vessels: Conrad is 'liable for all cost overruns', booked forward-loss charges in both 2025 and 2026, and the LCU is a first-of-class prototype.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Steel: tariffs on imported steel at 50% since June 2025; management says prices and availability 'may continue to materially impact' margins, working capital and cash flow, and mitigation 'may not fully offset' it.",
+      "src": [
+        "E1",
+        "E4"
+      ]
+    },
+    {
+      "text": "Concentration: YRBM is 47.7% of backlog, Customer A was 27% of nine-month revenue, government was 38.9%; the report flags government shutdown and funding risk.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Cash may be flattered by timing: operating cash flow included a $9.0M rise in payables and accruals, and $18.5M of billings in excess of revenue sit as customer advances.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Tight labour market and skilled-worker retention; management says inflation has 'experienced upward pressure during 2026'.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Bonding: past difficulty getting capacity for larger projects, and the cost of bonds and letters of credit 'may continue to increase'.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Minority-holder risk: Conrad family entities hold about 30% (my sum of 19.8%, 5.2%, 5.1%), a rights plan triggers at 15% through May 2032, and related-party purchases were $2.3M in nine months.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Zacks (analyst view, Neutral, Dec 16) flags weak construction volumes delaying earnings recovery, fixed-price exposure and customer concentration.",
+      "src": [
+        "E7"
+      ]
+    }
+  ],
+  "gaps": [
+    "No transcript exists. Conrad held no earnings call, investor presentation or conference session, and no interview with Hernandez, Thomas or Johnny Conrad was found in the window. The only management voice is the quarterly report MD&A and two press-release quotes.",
+    "The quarterly report was read from text extracted on Dec 24 from the OTC Markets PDF. OTC Markets returned a maintenance page on Dec 25 (three attempts, two URLs), so I could not re-download the PDF; the company website links only the two-page release.",
+    "Figure conflict within the report: the backlog note shows $334.8M of 'contract adjustments and new contracts awarded' in nine months, while MD&A and the release say $327.2M of contracts signed. The difference is not explained.",
+    "The $33.4M of contracts signed after Sept 30 is not itemised. Conrad's place and potential share in the Navy Service Craft and Boat contract comes only from HigherGov; Conrad has not confirmed it and the ceiling is shared across about 15 builders.",
+    "Contract end dates (YRBM to July 2029; Army Corps barge May 2028) appear only in Baird Maritime, not in Conrad's report.",
+    "Customer A is not named in the report; that it is the US Navy is likely but unverified.",
+    "The Zacks item is a summary article; the full report was not obtained. A Securities.io piece on Q3 is labelled AI-generated and was not used.",
+    "Stock prices are from StockAnalysis historical data for a thinly traded OTC stock (often under 2,000 shares a day; no trade recorded on Nov 16)."
+  ]
+}

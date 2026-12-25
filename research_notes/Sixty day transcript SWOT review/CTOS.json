@@ -1,0 +1,249 @@
+{
+  "ticker": "CTOS",
+  "company": "Custom Truck One Source, Inc.",
+  "identity_note": "NYSE: CTOS, specialty truck/equipment rental and upfitting for utility (T&D) and infrastructure customers; CEO Ryan McMonagle, CFO Chris Eperjesy; about 70% owned by Platinum Equity. Now reports two segments: SER (rental) and STEM (truck upfit/sales).",
+  "events": [
+    {
+      "id": "E1",
+      "date": "2026-10-27",
+      "event": "Q3 2026 earnings call",
+      "speakers": "Ryan McMonagle (CEO), Chris Eperjesy (CFO), Brian Perman (VP IR); analysts from D.A. Davidson, Cantor Fitzgerald, Oppenheimer, Stifel, Deutsche Bank, Baird",
+      "url": "https://stockanalysis.com/stocks/ctos/transcripts/723786-q3-2026/",
+      "access": "full",
+      "words_read": 7072,
+      "note": "In window. Quartr transcript via StockAnalysis; read from operator's opening through operator's closing line."
+    },
+    {
+      "id": "E2",
+      "date": "2026-12-01",
+      "event": "BofA Securities 2026 Leveraged Finance Conference fireside chat",
+      "speakers": "Ryan McMonagle (CEO), Chris Eperjesy (CFO); BofA moderator (unnamed in transcript, addressed as 'Abe')",
+      "url": "https://stockanalysis.com/stocks/ctos/transcripts/809561-the-bofa-securities-leveraged-finance-conference/",
+      "access": "full",
+      "words_read": 5597,
+      "note": "Quartr transcript via StockAnalysis; read to moderator's 30-minute close."
+    }
+  ],
+  "snapshot": "Q3 2026 (reported Oct 26, call Oct 27): revenue $495M (+3%), adjusted EBITDA $111M (+16%), margin 22.4%, GAAP net income just over $2M; net leverage 3.7x. FY26 adjusted EBITDA guide raised a third time to $447.5M-$460M, revenue $2.1B-$2.2B affirmed, but FY26 levered free cash flow cut from >$50M to 'slightly positive' on extra fleet spend; double-digit EBITDA growth expected in 2027. Stock reaction not verified; StockAnalysis showed $9.55 at the Dec 24, 2026 close.",
+  "strengths": [
+    {
+      "text": "Q3 adjusted EBITDA $111M, up 16%; up 24% through nine months; margin 22.4%, up roughly 250bp and the fourth straight quarter above 20%.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "SER (rental) record quarter: revenue $223M, up 18%; rental revenue $153M, up 20%; segment adjusted EBITDA $122M, up about 23%, at a 54.6% margin.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Utilisation averaged 81.5% in Q3, up 220bp; average OEC on rent just under $1.4B, up over 10%. By late October OEC on rent exceeded $1.5B and utilisation 84%.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "On-rent yield 39.4%, up 120bp year over year; adjusted rental gross margin about 79% versus the mid-70s previously discussed, helped by a December 2025 price increase.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "STEM orders up 22% in Q3; new sales backlog $342M at quarter end, up 22% year over year, and almost $400M by the call date.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Net leverage 3.7x on $1.65B net debt and $446M LTM EBITDA, down over 0.8 turns in a year; net debt flat while fleet OEC grew more than $140M.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Fleet OEC a record $1.76B (just under 11,000 trucks) with average age just under three years; 75% of the rental fleet serves T&D.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Guidance raised three times in 2026: adjusted EBITDA now $447.5M-$460M (+17%-20%); SER revenue raised to $870M-$890M.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Consolidated revenue grew only 3% in Q3; STEM third-party revenue fell 5% to $283M and is up only about 1.5% year to date.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "FY26 levered free cash flow cut from more than $50M to 'slightly positive'; nine-month figure was about $4M, as net fleet investment rose to $210M-$230M.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "More than $20M of STEM deliveries slipped out of Q3 because of a chassis vendor recall and hail damage at Kansas City (insured, $1M deductible).",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Inventory still $1.016B; the $100M inventory-reduction target for 2026 was dropped because of the EPA 2027 chassis pre-buy; year-end months on hand now flat with 2025.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "STEM segment EBITDA margin only 8.3%, with gross margin slightly lower on mix; CEO acknowledged 'a little bit of margin pressure' in STEM from tariffs.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Infrastructure/vocational (about 40% of revenue) is mixed: refuse (roll-off trucks) is down in 2026 and non-residential construction is weak outside data centres.",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "GAAP earnings remain thin: Q3 net income just over $2M ($0.01 per share); nine-month net income almost $9M including a $2M tax benefit.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Leverage still 3.7x, above the sub-3x goal; Platinum's roughly 70% stake limits credit-rating treatment, per the CFO.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "upside": [
+    {
+      "text": "Transmission 'super cycle': customers now plan projects starting mid/late 2027 and into 2028, versus weeks or months historically; contractor backlogs at record levels.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "The extra roughly $60M of 2026 fleet should add about $20M revenue and $15M adjusted EBITDA annualised, mostly in 2027 (a four-year payback, my arithmetic).",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Management expects double-digit adjusted EBITDA growth in 2027; the BofA moderator put that at $500M-plus. Full 2027 guidance comes with Q4 results early in 2027.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Further rental price increases expected for 2027, plus mix benefit from higher-yielding transmission gear; part of the increase offsets supplier cost inflation.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "CFO's maths: reaching below 3x by end-2027 implies $100M-plus levered free cash flow, a little over half from EBITDA growth, the rest from working capital and lower net fleet spend.",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "Q4 STEM third-party new sales guided up mid-to-high teens as delayed units deliver (majority already delivered by Oct 27); Q4 is historically the strongest quarter.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Platinum monetisation: CEO said 'all options are on the table', including a sale to a strategic or private equity buyer, a sale of one segment, or secondaries.",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "Vocational rental penetration (OEC on rent up about $45M year over year) and data-centre construction lifting dump, water and heavy-haul truck orders.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "Baird's analyst challenged whether sustained growth will keep capex high and delay free cash flow; CFO later said 2027 fleet investment 'probably isn't going to be too different' from 2026.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Utilisation is at its ceiling: the CFO said mid-80s is the historical maximum and not a growth lever, so growth depends on fleet additions and price.",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "Data-centre/AI unwind: D.A. Davidson asked about community pushback; BofA asked for the worst case. Management says it would slow growth capex and carry more inventory.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "EPA 2027 NOx rule uncertainty: old engines allowed under a non-compliance penalty until roughly Q3-Q4 2027; CTOS pre-bought 2026-model chassis, tying up inventory.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Cost inflation from tariffs (Section 232) and steel above $1,300 a ton; pass-through relies on demand staying strong, and the majority, not all, has been passed on.",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "Q4 depends on timing: the CFO said STEM shipments can slip into January and rental asset sales are hard to predict, hence the guidance range.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Platinum's 70% holding is an overhang: exit route and timing are Platinum's decision, and secondary sales were named as one option.",
+      "src": [
+        "E2"
+      ]
+    },
+    {
+      "text": "ABL and senior secured notes both mature mid-2029; refinancing work starts mid-to-late 2027. Management gave no split of 2027 de-leveraging beyond 'a combination of both'.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "gaps": [
+    "Segment names in the task brief (Equipment Rental Solutions, Truck and Equipment Sales, Aftermarket Parts and Services) are out of date: the company now reports two segments, SER and STEM. No separate aftermarket parts figures were given in either event.",
+    "Net leverage conflict: Q3 call states 3.7x; the BofA moderator says '3.37x' (started the year at 4.3x) and was not corrected. Probably a transcription error for 3.7x; not verified against the 10-Q.",
+    "Minor conflicts: CEO said Q3 utilisation 81.5%, CFO at BofA recalled 81.4%; fleet OEC growth year over year given as 'more than $140M' and 'about $150M'; BofA site summary says below 3x 'by year-end', meaning end-2027.",
+    "Garbled passage in Q3 Q&A: 'some of the growth that we're seeing from Eaton' (answer to Baird) is likely a mis-transcription; meaning unclear.",
+    "No floorplan debt balance, rental rate percentage change, or tariff dollar impact was disclosed in either transcript; only that 75%-80% of inventory is floorplan-financed.",
+    "Stock price reaction to Q3 results not verified. Slides, press release and 10-Q were not read; all figures are as spoken.",
+    "Searched for other in-window conferences (e.g. Baird Global Industrial, November) and CEO/CFO media interviews or podcasts; none found. The company IR events page did not render dated listings via curl, so a non-webcast appearance cannot be ruled out."
+  ]
+}

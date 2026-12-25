@@ -1,0 +1,230 @@
+{
+  "ticker": "LQDT",
+  "company": "Liquidity Services, Inc.",
+  "identity_note": "Nasdaq: LQDT, online surplus/returns/government-asset marketplaces (GovDeals, Liquidation.com, AllSurplus, Machinio, now Invaluable); fiscal year ends Sept 30. CEO/Chairman Bill Angrick; EVP & CFO Jorge Celaya.",
+  "events": [
+    {
+      "id": "E1",
+      "date": "2026-11-19",
+      "event": "Fiscal Q4 / FY2026 earnings call",
+      "speakers": "Bill Angrick (Chairman & CEO), Jorge Celaya (EVP & CFO), Michael Patrick (VP & Controller); analysts George Sutton (Craig-Hallum), Gary Prestopino (Barrington)",
+      "url": "https://stockanalysis.com/stocks/lqdt/transcripts/706637-q4-2026/",
+      "access": "full",
+      "words_read": 6500,
+      "note": "Read start to operator's closing line (Quartr text via StockAnalysis). Cross-checked passages against the company's own transcript filed as 8-K Ex. 99.1: https://www.sec.gov/Archives/edgar/data/0001235468/000119312526470517/lqdt-ex99_1.htm (6,528 words). Benzinga copy returned an empty page to curl."
+    },
+    {
+      "id": "E2",
+      "date": "2026-12-08",
+      "event": "Wells Fargo 10th Annual TMT Summit (Rancho Palos Verdes, CA)",
+      "speakers": "Bill Angrick (CEO), Jorge Celaya (CFO)",
+      "url": "https://www.morningstar.com/news/globe-newswire/9889004/liquidity-services-to-participate-in-wells-fargo-10th-annual-tmt-summit",
+      "access": "not_accessible",
+      "words_read": 0,
+      "note": "Per the Dec 3 press release (read in full) this was investor meetings only: no presentation, fireside or webcast was announced, so no transcript exists. StockAnalysis transcript list shows nothing after Nov 19; company IR events page returned Access Denied (Akamai) to curl; web searches found no transcript or write-up of substance."
+    }
+  ],
+  "snapshot": "FY2026 (Sept): GMV +5% to $1.645B, revenue flat at $477.9M, Adjusted EBITDA +30% to $79.1M; Q4 GMV flat at $404M (below guidance per analyst), revenue -10% to $106.4M, Adjusted EBITDA +20% to $22.3M. Q1 FY27 guide, including Invaluable: GMV $580-640M, Adjusted EBITDA $19-22M, adjusted EPS $0.36-0.45. Stock closed $33.03 on Nov 19, -24.9% from $43.97 (StockAnalysis price history); $34.47 on Dec 24.",
+  "strengths": [
+    {
+      "text": "FY26 Adjusted EBITDA rose 30% to $79.1M (from $48M two years ago), fourth straight annual increase; Q4 was the 11th consecutive quarter of year-over-year Adjusted EBITDA growth, at $22.3M (+20%).",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Mix shift to consignment lifted profit despite flat revenue: FY26 GAAP net income +33% to $37.3M, adjusted EPS $1.63 (+27%); segment direct profits grew 14% on average.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Retail (RSCG) FY26 direct profit +21% to $90.4M on GMV +7% to $447.2M; direct margin up nearly 600bp to 28.5%, and 35% in Q4 (+910bp).",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "GovDeals FY26 GMV +5% to $952.3M, revenue +7% to $93.4M, direct profit +9% to $88.6M at a 94.8% margin; 500+ new accounts signed in Q4.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Capital Assets Group Q4 direct profit +16% to $10.3M, its highest quarter in a decade; heavy equipment Q4 GMV +21% and transactions +47% on national fleet mandates.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Marketplace engagement: registered buyers ~6.5M (+8%); Q4 auction participants +24% to ~1.25M and completed transactions +36% to ~365,000.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Balance sheet: ~$225M cash and short-term investments and no financial debt at Sept 30; FY26 operating cash flow $58M, capex $9.2M. Invaluable ($80M) was paid from cash on Oct 1.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Machinio & Software FY26 revenue +10% to $21.7M, direct profit +8% to $19.8M at 91%+ margin; Machinio System passed 1,000 subscribers.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Q4 GMV was flat at $404M and, per Barrington's Prestopino, below the guidance range; Angrick attributed it to CAG projects slipping and paused retail sales late in the quarter.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "A top-10 retail client's clean-out delivered roughly two quarters of inventory in four to five weeks, exceeding buyer demand, cutting recovery rates and raising storage and logistics costs.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Retail Q4 GMV fell 4% and revenue fell 18%; Q4 consolidated revenue fell 10% to $106.4M. FY26 retail revenue was down 4% to $317.1M.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "GovDeals slowed to Q4 GMV +1%, revenue +3%, on softer used-vehicle pricing (lower average vehicle values) and a shift of some real estate work to listing fees that record no GMV.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "CAG FY26 GMV fell 2% to $245.2M; several large EMEA projects moved out of Q4, and the CFO said only 'potentially' into Q1 FY27.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Machinio & Software Q4 revenue was flat: subscription growth was offset by lower advertising revenue while spending on Auction.IO continued.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Inventory grew during FY26 and weighed on operating cash flow ($58M); it is to be sold through 'the coming quarters' of FY27.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "upside": [
+    {
+      "text": "Deferred volume: Angrick agreed with Sutton that the retail surge is 'deferred revenue and margin', with one-time receiving costs gone and better pricing as inventory is released over the next two quarters.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "CAG: management expects a strong Q1 as slipped and contracted FY26 projects complete, and Angrick said CAG 'is going to have its best year ever' in FY27.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Invaluable (closed Oct 1, $80M) lifts combined buyers to ~10M and is guided accretive to adjusted EBITDA and adjusted net income in Q1 and FY27; December quarter is one of its two seasonal highs.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Scale targets: path to exceed $2B consolidated GMV in FY27 and toward $2.5B 'near term' with a $100M EBITDA run rate (transcript prints '$100 billion'); retail segment aimed at $1B GMV.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Angrick claimed 'solid double-digit organic growth' excluding acquisitions in Q1 and through FY27, helped by AI/automation shortening seller acquisition cycles. No number was given.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Cross-sell and new revenue: route GovDeals estate/museum assets to Invaluable; turn AuctionZip (30M unique visitors a year) transactional; SMB auction-software licences of 'several thousand dollars a month'.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Real estate (Bid4Assets): Milwaukee County ran Wisconsin's first virtual foreclosure auctions, three Louisiana sheriff contracts signed, more Florida counties in progress.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Mix: Q1 consignment guided to low-90s% of GMV and segment direct profit to low-to-mid 60s% of revenue, both higher with Invaluable.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "Q1 FY27 Adjusted EBITDA guide of $19-22M has a midpoint ($20.5M, my arithmetic) below Q4's $22.3M despite adding Invaluable in a seasonally high quarter. Stock fell 24.9% on Nov 19.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Retail overhang could last longer than stated: Angrick said 'next two quarters', the CFO said 'next few quarters'; Q1 retail GMV and revenue are guided down year over year.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Management declined to give organic GMV growth implied in Q1 guidance or any Invaluable-specific figures when Prestopino asked; he noted he could not 'pin down' a number.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "CAG project timing drives quarter-to-quarter swings; projects already slipped once from Q4. Prestopino raised Middle East disruption; Angrick said no deals unwound due to the Strait of Hormuz.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Used-vehicle price softness is expected to continue to offset GovDeals growth in Q1.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Invaluable integration: quarterly GAAP results may vary on integration costs (first half FY27) and intangibles amortization; Prestopino questioned whether its buyers fit CAG and GovDeals at all.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Client concentration in retail: one top-10 client's policy change was enough to depress recoveries and margins for multiple quarters; Angrick conceded growth investments and logistics costs are 'crowding out' the $100M EBITDA run rate.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Cash fell by $80M for Invaluable after year-end (about $145M pro forma, my arithmetic); no share repurchase or capital-return plan was mentioned on the call.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "gaps": [
+    "Only one event with management speaking exists in the window (Nov 19 earnings call). The Dec 8 Wells Fargo TMT Summit was investor meetings only, with no public transcript or webcast found.",
+    "No TV, podcast or print interviews with Bill Angrick or Jorge Celaya dated Oct 26 - Dec 25, 2026 were found in web searches; the company IR events page blocked curl (Access Denied), so a non-indexed event cannot be fully ruled out.",
+    "Both the Quartr text and the company-filed SEC transcript print 'a $100 billion EBITDA run rate'; this is evidently $100 million (FY26 Adjusted EBITDA was $79.1M) but the transcript itself was not corrected.",
+    "Buybacks: not discussed on the call. I did not read the earnings press release or 10-K, so repurchase activity, the exact prior Q4 GMV guidance range and Q4 consignment percentage are unverified here.",
+    "FY26 GMV is stated as $1.645B by the CEO and $1.64B by the CFO (rounding). The Q1 FY26 comparables for the Q1 FY27 guide were not given on the call, so year-over-year implied growth is not computed.",
+    "Segment FY26 GMVs given on the call (952.3 + 447.2 + 245.2 = $1,644.7M, my arithmetic) reconcile to the $1.645B total."
+  ]
+}

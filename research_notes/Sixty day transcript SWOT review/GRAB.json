@@ -1,0 +1,331 @@
+{
+  "ticker": "GRAB",
+  "company": "Grab Holdings Limited",
+  "identity_note": "Nasdaq-listed Southeast Asian superapp (deliveries, mobility, financial services). CEO and co-founder Anthony Tan; CFO Peter Oey; President and COO Alex Hungate.",
+  "events": [
+    {
+      "id": "E1",
+      "date": "2026-11-02",
+      "event": "Q3 2026 earnings call (Nov 2 US after close / Nov 3 Singapore); Q&A is emailed analyst questions read out by IR",
+      "speakers": "Anthony Tan (CEO), Alex Hungate (President & COO), Peter Oey (CFO), Douglas Eu (IR)",
+      "url": "https://stockanalysis.com/stocks/grab/transcripts/722822-q3-2026/",
+      "access": "full",
+      "words_read": 8006,
+      "note": "StockAnalysis/Quartr transcript read start to finish, through Oey's closing remarks. Machine transcript; a few figures differ from the written remarks (see gaps)."
+    },
+    {
+      "id": "E2",
+      "date": "2026-11-03",
+      "event": "Q3 2026 written prepared remarks (7-page PDF published with results; not read aloud on the call)",
+      "speakers": "Anthony Tan (CEO), Alex Hungate (President & COO), Peter Oey (CFO)",
+      "url": "https://stockanalysis.com/filings/GRAB/3921098/",
+      "access": "full",
+      "words_read": 3507,
+      "note": "PDF pulled from the Quartr file store behind the StockAnalysis filing page and converted with pdftotext; read in full."
+    },
+    {
+      "id": "E3",
+      "date": "2026-11-03",
+      "event": "Q3 2026 earnings press release (document, with CEO and CFO quotes)",
+      "speakers": "Anthony Tan (CEO), Peter Oey (CFO)",
+      "url": "https://www.grab.com/sg/press/others/grab-reports-third-quarter-2026-results-raises-full-year-guidance/",
+      "access": "partial",
+      "words_read": 1513,
+      "note": "Read all narrative text (highlights, segments, foodpanda note). Guidance table is an image and the financial statement tables were not read; guidance figures taken from E1/E2."
+    },
+    {
+      "id": "E4",
+      "date": "2026-11-03",
+      "event": "Nikkei Asia interview: 'Grab eyes more AI investment after Taiwan deal blocked'",
+      "speakers": "Peter Oey (CFO)",
+      "url": "https://asia.nikkei.com/business/technology/grab-eyes-more-ai-investment-after-taiwan-deal-blocked",
+      "access": "writeup_only",
+      "words_read": 600,
+      "note": "Nikkei page is paywalled after the first paragraph (curl). Read the lede plus the Katadata (Indonesian) article that summarises it, and an Adalytica rewrite. No verbatim Q&A exists publicly."
+    },
+    {
+      "id": "E5",
+      "date": "2026-11-03",
+      "event": "Wall Street Journal post-earnings interview (attribution to WSJ is via Katadata)",
+      "speakers": "Peter Oey (CFO)",
+      "url": "https://www.itiger.com/news/1134550473",
+      "access": "writeup_only",
+      "words_read": 450,
+      "note": "WSJ original not located by search. Read the Tiger Brokers news item (English, apparently translated back from Chinese, so quotes are not verbatim) and Katadata's citation of WSJ."
+    },
+    {
+      "id": "E6",
+      "date": "2026-11-09",
+      "event": "Press release: SoftBank Group and Grab sign joint development agreements for AI infrastructure in Malaysia (Tan quote, Grab funding commitment)",
+      "speakers": "Anthony Tan (CEO), Masayoshi Son (SoftBank)",
+      "url": "https://www.grab.com/sg/press/others/softbank-group-and-grab-sign-joint-development-agreements-to-develop-ai-infrastructure-in-malaysia/",
+      "access": "full",
+      "words_read": 864,
+      "note": "Press release, not an interview; read in full. No call or webcast on it was found. The companion Sarawak-only release on EDGAR was not read (SEC rate limit)."
+    },
+    {
+      "id": "E7",
+      "date": "2026-12-03",
+      "event": "Company blog: 'Five years on Nasdaq' (5th listing anniversary)",
+      "speakers": "Grab Editorial (no named executive)",
+      "url": "https://www.grab.com/sg/inside-grab/stories/five-years-on-nasdaq-five-years-of-building-for-southeast-asia/",
+      "access": "full",
+      "words_read": 520,
+      "note": "Read in full. No new financial information; no transcript of any bell-ringing remarks found."
+    },
+    {
+      "id": "E8",
+      "date": "2026-12-14",
+      "event": "2026 Annual General Meeting (open forum with management, no resolutions)",
+      "speakers": "Management (not specified)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855612/000185561226000159/pressrelease-grabagm2026.htm",
+      "access": "not_accessible",
+      "words_read": 0,
+      "note": "In-person only at Grab HQ, Singapore. Read the Nov 17 AGM announcement on EDGAR; web searches found no webcast, transcript or press report of what was said."
+    }
+  ],
+  "snapshot": "Q3 2026: revenue $1,112M (+27%), record adjusted EBITDA $237M (+73%), all three segments profitable for the first time, but IFRS profit only $18M after $68M of non-cash charges. FY2026 guidance raised to revenue $4.15-4.20B and adjusted EBITDA $790-800M; 2028 target of $1.7B adjusted EBITDA reiterated. Stock closed $2.86 on Nov 2, $3.12 on Nov 3 (+9.1%), peaked at $3.48 on Nov 5, and was back at $2.75 on Dec 24 (StockAnalysis price history).",
+  "strengths": [
+    {
+      "text": "Record adjusted EBITDA of $237M, up 73%, the 19th straight quarter of growth; margin 21.3% of revenue, up 565 bps; revenue $1,112M, up 27% (30% constant currency).",
+      "src": [
+        "E1",
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "text": "Financial Services turned profitable for the first time: segment adjusted EBITDA $12M versus -$28M a year earlier; revenue $201M, up 124%; loan book $2.7B, up 200% (115% excluding Superbank).",
+      "src": [
+        "E1",
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "text": "Deliveries is the growth engine: GMV $4.5B, up 24% constant currency; segment EBITDA $123M, up 58%; margin 2.7% of GMV versus 2.1%, driven by advertising and operating leverage.",
+      "src": [
+        "E1",
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "text": "User base at a record 57M monthly transacting users, up 20%, with 3M added in the quarter; 46% of new Mobility users use a second Grab service within 30 days.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "GrabUnlimited subscribers are over 20% of Deliveries users, 35% of Deliveries GMV, and transact about 3x as often; merchant-funded promotions rose 48%, letting Grab trim its own consumer incentives.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Cash generation: adjusted free cash flow $286M in Q3 and $533M trailing twelve months (vs $283M); net cash liquidity $5.0B; $400M of shares repurchased in September-October.",
+      "src": [
+        "E1",
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "text": "Credit metrics held while lending tripled: 90-day non-performing loans 2.6% (2-3% range since early 2025); reserves 6.5% of loans, about 2.4x cover; digital bank deposits $2.7B.",
+      "src": [
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "text": "AI tools at scale with falling unit cost: driver assistant reaches nearly 500,000 drivers (active users earn 10%+ more per hour); cost per AI interaction down 42% quarter on quarter.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Mobility is the soft spot: revenue up only 10% against GMV up 14% and transactions up 21%; management said elevated fuel prices moderated Mobility growth from Q2. Margin flat year on year at 8.9%.",
+      "src": [
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "text": "Incentives are rising: total $737M in Q3; On-Demand incentives 10.7% of GMV, up 64 bps year on year, attributed to driver-supply investment and new product launches.",
+      "src": [
+        "E3",
+        "E1"
+      ]
+    },
+    {
+      "text": "IFRS profit just $18M (vs $17M) despite operating profit of $108M: $57M fair-value loss, $12M investee impairment, lower finance income. Management says profit will stay variable.",
+      "src": [
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "text": "foodpanda Taiwan ($600M) was rejected by Taiwan's Fair Trade Commission in October; a $60M break fee hits Q4 IFRS results. It was Grab's first attempt to expand beyond Southeast Asia.",
+      "src": [
+        "E1",
+        "E2",
+        "E5"
+      ]
+    },
+    {
+      "text": "Financial Services earns $12M a quarter against a $500M 2028 target; lending risk-adjusted margin is 7% versus 10-12% steady-state aim, held down by provisioning at disbursement.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Spend per user is barely growing: On-Demand GMV per user up 2% reported (5% constant currency), as growth comes from cheaper 'affordable' products and new, lower-spending users.",
+      "src": [
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "text": "Operating cash flow was only $55M and leans on deposits: a $404M rise in bank deposit inflows offset a $294M increase in loan disbursals. Net cash liquidity fell from $5.4B to $5.0B.",
+      "src": [
+        "E3"
+      ]
+    },
+    {
+      "text": "Share price round trip: the 9% post-results gain was fully given back by Dec 24 ($2.75 versus $2.86 pre-results close). Katadata put the year-to-date fall at over 40%.",
+      "src": [
+        "E4"
+      ]
+    }
+  ],
+  "upside": [
+    {
+      "text": "Atome (60% for $1.49B, subject to approval) adds consumer lending and 30,000 brands; about $300M of the $500M 2028 Financial Services EBITDA target is expected from Atome and Superbank.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Consumer credit runway: loan book expected at $3B by end-2026 and over $6B in 2028; Hungate and Oey said consumer penetration could be 10x or more over time.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Deliveries margin guided to improve every year towards 4%+ of GMV (2.7% now) even after about $160M of GrabMall/grocery investment embedded in the 2028 target.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Advertising and GrabMall: self-serve advertisers up 39%, spend per advertiser up 13%; GrabMall (branded retail, launched Q3) pilots show 'good uplifts'; groceries GMV growing 1.8x faster than food.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Guidance looks conservative by the CFO's own description ('prudent side'): implied Q4 EBITDA is $230-240M, flat on Q3, which analysts questioned. Q4 is the festive peak. (Implied figure is my arithmetic.)",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Buyback: $500M remaining to be completed by September 2027 or earlier and cancelled; cumulative $1.75B since 2024 would retire over 10% of shares. Tan bought shares personally.",
+      "src": [
+        "E1",
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "text": "AI agents as a new order channel: Meta Muse pilot in Singapore (GrabMart, Dine Out) and OpenAI partnership; Tan expects agent-originated orders to grow, with fulfilment and data staying on Grab.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Autonomous vehicles and EVs: Singapore AV fleet growing fivefold to 50 with commercial launch 'in the coming months'; EVs are 18% of four-wheel trips (13% in Q1), cutting driver fuel exposure.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "Indonesia regulation: government is drafting driver-earnings and fee-transparency rules for delivery after July's two-wheeler commission cut (20% to 8%). Hungate gave no details; says guidance is not materially affected.",
+      "src": [
+        "E1",
+        "E5"
+      ]
+    },
+    {
+      "text": "Fuel prices and driver supply: fuel stayed elevated through Q2-Q3 and is assumed to persist in Q4; Grab is spending on driver incentives, or faces higher prices and wait times.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Q4 reinvestment: analysts challenged why EBITDA guidance implies no sequential growth. Oey cited deliberate spend on drivers, GrabMall, GXS credit card and Indonesian lending launches.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Capital commitment outside the core: on Nov 9 Grab committed $750M of seed capital to Malaysian AI data centres with SoftBank, days after saying focus was core organic growth; Tan will oversee both projects.",
+      "src": [
+        "E6",
+        "E4",
+        "E5"
+      ]
+    },
+    {
+      "text": "Atome is unapproved and large: completion needs regulators (Oey: 'by the time next year'), and the raised 2028 targets include it. Taiwan shows approval is not assured.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Credit risk from rapid lending: loans up 200% and disbursals $1.9B a quarter, moving from drivers and merchants into unsecured consumer credit. Management declined to split segment EBITDA by entity.",
+      "src": [
+        "E1",
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "text": "Disintermediation, raised by analysts: could AV operators or AI agents bypass Grab? Bernstein asked about partnering with Uber to cut long-term risk. Management argues it remains the orchestration layer.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Competition and currency: press write-ups cite GoTo, new entrant Green & Smart Mobility, possible Uber Eats re-entry via Delivery Hero, and Waymo in Singapore from 2028; FX cut reported growth by 3-4 points.",
+      "src": [
+        "E4",
+        "E3"
+      ]
+    }
+  ],
+  "gaps": [
+    "No sell-side conference or fireside transcript was found in the window. Oey said on the call that IR would be 'on the road' for several weeks, so investor meetings happened without public transcripts.",
+    "No TV interview (CNBC, Bloomberg) in the window was found in searches. The two Oey print interviews (Nikkei Asia, WSJ) were read only through write-ups; the Nikkei page is paywalled and the WSJ original was not located. Quotes from them are second-hand and partly translated.",
+    "AGM of Dec 14, 2026 was in person only; nothing said there is public as far as searches show.",
+    "Claims found only in write-ups and not confirmed in the transcripts: Oey saying no other deals are 'on the horizon' outside Southeast Asia; Indonesia two-wheel mobility being under 6% of total mobility; foodpanda Taiwan having been expected to add at least $60M to 2028 adjusted EBITDA (the $1.7B target was nonetheless reiterated).",
+    "Figure conflicts: Tan on the call (transcript) says active advertisers grew 29%, while the written remarks and release say self-serve advertisers grew 39% (likely a transcription error or a different base). GrabUnlimited frequency is 'almost 3x' in remarks and 'over 3x' in Hungate's spoken answer. Katadata cites EBITDA growth of 74% versus the company's 73%.",
+    "Dates: the call and release are dated Nov 3 (Singapore) but were published after the US close on Nov 2; the stock reaction is the Nov 3 US session.",
+    "The Sep 15, 2026 Atome investor call is outside the 60-day window and was not read; Atome points above come only from what management repeated in November.",
+    "The weakness bullet on the share price uses StockAnalysis price history that I looked up; no cause for the Nov 19-20 drop (about -12% over two sessions, my arithmetic) was verified beyond a search summary attributing it to a broad market selloff.",
+    "Earnings release financial tables and the slide deck were not read."
+  ]
+}

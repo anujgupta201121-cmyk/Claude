@@ -1,0 +1,241 @@
+{
+  "ticker": "NCLH",
+  "company": "Norwegian Cruise Line Holdings Ltd.",
+  "identity_note": "NYSE: NCLH, parent of Norwegian Cruise Line, Oceania Cruises and Regent Seven Seas. CEO John Chidsey (since Feb 2026). CFO Mark Kempa through Dec 31, 2026; Meghan Montana (Chief Strategy Officer, ex-American Airlines) becomes CFO Jan 1, 2027.",
+  "events": [
+    {
+      "id": "E1",
+      "date": "2026-10-29",
+      "event": "Q3 2026 earnings call",
+      "speakers": "John Chidsey (CEO), Mark Kempa (CFO), Sarah Inmon (IR)",
+      "url": "https://stockanalysis.com/stocks/nclh/transcripts/719836-q3-2026/",
+      "access": "full",
+      "words_read": 9400,
+      "note": "Quartr text via StockAnalysis; read from operator open to operator close. Call was cut off at the time limit after 12 analysts. Q3 press release (nclhltd.com detail/835) used for leverage, fuel and liquidity figures not spoken on the call."
+    },
+    {
+      "id": "E2",
+      "date": "2026-10-30",
+      "event": "Seatrade Cruise News one-to-one interview with NCL brand CMO Lee Applbaum (print)",
+      "speakers": "Lee Applbaum (CMO, Norwegian Cruise Line brand)",
+      "url": "https://www.seatrade-cruise.com/marketing/ncl-cmo-lee-applbaum-on-breaking-out-of-cruising-s-echo-chamber",
+      "access": "full",
+      "words_read": 1700,
+      "note": "Print interview article, read in full via Playwright (curl hit a Cloudflare challenge). Not CEO/CFO; marketing strategy only, no financials."
+    }
+  ],
+  "snapshot": "Q3 2026 (reported Oct 29): net yield -6.7% constant currency (220 bps better than guidance), occupancy 106.5%, adjusted EBITDA $937M, adjusted EPS $1.12 ($0.22 above guidance). FY26 guidance raised to adjusted EPS $1.70 and EBITDA about $2.55B with net yield -4.4%; Q4 guided to net yield -6.5% and EPS -$0.12; first 2027 view is net yield +1% to +2%, second-half weighted. Stock closed +13.45% on Oct 29 ($16.06 to $18.22), -3.57% on Oct 30, and was $18.45 on Dec 24 (StockAnalysis price history).",
+  "strengths": [
+    {
+      "text": "Q3 beat on every metric: adjusted EBITDA $937M ($63M above guidance), adjusted EPS $1.12 vs $0.90 guided, adjusted operational EBITDA margin 43.3%, about 210 bps above guidance.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Close-in demand and onboard spend lifted Q3 occupancy to 106.5%, about 250 bps above the 104% expected; net yield decline of 6.7% was 220 bps better than guided.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Unit cost (adjusted NCC ex-fuel per capacity day) fell 2.3% in Q3, 140 bps better than guidance; FY26 now guided to -0.4% versus +1% at the start of the year; third straight year under 1%.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Savings identified in 2026 reached about $325M annualized ($225M prior plus $100M new from guest/crew air and promotion changes); over $600M identified to date.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Great Tides Waterpark and two-berth pier at Great Stirrup Cay opened Sept 4; 90% of surveyed guests would recommend; take rate and pricing are meeting expectations; 1.4M island guests planned for 2027, up from 1.2M.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Regent's Seven Seas Prestige launch-day bookings beat the prior record by 26%; the $25,000-per-night Skyview Regent Suite is booked on over 70% of 2027 sailings. Oceania and Regent 'continue to perform very well'.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Liquidity shored up after quarter-end: $950M senior notes due 2031 issued and revolver upsized to $2.8B; pro forma liquidity $2.1B; no significant maturities until 2029; management called the deal leverage neutral.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "2027 pricing is ahead of last year in every quarter; second-half 2027 booked position is in line with last year at higher prices.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Net yield is still falling sharply: -6.7% in Q3, about -6.5% guided for Q4, and -4.4% for full-year 2026, all constant currency.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "First-half 2027 booked position is behind the same point last year; the press release says the 12-month booked position 'remains below its optimal range'.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Net leverage was 5.5x at Sept 30 with total debt of $15.1B; the new 2031 notes carry an 8.75% coupon; Q4 adjusted EPS is guided to a loss of $0.12.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Q4 mix hit from the delayed Seven Seas Prestige delivery and cancelled Seven Seas Voyager sailings through the Suez Canal; Q4 unit cost guided up 1.7% as spending shifted out of Q3.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Occupancy has declined over recent years (Kempa); Q3's 106.5% compares with 111% to 113% quarters when the brand was family-focused (Chidsey).",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Brand marketing was mis-aimed: too much spend on people already considering a cruise, product-focused rather than customer-focused, and the 'It's Different Out Here' tagline was never given meaning (Chidsey, CMO Applbaum).",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Fuel cost per metric ton net of hedges rose to $819 from $744 a year earlier; Q3 fuel expense was $196M (press release, not discussed on the call).",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Management churn continues: 25-year CFO Mark Kempa steps down Dec 31, 2026, after a CEO change in February and new brand CMO and president this year.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "upside": [
+    {
+      "text": "Q4 guidance assumes Q3's close-in booking strength does not repeat; Chidsey said that if it continues there could be upside in Q4 and in first-half 2027.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "New NCL creative platform ('cruise without compromise') launches in January with a focused Q1 media push for wave season; none of that is yet in the booking data.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Base-loading and the new revenue management system cover most second-half 2027 and all 2028 sailings and are only 60 to 90 days old; management expects stickier bookings, less churn before final payment, lower acquisition cost.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Occupancy recovery: management targets a return to 110% and above over time; Kempa expects overall load factor to rise in 2027.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "More cost savings to come from outsourcing shoreside support and AI; Kempa cited 'line of sight' to further savings for 2027, and the $100M air/promotion benefit phases in through 2028.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Great Stirrup Cay benefit is in onboard revenue now; management expects it to support higher ticket prices on island itineraries as awareness builds. The Haven will be re-emphasized in new advertising to lift suite yields.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Gross newbuild capex falls by about $1B a year in 2028 and 2029 (one ship each year), freeing cash to delever; two 2027 deliveries annualize into 2028 earnings.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Addressable market of about 30M US premium families and seasoned travelers, 75% of whom have never cruised (CMO); investor day in first half 2027 will quantify the turnaround's financial benefits.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "2027 net yield of +1% to +2% is back-half loaded and rests on initiatives with no results yet; Stifel asked whether it is 'super aggressive' and got no quantified build of what is embedded.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Analyst challenge (Barclays, Bernstein, UBS): base-loading has not yet produced higher load, so filling the first-half 2027 gap may require price cuts. Management answered only that it is early.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Q3 strength may be one-off: management attributed it to pent-up demand from deferred summer vacations and said one quarter is not a trend.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Leverage: Mizuho estimates 6.5x to 7x in 2027; Chidsey said that is 'a little high' without giving a figure. Two 2027 deliveries add full debt before full-year earnings; equity raise ruled out.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Melius flagged 2027 earnings as potentially flat to down given higher interest expense and fuel; Kempa answered on cost savings only and gave no 2027 EPS, cost or interest guidance.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Removing included-airfare promotions is described as taking away a 'marketing subsidy' that affects the revenue line; management declined to split the $100M between yield and cost (UBS question).",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Geopolitical and fuel exposure: Suez Canal transits already cancelled; only 42% of 2027 fuel is hedged and floating-rate debt adds about $14M of interest per 1 point of SOFR (press release).",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Execution and transition risk: new CFO from Jan 1, 2027, new CMO, new revenue system and unproven campaign all landing together; management declined to give Great Stirrup Cay waterpark take-rate percentages or NCL-brand yield.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "gaps": [
+    "No investor conference, fireside or investor day in the window: the NCLH IR calendar lists only the Oct 29 Q3 call as a past event since July, and the IR press-release list for Oct 29 to Dec 18 shows no conference participation notices. Investor day is planned for first half 2027.",
+    "No CEO or CFO interview dated Oct 26 to Dec 25, 2026 was found on CNBC, Bloomberg, Travel Weekly, Skift or Seatrade after several searches. The only in-window management interview located is the Seatrade piece with the brand CMO (E2). An interview may exist that search did not surface.",
+    "Seatrade's Q3 write-up and Travel Weekly pages returned bot-check pages to both curl and Playwright and were not read; they are secondary coverage of E1, not separate events.",
+    "The call gave no 2027 guidance for unit cost, EBITDA, EPS, capacity growth, fuel or year-end leverage, and did not discuss fuel or the 5.5x net leverage figure; those numbers come from the Q3 press release, which was keyword-read for those sections rather than read in full.",
+    "Seven Seas Prestige: the call guided to delivery in 'late December', while an NCLH press-release headline dated Dec 11, 2026 says Regent took delivery. Only the headline was read; any effect on Q4 is not verified.",
+    "Mark Kempa said the two 2027 ships arrive 'about mid-year' and 'in the third quarter, I believe'; exact delivery dates not verified.",
+    "Creator reach differs between sources: Chidsey cited about 100 creators and 275M views to date; the CMO cited over 100 influencers with a combined audience of over 350M. These are different measures (views vs audience)."
+  ]
+}

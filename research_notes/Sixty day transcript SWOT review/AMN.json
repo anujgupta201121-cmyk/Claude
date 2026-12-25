@@ -1,0 +1,239 @@
+{
+  "ticker": "AMN",
+  "company": "AMN Healthcare Services, Inc.",
+  "identity_note": "NYSE: AMN, US healthcare staffing and workforce solutions (travel nurse/allied, locum tenens, language services, VMS). CEO Cary Grace; Brian Scott is Chief Financial and Operating Officer.",
+  "events": [
+    {
+      "id": "E1",
+      "date": "2026-11-05",
+      "event": "Q3 2026 earnings call",
+      "speakers": "Cary Grace (President & CEO), Brian Scott (CFO & COO), Randy Reece (VP IR); analysts from William Blair, BMO, BofA, UBS, Citizens, Truist, Jefferies, Baird",
+      "url": "https://stockanalysis.com/stocks/amn/transcripts/726875-q3-2026/",
+      "access": "full",
+      "words_read": 8600,
+      "note": "StockAnalysis/Quartr copy read start to finish through operator's closing line (file 9,022 words incl. page chrome; ~8,600 transcript). Motley Fool copy (https://www.fool.com/earnings/call-transcripts/2026/11/06/amn-healthcare-amn-q3-2026-earnings-call-transcript/) downloaded and used only to cross-check figures."
+    },
+    {
+      "id": "E2",
+      "date": "2026-12-01",
+      "event": "Elevate Care podcast (AMN's own show): 'Cary Grace, AMN Healthcare CEO, on Building Workforce Readiness for Healthcare AI'",
+      "speakers": "Cary Grace (CEO); host Tessa Misiaszek (President, Leadership & Advisory Solutions, AMN)",
+      "url": "https://elevate-care.simplecast.com/episodes/cary-grace-amn-healthcare-ceo-on-building-workforce-readiness-for-healthcare-ai-_LmhRXhI/transcript",
+      "access": "full",
+      "words_read": 5199,
+      "note": "AMN site returns Cloudflare 403 to curl and Playwright; full timestamped transcript (32 min) pulled from Simplecast API (api.simplecast.com/episodes/e7ad5958-af1b-456e-aa11-36f3c2204685, 'transcription' field) and read to the end. Machine transcript, some garbling. In-house interview; no financial figures or guidance discussed."
+    }
+  ],
+  "snapshot": "Q3 2026 (reported Nov 5): revenue $717M (+13% y/y; +6% ex labor disruption), adjusted EBITDA $94M, adjusted EPS $1.16, but including a $51M favorable strike-reserve adjustment. Q4 guide: revenue $655\u2013670M, gross margin 25.7\u201326.2%, adjusted EBITDA margin 5.8\u20136.3%. Stock fell 23.7% on Nov 6 ($47.42 to $36.19) and closed $31.32 on Dec 24 (StockAnalysis price history).",
+  "strengths": [
+    {
+      "text": "Nurse & Allied revenue $460M, +27% y/y (+15% ex labor disruption); volume +16% y/y with travel nurse +21% and allied +12%; travelers on assignment rose 3% q/q against normal seasonality.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Nursing and allied demand up 70% from the February low through October; management says growth is broad-based across all channels, not winter orders, and fill rates improved in every channel.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Grace: Nurse & Allied is on track for its highest recruiter productivity ever, above the 2022 COVID peak; many orders are filled within days and never reach the next weekly open-order report.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Search revenue +15% y/y on executive search and physician permanent placement; five businesses are back to y/y growth; education volume up over 25% y/y.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Balance sheet: $256M cash, $750M debt, credit-agreement leverage 1.3x; year-to-date operating cash flow $285M; DSO steady at 54 days.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "International nurse revenue +32% y/y in Q3 and on track for more than $150M of revenue growth in 2026; placements are multi-year, giving some durability into 2027.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Commercial pipeline up quarter over quarter with more than half of it MSP for a third straight quarter; client retention described as very strong; one language-services client won back on quality.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "AI already deployed internally: AI recruiters, AI indexing in credentialing, natural-language job search in the Passport app, built by forward-deployed engineers embedded in the business units.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Headline beat was low quality: $51M reserve release added 520 bps to gross margin (31.9% reported). My arithmetic: adjusted EBITDA ex-release about $43M, roughly 6.5% of about $666M revenue.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "BofA's Fischbeck noted core EBITDA sat near the low end of guidance despite the revenue beat; CFO cited a nearly $3M workers' comp actuarial charge and lower-margin Nurse & Allied mix.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Physician & Leadership revenue $171M, down 4% y/y; locum tenens $138M, down 5% y/y; Q4 segment guided down 5\u20137% with gross margin down about 200 bps on locums.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Language services revenue $69M, down 8% y/y with pricing down 9%; gross margin now mid-30s versus over 40% historically after contract renegotiations landed before the lower-cost model.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "VMS revenue $15M, down 11% y/y after one client left the platform in Q2 2026; Technology & Workforce segment revenue $86M, down 9% y/y.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Bill rates flat y/y and stable for 18 months; gross margins only 'relatively stable' in a market management still calls highly competitive, so volume growth is not yet bringing price.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Q3 operating cash flow was a use of $88M from refunding client strike deposits; adjusted SG&A up 7% y/y on professional liability costs and credit-loss allowance changes.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Q4 guide implies near-breakeven operations: operating margin -0.1% to 0.5%, adjusted EBITDA margin 5.8\u20136.3%, on revenue of $655\u2013670M as strike revenue falls to $5M from $124M in Q4 2025.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "upside": [
+    {
+      "text": "Bill-rate inflection in 2027: clinicians are holding out for higher pay, guaranteed work weeks and rapid-response orders rose in Q3; Grace calls these precursors, though 'too early to call it a trend'.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Orders are growing faster than volume because many are priced below market; CFO says growth 'could be even greater' once clients raise rates, and such orders then fill faster than ever.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Strike work not in guidance beyond $5M: AMN is contracted for several medium and large events, several more likely in H1 2027; indefinite strikes are a new industry pattern.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Locum tenens growth-acceleration program (speed-to-fill, automation, locum VMS) targets y/y growth during 2027; CFO believes locums margin troughs in Q4/Q1 and direct contract wins are rising.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Language services gross margin recovery toward 40% as the global interpreter model finishes rollout by end of Q1 2027; pricing headwind expected to ease from high to mid single digits.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "VMS wins from 2026 are onboarding; management expects sequential growth in H2 2027 and y/y growth exiting 2027, helped by WorkWise capabilities.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Structural demand: permanent hiring only about one-to-one with attrition, traveler cost premium in low single digits (historic low), rising acuity; care needs triple at 65 and quadruple at 75.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Embassy visa appointments resuming would lift international nurse in H2 2027 (4\u20135 month lag); friendlier immigration policy after the midterms would also help language services. Management guides 2027 growth 'top and bottom line'.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "Kaiser contract runs through end of 2026 and is in a competitive RFP; Grace says AMN is 'very well-positioned' but gave no outcome or timing. No update found in the window after Nov 5.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "International nurse: embassy visa appointments 'virtually nonexistent' since summer, with no historical precedent; revenue steps down about $5M in Q4, again in Q1, then flat in 2027 if no recovery.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Truist's Sommer challenged how long gross margins keep lagging given competition that 'hasn't abated for years'; CFO answered only that Nurse & Allied margin gains will be 'a slow build'.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Language services pricing pressure continues: mid-single-digit decline expected in 2027 with a tail into 2028 as remaining clients renew onto tiered service models.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Strike revenue is unpredictable ('80% chance a strike will happen, 80% chance it won't'); 2025\u201326 comparisons include large strike revenue ($124M in Q4 2025), and some reserves and deposits remain unsettled.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "No 2027 numbers given: UBS asked for a baseline and was told to build from Q4, with no significant EBITDA change from Q4 to Q1 (Q1 payroll-tax headwind).",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Rate recovery may not arrive: Grace said nurses holding out have not uniformly got higher rates, and no influx of first-time travelers is occurring without much higher pay, limiting supply.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Policy exposure: Grace said it is too early to read the midterms; reimbursement, access, immigration and more restrictive state-level staffing regulation could each cut demand or supply.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "gaps": [
+    "Only two events with management speaking were found in the window. No investor conference appearance between Oct 26 and Dec 25, 2026 was found (StockAnalysis transcript list shows nothing after Nov 5; EDGAR shows no 8-K after Nov 5; web searches empty). AMN's IR events page returns 403 (Cloudflare) to curl, so absence is not confirmed from the company's own calendar.",
+    "No trade-press or TV interviews with Grace or Scott in the window were found (searched Becker's, Staffing Industry Analysts, Modern Healthcare by name).",
+    "Transcript inconsistency in E1: both StockAnalysis and Motley Fool copies quote Grace saying 'we have incorporated into our guidance about $50 million of strike revenue', while prepared remarks and the release say Q4 guidance includes $5M. Treated as a misstatement or transcription error; $5M used.",
+    "Stock fell 23.7% on Nov 6 and further 9.0% on Dec 1 and 8.6% on Nov 19 (StockAnalysis history). I found no source explaining the Nov 19 and Dec 1 moves; not verified whether they relate to Kaiser or analyst actions.",
+    "Kaiser's share of AMN revenue was not stated on the call and the Q3 10-Q text search found no figure; materiality of the RFP is not quantified here.",
+    "E2 is a company-produced podcast about hospital AI adoption; it contains no financial disclosures. The Dec 15 year-end Elevate Care episode features AMN hosts Kerry Perez and Nishan Sivathasan, not the CEO/CFO, and was not read.",
+    "Ex-reserve EBITDA (~$43M) and margin (~6.5%) are my arithmetic assuming the $51M adjustment flowed fully to EBITDA; management did not state an ex-item figure."
+  ]
+}

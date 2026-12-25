@@ -1,0 +1,281 @@
+{
+  "ticker": "AWRE",
+  "company": "Aware, Inc.",
+  "identity_note": "Nasdaq-listed biometrics software company (Burlington, MA). CEO and President Ajay Amlani; CFO David Traverse; from Dec 1, 2026 Chairman Gary Evee is Executive Chair running day-to-day operations.",
+  "events": [
+    {
+      "id": "E1",
+      "date": "2026-10-28",
+      "event": "Q3 2026 earnings call (webcast, written-in questions read by moderator)",
+      "speakers": "Ajay Amlani (CEO), David Traverse (CFO), Brian Krause (Chief Revenue Officer), Delaney Gembis (moderator)",
+      "url": "https://www.tradingkey.com/news/transcripts/262249911-tradingkey",
+      "access": "full",
+      "words_read": 3955,
+      "note": "Read start to closing line ('you may now disconnect'). Nasdaq/Motley Fool copy not fetched (curl returned no file); StockAnalysis lists the same call. Questions came from three retail shareholders, no sell-side analysts."
+    },
+    {
+      "id": "E2",
+      "date": "2026-10-28",
+      "event": "Q3 2026 results press release (8-K Exhibit 99.1)",
+      "speakers": "Ajay Amlani quoted",
+      "url": "https://www.sec.gov/Archives/edgar/data/1015739/000119312526436157/awre-ex99_1.htm",
+      "access": "full",
+      "words_read": 2600,
+      "note": "Read from SEC EDGAR, including tables."
+    },
+    {
+      "id": "E3",
+      "date": "2026-10-30",
+      "event": "Form 10-Q for quarter ended Sept 30, 2026",
+      "speakers": "Signed by Ajay Amlani (CEO), David Traverse (CFO)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1015739/000119312526441621/awre-20260930.htm",
+      "access": "full",
+      "words_read": 11300,
+      "note": "Read from SEC EDGAR: statements, all notes, MD&A, Part II."
+    },
+    {
+      "id": "E4",
+      "date": "2026-11-25",
+      "event": "Form 8-K (filed Nov 30): Gary Evee appointed Executive Chair; Evee employment agreement (Ex. 10.1); third amendment to Amlani agreement (Ex. 10.2)",
+      "speakers": "Signed by David Traverse (CFO); no press release or quotes",
+      "url": "https://www.sec.gov/Archives/edgar/data/1015739/000119312526482040/awre-20261125.htm",
+      "access": "full",
+      "words_read": 7700,
+      "note": "8-K body plus both exhibits read in full. The effective date appears in the filing in brackets: '[December 1, 2026]'."
+    },
+    {
+      "id": "E5",
+      "date": "2026-12-18",
+      "event": "Form 4 insider filings, Oct 30 to Dec 18, 2026 (eight filings)",
+      "speakers": "Amlani, Traverse, Krause, Evee",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001015739&type=4",
+      "access": "full",
+      "words_read": 0,
+      "note": "Structured filings, not prose: transaction fields parsed from each EDGAR XML. Not a management statement; included because it is the only management signal after the 8-K."
+    }
+  ],
+  "snapshot": "Q3 2026 revenue fell 14% to $4.42M while recurring revenue rose to $4.01M and operating loss narrowed to $0.94M; cash and securities were $15.4M with no debt. No numeric guidance and no breakeven date. Shares closed $0.93 on Oct 28 (results after close), $0.86 on Oct 29 (-7.9%) and $0.88 on Dec 24; a month after the call the board put Chairman Gary Evee in charge of operations.",
+  "strengths": [
+    {
+      "text": "Recurring revenue was $4,007K in Q3 versus $3,555K a year earlier and made up more than 90% of revenue; subscriptions rose to $1,777K from $1,182K.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Cost cuts are in the numbers: Q3 operating expenses $5.4M versus $6.4M, the first full quarter of roughly $4M annualised savings; selling and marketing fell 45% to $1.1M.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "Operating loss narrowed to $0.94M from $1.30M and adjusted EBITDA loss to $0.55M from $0.81M in Q3.",
+      "src": [
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "text": "$15.4M of cash and US Treasuries, no debt; the 10-Q states resources are sufficient for at least twelve months from filing.",
+      "src": [
+        "E3"
+      ]
+    },
+    {
+      "text": "A government agency selected Intelligent Liveness from the Awareness Platform for deployment in Q3, the first conversion of the federal pipeline into a selected deployment. Agency not named.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "New commercial channel: a relationship with Adobe Acrobat Sign's distributor, with new customer activity in Latin America.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "Krause said net dollar retention remains strong 'across most of our entire business' and confirmed all logos on the website, including those a shareholder named (Santander, Itau), are current customers.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Insiders bought after results: Amlani bought 95,811 shares at $0.88-$1.00 between Oct 30 and Dec 4; Traverse 1,500 and Krause 3,000 in December (share total is my addition).",
+      "src": [
+        "E5"
+      ]
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Total revenue fell 14% in Q3 to $4.42M and 12% over nine months to $11.06M; non-recurring licences collapsed to $161K from $1,343K.",
+      "src": [
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "text": "Maintenance revenue fell 4% to $2.1M because long-standing customers, 'principally U.S. federal government agencies and contractors supporting legacy deployments', did not renew or cut scope.",
+      "src": [
+        "E3"
+      ]
+    },
+    {
+      "text": "The recurring gain came mainly from on-premise term licences recognised upfront, not SaaS: SaaS revenue was $0.1M in Q3 versus $0.2M a year earlier.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "Nine-month net loss widened to $6.8M from $4.4M and operating cash burn was $6.9M; cash and securities fell $6.9M since Dec 31, 2025.",
+      "src": [
+        "E3"
+      ]
+    },
+    {
+      "text": "Deferred revenue was $5.0M at Sept 30, 2026 versus $6.5M a year earlier; Q3 billings into deferred revenue were $3.5M versus $4.7M.",
+      "src": [
+        "E3"
+      ]
+    },
+    {
+      "text": "Bookings are behind plan: the 10-Q says achieving Amlani's 2026 bookings-growth option tranche is 'not probable'; the 2025 tranche was already missed and cancelled.",
+      "src": [
+        "E3"
+      ]
+    },
+    {
+      "text": "The board moved day-to-day control of sales, marketing, engineering, product, finance and delivery to Chairman Gary Evee from Dec 1; Amlani keeps the CEO title but only runs government business.",
+      "src": [
+        "E4"
+      ]
+    },
+    {
+      "text": "The stock trades below $1 ($0.88 on Dec 24); shareholders raised the Nasdaq listing on the call and a goodwill impairment test was triggered in Q1 2026 by the market-cap decline.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    }
+  ],
+  "upside": [
+    {
+      "text": "DHS procurement: Amlani said DHS is issuing a 'record number of procurements' with shorter award timelines since funding was restored April 30, and expects more over the next 12-18 months.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "A shareholder asked about the $100M-plus USCIS Immigration Biometrics and Identity Services contract; Amlani did not confirm a bid but called USCIS an agency modernising legacy biometrics.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Cross-selling liveness, matching and orchestration into flagship accounts in the US, UK, Canada, Germany, Brazil and Turkey that today use single Aware products.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Operating leverage: with Q4 expenses guided 'generally consistent' with Q3's $5.4M, one sizeable licence deal would move a quarter to profit (Q3 operating loss was $0.94M).",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "Management pitches the Awareness Platform as a vendor-neutral orchestration layer for customers wanting control of their biometrics amid deepfake and injection-attack fraud; the release says it has 'reinvigorated the pipeline'.",
+      "src": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "text": "New operator: Evee (22 years at IBM security) has 2027 cash and RSU incentives tied to company performance targets, including a 40,000-RSU stretch goal; targets are not disclosed.",
+      "src": [
+        "E4"
+      ]
+    },
+    {
+      "text": "Change-of-control terms were written into Evee's agreement (time-based equity accelerates on a sale of more than 50%); a sale is my inference, not something management said.",
+      "src": [
+        "E4"
+      ]
+    },
+    {
+      "text": "Adjacent fraud markets (government benefits, banking, payments) through partners and systems integrators, raised by a shareholder and endorsed by Amlani without numbers.",
+      "src": [
+        "E1"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "Nasdaq minimum-bid risk: shares closed under $1 on all but two days from Oct 26 to Dec 24. Traverse said only that they will address requirements 'if and when the time occurs'.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "No breakeven timeline: asked directly when net income breakeven arrives, Traverse declined to give one. Nine-month operating cash burn of $6.9M against $15.4M of liquidity.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "Leadership uncertainty: a CEO whose remit was cut to government business now reports to an Executive Chair on a contract ending Dec 31, 2027. The 8-K gives no reason and nobody has spoken publicly since.",
+      "src": [
+        "E4"
+      ]
+    },
+    {
+      "text": "Federal dependence cuts both ways: Amlani said the DHS backlog is 'not getting cleared necessarily yet', procurement will not progress 'in a straight line', and legacy federal maintenance is already eroding.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "Recurring revenue is lumpy because term licences are recognised at delivery; Traverse warned renewals can have 'an outsized effect on any single quarter'.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Platform transition unproven: management said the shift from products to platform 'won't happen in a single quarter' and many customers still require self-hosted deployments; the 10-Q says commercial revenue cannot be predicted.",
+      "src": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "text": "Management would not quantify anything forward: no ARR figure, no detail on the top-15 bank expansion, no comment on prime versus subcontractor bids; Q4 framed only as 'typical seasonal pattern'.",
+      "src": [
+        "E1"
+      ]
+    },
+    {
+      "text": "Financing risk: the 10-Q says the company 'cannot assure' it will not need additional financing; at under $1 a share any equity raise would be heavily dilutive (dilution point is mine).",
+      "src": [
+        "E3"
+      ]
+    }
+  ],
+  "gaps": [
+    "No investor conference, microcap conference session, podcast, TV or print interview with Amlani, Traverse or Evee was found in the window. Searches returned only older items (Pulse 2.0 interview, ID Talk podcast episode 176), which were not read.",
+    "No press release accompanied the Executive Chair 8-K, and Evee has made no public statement on strategy. The company's stated reason is limited to his technology and cybersecurity experience.",
+    "Figure conflict: Amlani said recurring revenue 'grew 11%'; the release tables ($4,007K vs $3,555K) give 12.7% (my arithmetic). Traverse also described the $4.0M vs $3.6M comparison as 'compared to last quarter' when it is year over year.",
+    "Classification mismatch inside the filings: the release counts $4.0M as recurring, while the 10-Q shows only $2.46M recognised over time and says subscription revenue with fixed or minimum fees is recognised at delivery.",
+    "Only the TradingKey transcript was read; it carries a notice that AI tools helped write the page. The Nasdaq/Motley Fool copy could not be downloaded to cross-check wording.",
+    "No Nasdaq deficiency notice (8-K Item 3.01) appears on EDGAR through Dec 25, 2026. Whether one has been received but not yet disclosed is unknown.",
+    "The government agency customer, the Adobe Acrobat Sign distributor, contract values and bookings figures are not disclosed anywhere I read.",
+    "Stock prices are from StockAnalysis historical data (closes: Oct 28 $0.93, Oct 29 $0.86, Dec 24 $0.88). The Zacks and Biometric Update write-ups of Q3 were not read."
+  ]
+}

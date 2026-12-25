@@ -1,0 +1,249 @@
+{
+ "ticker": "LUNR",
+ "company": "Intuitive Machines, Inc.",
+ "identity_note": "Nasdaq: LUNR, Houston space infrastructure company (lunar landers, Lanteris satellite manufacturing, lunar data relay, ground networks). CEO Steve Altemus, CFO Pete McGrath; both spoke on the Q3 call.",
+ "events": [
+  {
+   "id": "E1",
+   "date": "2026-11-12",
+   "event": "Q3 2026 earnings call",
+   "speakers": "Steve Altemus (CEO), Pete McGrath (CFO), Stephen Zhang (IR); analysts from Stifel, Cantor, Deutsche Bank, B. Riley, Roth, BofA, Canaccord, KeyBanc, Macquarie, Craig-Hallum, Clear Street",
+   "url": "https://stockanalysis.com/stocks/lunr/transcripts/732527-q3-2026/",
+   "access": "full",
+   "words_read": 8060,
+   "note": "StockAnalysis/Quartr text read start to operator's closing line (page 8,380 words including site chrome; transcript body 8,063 words by count). Singju Post copy (9,182 words with chrome) downloaded as backup, not needed."
+  },
+  {
+   "id": "E2",
+   "date": "2026-11-30",
+   "event": "Form 8-K Item 8.01 (filing, not a transcript): resignation of President, Production Flight Systems",
+   "speakers": "none (signed by Altemus)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1844452/000119312526482127/d43477d8k.htm",
+   "access": "full",
+   "words_read": 250,
+   "note": "Not a management-speaking event; included because it is material post-call news. Read in full."
+  },
+  {
+   "id": "E3",
+   "date": "2026-12-22",
+   "event": "Form 8-K Items 5.02/7.01 plus press release (filing, not a transcript): David Keffer appointed to board",
+   "speakers": "Kam Ghaffarian (Chairman) quoted in release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1844452/000119312526507104/d193663d8k.htm",
+   "access": "full",
+   "words_read": 700,
+   "note": "Not a management-speaking event. 8-K and Exhibit 99.1 read in full."
+  }
+ ],
+ "snapshot": "Q3 2026 (reported Nov 12): revenue $269M (+31% q/q), adjusted EBITDA +$8M, free cash flow +$33M, backlog $1.9B, cash $464M; operating loss $34M. FY2026 revenue guidance refined to $920M-$950M with positive full-year adjusted EBITDA; 2027 outlook comes with Q4 results. Stock closed $13.03 on Nov 12 (+7.0%, after trading up about 16% intraday) and $10.08 on Dec 24, about 23% below the earnings-day close (StockAnalysis price history; percentage is my arithmetic).",
+ "strengths": [
+  {
+   "text": "Record Q3 revenue of $269M, up 31% from Q2, taking year-to-date revenue to $662M; growth came from contracts won late in Q2 and during Q3.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "First positive adjusted EBITDA since the Lanteris deal: +$8M versus -$14M in Q2 and -$13M a year earlier. Gross profit $69M, a 26% margin versus 11% a year ago.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Record operating cash flow of $66M (Q2: $60M outflow) and record free cash flow of $33M after $33M of capex, on stronger collections and upfront cash from new contracts.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Backlog a record $1.9B after about $450M of Q3 bookings plus acquired Goonhilly backlog: 18 AMDT3 satellites, two IM 300 satellites for Hartford, and NASA's EAGLE-VSWIR.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Balanced mix: year-to-date revenue 39% civil, 34% commercial, 27% defense; ending backlog 32% civil, 43% commercial, 25% defense.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Cash of $464M at Sept 30, up $97M in the quarter, even after about $27M of cash paid for the Goonhilly/COMSAT acquisition (closed Aug 3, price GBP 37M, remainder in stock).",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Integration done: Vantor transition services agreement ended in October after all Lanteris systems moved over; SiriusXM-11 delivered and operating; six commercial IM 1300 spacecraft in development or production.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Selected Nov 9 as one of eight vendors on NASA's CLPS 2 contract ($10B base over 10 years plus $5B five-year option); integrated IM-3 lander engine hot-fire completed in late October.",
+   "src": [
+    "E1"
+   ]
+  }
+ ],
+ "weaknesses": [
+  {
+   "text": "Still a $34M GAAP operating loss in Q3. SG&A was $83M, including $30M of stock compensation, non-recurring legal and acquisition costs that adjusted EBITDA excludes.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "About $19M of Q3 gross profit was net favorable one-time program adjustments. Without it gross profit is about $50M, roughly a 19% margin, and adjusted EBITDA would be negative (my arithmetic).",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "$9.5M receivables reserve for the HughesNet bankruptcy ran through SG&A and was not added back; management says the accrual 'sufficiently covers' the exposure.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Dilution: $97M of net at-the-market stock proceeds in Q3; cumulative gross ATM proceeds about $337M at a $23.90 average price. Shares outstanding 232M (177M Class A, 55M Class C) at Nov 5.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "The Q3 cash build of $97M equals the ATM proceeds; the CFO said that excluding it cash was 'about neutral'. Part of the operating cash inflow was upfront contract payments and working-capital timing.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Full-year revenue guidance 'refined' to $920M-$950M because of timing of anticipated contract modifications and awards; the earlier range was not restated on the call.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Head of the largest production unit left: Christopher Johnson, President of Production Flight Systems (Lanteris), resigned effective Dec 11; Lanteris CFO Corey Leal is interim while keeping his existing job.",
+   "src": [
+    "E2"
+   ]
+  },
+  {
+   "text": "Lunar landing record is still thin: of six CLPS mission awards only two have flown; IM-3 timing is now 'March-April', and the CEO said 'towards the end of the first quarter, maybe April'.",
+   "src": [
+    "E1"
+   ]
+  }
+ ],
+ "upside": [
+  {
+   "text": "Backlog conversion: 40-45% of $1.9B is expected as 2027 revenue, about $760M-$855M already contracted (my arithmetic). CFO agreed with Stifel's framing and said its figure was toward the low end.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Full NASA SR-1 Mars cost-plus scope (converted from PPE on Sept 1) is expected to be booked in Q4; FALCON-RADAR and the next orbital transfer vehicle phase are awarded but not yet in backlog.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "CLPS 2 task orders expected from 2027: cargo landers of 2-5 metric tons versus 130 kg today at about $150M per task order, possible multi-mission block buys, plus orbiters and transfer vehicles.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Three more CLPS 1 bids await award. CEO noted half of the 22 CLPS 1 task orders have come since March 2026 and expects the pace to hold or accelerate through 2029.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Lunar data relay services: Altus-1 flies on IM-3 with 60-90 days of commissioning; Altus 2-5 pulled forward onto one NASA-provided Falcon 9 for a full constellation by about mid-2028 instead of late 2029.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Defense pipeline: Andromeda RG-XX proposals submitted in early November, the S-band portion of NASA's TDRS replacement expected out for bid soon, and Space Force cislunar requests for information.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Orbital data centers and edge compute: a design study on volume production of high-power satellites, drawing on 25+ satellites of 20 kW or more in orbit and SR-1 scaling beyond 60 kW. No customer yet.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Board added former Northrop Grumman CFO David Keffer on Dec 22, who also joined a 'Strategic Review Committee'. The filing does not say what that committee is reviewing.",
+   "src": [
+    "E3"
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "text": "IM-3 is the next binary event (late Q1 or April 2027). End-to-end functional testing and an aircraft flight test of the landing sensors are still to be done; Altus-1 rides on the same launch.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Q4 could be flat: Macquarie noted the low end of guidance implies a sequential decline (my arithmetic: Q4 of $258M-$288M versus $269M). CFO said 'level to slightly up'.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Margin durability: with the $19M one-time benefit unlikely to repeat, Q4 profit could fall back. Craig-Hallum asked for the programs involved; the CFO named none, only 'a couple of satellite programs' and landers.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Capex stays at or above Q3's $33M in Q4 and Q1 2027 to buy Altus 2-5 hardware. With the stock far below the $23.90 ATM average, further equity funding would be more dilutive (my inference).",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Launch supply: Deutsche Bank and BofA pressed on Falcon 9 retirement. CEO said the story is 'not yet complete'; boosters are bought through 2028 and expected from government through 2030, nothing firm after that.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Budget and politics after the midterms: asked about Golden Dome funding, the CEO said he was 'not certain' whether the election slows or speeds it. AMDT3 is funded today.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Relay revenue is unquantified: KeyBanc asked for 2027 and long-run revenue from pay-by-the-minute service; the CEO said the magnitude 'has not yet been quantified' and service task orders are still being negotiated.",
+   "src": [
+    "E1"
+   ]
+  },
+  {
+   "text": "Execution after the leadership change at the Lanteris satellite production unit, plus long-lead shortages in space radios and landing sensors that require pre-buying inventory.",
+   "src": [
+    "E1",
+    "E2"
+   ]
+  }
+ ],
+ "gaps": [
+  "Only one management-speaking event was found in the window. Searches for investor conference sessions, fireside chats and CEO/CFO interviews (CNBC, Bloomberg, SpaceNews, Payload, podcasts) between Oct 26 and Dec 25 returned nothing; the StockAnalysis transcript list shows only the Q3 call, and the company issued no conference-participation release in the news feed I read.",
+  "The company IR events page could not be checked: investors.intuitivemachines.com returned an empty shell to curl and 'Access Denied' to Playwright, so an unannounced conference appearance cannot be ruled out.",
+  "E2 and E3 are SEC filings, not transcripts; they are included because they post-date the call and bear on the picture.",
+  "Figures differ inside the call: capex $33M in prepared remarks versus 'I think it was $31 million' in Q&A; ATM net proceeds $97M in prepared remarks versus 'about 69' in Q&A. Prepared-remark figures are used.",
+  "Backlog was said to be $1.9B on the call; a third-party summary gives $1.87B. Prior FY2026 revenue guidance range was not stated on the call, so the size of the change is not verified.",
+  "A stock-tracker site (Merlintrader) says the August presentation targeted Q1 2027 for IM-3, which would make March-April a small slip; I did not read that presentation.",
+  "Earnings slides, the press release and the 10-Q were not read; consensus figures (revenue $247.6M, EPS) come from a news headline only.",
+  "The stock's fall from $13.03 (Nov 12) to $10.08 (Dec 24) is verified from price history, but I found no transcript or filing explaining it; analyst target cuts after the call cited dilution (headline only)."
+ ]
+}
