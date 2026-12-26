@@ -1,0 +1,84 @@
+{
+ "symbols": [
+  {
+   "symbol": "LUNC.X",
+   "title": "Terra Classic",
+   "exchange": "CRYPTO",
+   "instrument_class": "CRYPTO",
+   "sector": null,
+   "industry": null,
+   "watchlist_count": 33362,
+   "trending_score": 6.19516
+  },
+  {
+   "symbol": "ADA.X",
+   "title": "Cardano",
+   "exchange": "CRYPTO",
+   "instrument_class": "CRYPTO",
+   "sector": "Miscellaneous",
+   "industry": "InvestmentTrustsOrMutualFunds",
+   "watchlist_count": 135509,
+   "trending_score": 5.22842
+  },
+  {
+   "symbol": "NDAQ",
+   "title": "Nasdaq Inc",
+   "exchange": "NASDAQ",
+   "instrument_class": "Stock",
+   "sector": "Finance",
+   "industry": "InvestmentBanksOrBrokers",
+   "watchlist_count": 7152,
+   "trending_score": 4.82848
+  },
+  {
+   "symbol": "GRAL",
+   "title": "GRAIL Inc.",
+   "exchange": "NASDAQ",
+   "instrument_class": "Stock",
+   "sector": "HealthTechnology",
+   "industry": "MedicalSpecialties",
+   "watchlist_count": 2877,
+   "trending_score": 3.2307
+  },
+  {
+   "symbol": "KODK",
+   "title": "Eastman Kodak Co.",
+   "exchange": "NYSE",
+   "instrument_class": "Stock",
+   "sector": "ProducerManufacturing",
+   "industry": "IndustrialMachinery",
+   "watchlist_count": 37823,
+   "trending_score": 3.2307
+  },
+  {
+   "symbol": "XCN.X",
+   "title": "Onyxcoin",
+   "exchange": "CRYPTO",
+   "instrument_class": "CRYPTO",
+   "sector": null,
+   "industry": null,
+   "watchlist_count": 8387,
+   "trending_score": 2.7931
+  },
+  {
+   "symbol": "BCRX",
+   "title": "Biocryst Pharmaceuticals Inc.",
+   "exchange": "NASDAQ",
+   "instrument_class": "Stock",
+   "sector": "HealthTechnology",
+   "industry": "Biotechnology",
+   "watchlist_count": 37005,
+   "trending_score": 2.77661
+  },
+  {
+   "symbol": "USAR",
+   "title": "USA Rare Earth Inc",
+   "exchange": "NASDAQ",
+   "instrument_class": "Stock",
+   "sector": "ProducerManufacturing",
+   "industry": "MetalFabrication",
+   "watchlist_count": 22036,
+   "trending_score": 2.68375
+  }
+ ]
+}

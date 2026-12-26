@@ -1,1 +1,7 @@
 requests>=2.28.0
+pandas>=2.0
+lxml>=4.9
+pyarrow>=14.0
+# optional sources / sinks
+pytrends>=4.9.2            # Google Trends
+# snowflake-connector-python[pandas]   # uncomment to load into Snowflake
