@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lookvest signal atlas</title>
+<meta name="claude:search" content="Lookvest signal atlas is a searchable catalog of recurring industry data releases published free on the web on a daily, weekly or monthly cadence. Filter by sector, cadence, access and verification, read what each release signals and how to scrape it, and copy the filtered list as CSV. Green field-guide styling with dense rows. Also known as an alternative data source list or dataset tracker.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a field guide. Masthead + sector tally strip, sticky filter rail, then dense specimen rows with a cadence stripe on the left edge. */
+:root{
+  --paper:#eef3ea; --panel:#f9fbf6; --ink:#0f2419; --muted:#557062; --line:#cfdcd0;
+  --green:#17804c; --green-deep:#0b4a2c; --lime:#c9f25f; --on-green:#f2fbe9;
+  --daily:#0b4a2c; --weekly:#17804c; --monthly:#6fb443; --quarterly:#b9c96a; --other:#9aa89f;
+  --warn:#a8641a;
+  --display:"Bricolage Grotesque","Arial Narrow",system-ui,sans-serif;
+  --body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --paper:#0d1c14; --panel:#13271c; --ink:#e4f0e2; --muted:#8fab99; --line:#254233;
+    --green:#4cc27f; --green-deep:#1d6b43; --lime:#c9f25f; --on-green:#07170e;
+    --daily:#e4f0e2; --weekly:#4cc27f; --monthly:#8fcf5a; --quarterly:#70803d; --other:#5c7265;
+    --warn:#e0a257;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#0d1c14; --panel:#13271c; --ink:#e4f0e2; --muted:#8fab99; --line:#254233;
+  --green:#4cc27f; --green-deep:#1d6b43; --lime:#c9f25f; --on-green:#07170e;
+  --daily:#e4f0e2; --weekly:#4cc27f; --monthly:#8fcf5a; --quarterly:#70803d; --other:#5c7265;
+  --warn:#e0a257;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:var(--green);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* masthead */
+.mast{background:var(--green-deep);color:#f2fbe9;padding:26px 0 30px;position:relative;overflow:hidden}
+.mast::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 46px,rgba(201,242,95,.07) 46px 47px);pointer-events:none}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:800;font-size:20px;letter-spacing:-.01em}
+.brand svg{width:26px;height:26px;flex:none}
+.brand span{color:#c9f25f}
+.mast h1{font-family:var(--display);font-weight:800;font-size:clamp(34px,6vw,64px);line-height:.98;letter-spacing:-.03em;margin:22px 0 12px;max-width:16ch;text-wrap:balance}
+.mast h1 em{font-style:normal;background:#c9f25f;color:#0b4a2c;padding:0 .14em;border-radius:6px}
+.mast p{max-width:62ch;margin:0;color:#cfe6d2;font-size:16px}
+.stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:24px;position:relative;z-index:1}
+.stat b{display:block;font-family:var(--display);font-size:34px;font-weight:700;line-height:1;font-variant-numeric:tabular-nums;color:#c9f25f}
+.stat small{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#a9cdb2}
+
+/* sector tally */
+.tally{padding:22px 0 6px}
+.tally h2,.play h2{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:0 0 10px}
+.bars{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:6px 22px}
+.bar{display:grid;grid-template-columns:1fr auto;gap:2px 8px;align-items:baseline;background:none;border:0;padding:4px 0;text-align:left;color:inherit;font:inherit;cursor:pointer}
+.bar span{font-weight:500;font-size:13.5px}
+.bar i{font-style:normal;font-family:var(--mono);font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.bar u{grid-column:1/-1;height:5px;background:var(--line);border-radius:3px;display:block;overflow:hidden;text-decoration:none}
+.bar u::before{content:"";display:block;height:100%;width:var(--w);background:var(--green);border-radius:3px}
+.bar[aria-pressed="true"] span{color:var(--green);font-weight:600}
+.bar[aria-pressed="true"] u::before{background:var(--lime);box-shadow:inset 0 0 0 1px var(--green)}
+
+/* playbook */
+.play{padding:18px 0 4px}
+.plays{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.plays div{padding:14px 16px 14px 0;border-right:1px solid var(--line);margin-right:16px}
+.plays div:last-child{border-right:0}
+.plays b{font-family:var(--display);font-size:17px;display:block;margin-bottom:2px}
+.plays p{margin:0;color:var(--muted);font-size:13.5px}
+
+/* filter rail */
+.rail{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line);padding:12px 0;margin-top:18px}
+.rail .wrap{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+#q{flex:1 1 240px;min-width:0;font:inherit;padding:9px 12px;border:1.5px solid var(--ink);border-radius:8px;background:var(--panel);color:var(--ink)}
+#q::placeholder{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-family:var(--mono);font-size:12px;padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);cursor:pointer}
+.chip:hover{border-color:var(--green)}
+.chip[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:var(--on-green);font-weight:600}
+.btn{font-family:var(--mono);font-size:12px;font-weight:600;padding:8px 12px;border-radius:8px;border:1.5px solid var(--ink);background:var(--lime);color:#0b4a2c;cursor:pointer}
+.btn:hover{filter:brightness(.95)}
+#count{font-family:var(--mono);font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+
+/* rows */
+.list{padding:8px 0 60px}
+.grp{font-family:var(--display);font-weight:700;font-size:22px;letter-spacing:-.01em;margin:26px 0 8px;display:flex;align-items:baseline;gap:10px}
+.grp small{font-family:var(--mono);font-size:12px;color:var(--muted);font-weight:400}
+.row{display:grid;grid-template-columns:5px minmax(0,1.25fr) minmax(0,1.6fr) minmax(0,.8fr);gap:0 16px;background:var(--panel);border:1px solid var(--line);border-radius:8px;margin-bottom:6px;overflow:hidden}
+.row>.stripe{background:var(--c)}
+.row>div{padding:12px 0}
+.row>div:last-child{padding-right:14px}
+.nm{font-weight:600;font-size:15px;line-height:1.3}
+.nm a{color:var(--ink);text-decoration-color:var(--line)}
+.nm a:hover{color:var(--green)}
+.pub{color:var(--muted);font-size:13px;margin-top:2px;overflow-wrap:anywhere}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.tag{font-family:var(--mono);font-size:10.5px;letter-spacing:.03em;text-transform:uppercase;padding:2px 7px;border-radius:4px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.tag.cad{background:var(--c);border-color:var(--c);color:var(--paper);font-weight:600}
+.tag.unv{border-color:var(--warn);color:var(--warn)}
+.sig{font-size:14px}
+.scr{font-size:13px;color:var(--muted);margin-top:6px}
+.scr b,.tm b{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;font-weight:600;color:var(--green);margin-right:6px}
+.tm{font-size:13px;color:var(--muted)}
+.tk{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
+.tk span{font-family:var(--mono);font-size:11.5px;font-weight:500;padding:1px 6px;border-radius:4px;background:color-mix(in srgb,var(--green) 14%,transparent);color:var(--ink)}
+.empty{padding:40px 0;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:18px 0 40px;color:var(--muted);font-size:13px}
+@media (max-width:820px){
+  .row{grid-template-columns:5px minmax(0,1fr);}
+  .row>div{grid-column:2;padding:10px 14px 0 0}
+  .row>div:last-child{padding-bottom:12px}
+  .plays div{border-right:0;margin-right:0;border-bottom:1px solid var(--line)}
+  .plays div:last-child{border-bottom:0}
+  .rail{position:static}
+}
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="wrap">
+    <div class="brand">
+      <svg viewBox="0 0 26 26" aria-hidden="true"><rect width="26" height="26" rx="7" fill="#c9f25f"/><path d="M6 18l4.5-5 3.5 3 6-8" fill="none" stroke="#0b4a2c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div>Look<span>vest</span></div>
+    </div>
+    <h1>Signal atlas: <em>free</em> industry data on a clock</h1>
+    <p>Recurring industry releases that land on the open web daily, weekly or monthly. Syndicated scan data republished by trade press, regulator filings, association PDFs at guessable URLs, and company monthly disclosures. Each entry lists what it signals, who is exposed and how to scrape it.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<section class="tally"><div class="wrap">
+  <h2>Sources by sector — select one to filter</h2>
+  <div class="bars" id="bars"></div>
+</div></section>
+
+<section class="play"><div class="wrap">
+  <h2>Where the edge leaks from</h2>
+  <div class="plays">
+    <div><b>Trade-press republish</b><p>Paid panels (NIQ, Circana, SipSource, IQVIA) recapped monthly by a trade outlet. Scrape the article, parse the table.</p></div>
+    <div><b>Guessable file URLs</b><p>Sponsor PDFs and XLS files named by month. Poll the next period's URL until it stops returning 404.</p></div>
+    <div><b>Regulator and state filings</b><p>Gaming boards, liquor control states, energy commissions. Dull sites, hard numbers, few readers.</p></div>
+    <div><b>Company monthly prints</b><p>Taiwan revenue, airports, brokers, LTL carriers. Monthly data points between quarterly earnings.</p></div>
+  </div>
+</div></section>
+
+<div class="rail"><div class="wrap">
+  <input id="q" type="search" placeholder="Search name, publisher, ticker, signal…" aria-label="Search datasets">
+  <div class="chips" id="cadChips" role="group" aria-label="Cadence"></div>
+  <div class="chips" role="group" aria-label="Other filters">
+    <button class="chip" id="fFree" aria-pressed="false">Free only</button>
+    <button class="chip" id="fVer" aria-pressed="false">Verified only</button>
+  </div>
+  <button class="btn" id="copy">Copy filtered as CSV</button>
+  <span id="count" aria-live="polite"></span>
+</div></div>
+
+<main class="list"><div class="wrap" id="list"><p class="empty">Loading catalog…</p></div></main>
+
+<footer><div class="wrap">Lookvest research catalog. Cadence, timing and URLs were checked on the web in late December 2026; confirmed means the page loaded or the release appeared in search results, not that every table was read; entries tagged <em>unverified</em> come from memory or bot-blocked sites and need a manual check before you build on them. Respect each site's terms and robots rules when scraping.</div></footer>
+
+<script>
+const CAD_ORDER=["Daily","Weekly","Biweekly","Monthly","Quarterly"];
+const CAD_VAR={Daily:"--daily",Weekly:"--weekly",Biweekly:"--weekly",Monthly:"--monthly",Quarterly:"--quarterly"};
+const state={q:"",sector:null,cad:new Set(),free:false,ver:false};
+let DATA=[];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(u||"")?u:"";
+
+function filtered(){
+  const q=state.q.trim().toLowerCase();
+  return DATA.filter(d=>{
+    if(state.sector&&d.sector!==state.sector)return false;
+    if(state.cad.size&&!state.cad.has(d.cadence))return false;
+    if(state.free&&d.access!=="Free")return false;
+    if(state.ver&&!d.verified)return false;
+    if(q&&!d._hay.includes(q))return false;
+    return true;
+  });
+}
+function row(d){
+  const c=`var(${CAD_VAR[d.cadence]||"--other"})`;
+  const u=safeUrl(d.url);
+  const name=u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(d.name)}</a>`:esc(d.name);
+  const und=d.underlying&&d.underlying!==d.publisher?` · data: ${esc(d.underlying)}`:"";
+  return `<article class="row" style="--c:${c}"><div class="stripe"></div>
+  <div><div class="nm">${name}</div><div class="pub">${esc(d.publisher)}${und}</div>
+    <div class="tags"><span class="tag cad">${esc(d.cadence)}</span>${d.subsector?`<span class="tag">${esc(d.subsector)}</span>`:""}<span class="tag">${esc(d.format)}</span><span class="tag">${esc(d.access)}</span>${d.verified?"":`<span class="tag unv">unverified</span>`}</div></div>
+  <div><div class="sig">${esc(d.signal)}</div>${d.scrape?`<div class="scr"><b>Scrape</b>${esc(d.scrape)}</div>`:""}</div>
+  <div>${d.timing?`<div class="tm"><b>When</b>${esc(d.timing)}</div>`:""}<div class="tk">${(d.tickers||[]).slice(0,10).map(t=>`<span>${esc(t)}</span>`).join("")}</div></div>
+  </article>`;
+}
+function render(){
+  const rows=filtered();
+  $("count").textContent=`${rows.length} of ${DATA.length} sources`;
+  if(!rows.length){$("list").innerHTML=`<p class="empty">No sources match. Clear a filter or shorten the search.</p>`;return;}
+  const by={};rows.forEach(d=>(by[d.sector]??=[]).push(d));
+  $("list").innerHTML=Object.keys(by).sort((a,b)=>by[b].length-by[a].length).map(s=>
+    `<h2 class="grp">${esc(s)} <small>${by[s].length}</small></h2>`+by[s].map(row).join("")).join("");
+}
+function build(){
+  const n=k=>DATA.filter(k).length;
+  $("stats").innerHTML=[[DATA.length,"sources"],[n(d=>d.cadence==="Daily"||d.cadence==="Weekly"||d.cadence==="Biweekly"),"weekly or faster"],[n(d=>d.cadence==="Monthly"),"monthly"],[n(d=>d.access==="Free"),"fully free"],[n(d=>d.verified),"URL confirmed"]]
+    .map(([v,l])=>`<div class="stat"><b>${v}</b><small>${l}</small></div>`).join("");
+  const sec={};DATA.forEach(d=>sec[d.sector]=(sec[d.sector]||0)+1);
+  const max=Math.max(...Object.values(sec));
+  $("bars").innerHTML=Object.entries(sec).sort((a,b)=>b[1]-a[1]).map(([s,c])=>
+    `<button class="bar" data-s="${esc(s)}" aria-pressed="false" style="--w:${(c/max*100).toFixed(1)}%"><span>${esc(s)}</span><i>${c}</i><u></u></button>`).join("");
+  $("bars").onclick=e=>{const b=e.target.closest(".bar");if(!b)return;
+    state.sector=state.sector===b.dataset.s?null:b.dataset.s;
+    document.querySelectorAll(".bar").forEach(x=>x.setAttribute("aria-pressed",x.dataset.s===state.sector));render();};
+  const cads=CAD_ORDER.filter(c=>DATA.some(d=>d.cadence===c));
+  $("cadChips").innerHTML=cads.map(c=>`<button class="chip" data-c="${c}" aria-pressed="false">${c}</button>`).join("");
+  $("cadChips").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;const c=b.dataset.c;
+    state.cad.has(c)?state.cad.delete(c):state.cad.add(c);b.setAttribute("aria-pressed",state.cad.has(c));render();};
+  for(const [id,k] of [["fFree","free"],["fVer","ver"]])$(id).onclick=e=>{state[k]=!state[k];e.currentTarget.setAttribute("aria-pressed",state[k]);render();};
+  $("q").oninput=e=>{state.q=e.target.value;render();};
+  $("copy").onclick=async e=>{
+    const cols=["name","publisher","underlying","sector","subsector","cadence","timing","url","format","access","tickers","signal","scrape","verified"];
+    const cell=v=>`"${String(Array.isArray(v)?v.join(" "):v??"").replace(/"/g,'""')}"`;
+    const csv=[cols.join(","),...filtered().map(d=>cols.map(c=>cell(d[c])).join(","))].join("\n");
+    const b=e.currentTarget;
+    try{await navigator.clipboard.writeText(csv);b.textContent="Copied";}catch{b.textContent="Copy blocked by browser";}
+    setTimeout(()=>b.textContent="Copy filtered as CSV",1800);
+  };
+  render();
+}
+fetch("datasets.json").then(r=>r.json()).then(j=>{
+  DATA=j.map(d=>({...d,_hay:[d.name,d.publisher,d.underlying,d.sector,d.subsector,d.signal,d.scrape,(d.tickers||[]).join(" ")].join(" ").toLowerCase()}));
+  build();
+}).catch(()=>{$("list").innerHTML=`<p class="empty">The catalog file did not load. Reload the page to try again.</p>`;});
+</script>
+</body>
+</html>
