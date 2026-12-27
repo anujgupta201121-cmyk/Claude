@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lookvest signal atlas</title>
-<meta name="claude:search" content="Lookvest signal atlas is a searchable catalog of recurring industry data releases published free on the web on a daily, weekly or monthly cadence. Filter by sector, cadence, access and verification, read what each release signals and how to scrape it, and copy the filtered list as CSV. Green field-guide styling with dense rows. Also known as an alternative data source list or dataset tracker.">
+<meta name="claude:search" content="Lookvest signal atlas is a catalog of recurring industry data releases ranked by how material each is for stocks, published free on the web on a daily, weekly or monthly cadence. Filter by sector, cadence, access and verification, read what each release signals and how to scrape it, and copy the filtered list as CSV. Green field-guide styling with dense rows. Also known as an alternative data source list or dataset tracker.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -96,6 +96,8 @@ a{color:var(--green);text-underline-offset:3px}
 .row>.stripe{background:var(--c)}
 .row>div{padding:12px 0}
 .row>div:last-child{padding-right:14px}
+.rk{font-family:var(--mono);font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums;margin-bottom:3px}.rk b{color:var(--green);font-weight:600}
+.grp p{font-family:var(--body);font-weight:400;font-size:13.5px;color:var(--muted);margin:0;flex-basis:100%}.grp{flex-wrap:wrap}
 .nm{font-weight:600;font-size:15px;line-height:1.3}
 .nm a{color:var(--ink);text-decoration-color:var(--line)}
 .nm a:hover{color:var(--green)}
@@ -129,8 +131,8 @@ footer{border-top:1px solid var(--line);padding:18px 0 40px;color:var(--muted);f
       <svg viewBox="0 0 26 26" aria-hidden="true"><rect width="26" height="26" rx="7" fill="#c9f25f"/><path d="M6 18l4.5-5 3.5 3 6-8" fill="none" stroke="#0b4a2c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <div>Look<span>vest</span></div>
     </div>
-    <h1>Signal atlas: <em>free</em> industry data on a clock</h1>
-    <p>Recurring industry releases that land on the open web daily, weekly or monthly. Syndicated scan data republished by trade press, regulator filings, association PDFs at guessable URLs, and company monthly disclosures. Each entry lists what it signals, who is exposed and how to scrape it.</p>
+    <h1>Signal atlas: free industry data, <em>ranked</em> by stock impact</h1>
+    <p>Recurring industry releases that land on the open web daily, weekly or monthly. Syndicated scan data republished by trade press, regulator filings, association PDFs at guessable URLs, and company monthly disclosures. Monthly or faster only. Each entry carries a materiality score from 1 to 10 for how directly it reads on a reported number at a listed company.</p>
     <div class="stats" id="stats"></div>
   </div>
 </header>
@@ -163,11 +165,12 @@ footer{border-top:1px solid var(--line);padding:18px 0 40px;color:var(--muted);f
 
 <main class="list"><div class="wrap" id="list"><p class="empty">Loading catalog…</p></div></main>
 
-<footer><div class="wrap">Lookvest research catalog. Cadence, timing and URLs were checked on the web in late December 2026; confirmed means the page loaded or the release appeared in search results, not that every table was read; entries tagged <em>unverified</em> come from memory or bot-blocked sites and need a manual check before you build on them. Respect each site's terms and robots rules when scraping.</div></footer>
+<footer><div class="wrap">Lookvest research catalog. Materiality scores are a judgment call made from each source's description, not a backtest. Cadence, timing and URLs were checked on the web in late December 2026; confirmed means the page loaded or the release appeared in search results, not that every table was read; entries tagged <em>unverified</em> come from memory or bot-blocked sites and need a manual check before you build on them. Respect each site's terms and robots rules when scraping.</div></footer>
 
 <script>
 const CAD_ORDER=["Daily","Weekly","Biweekly","Monthly","Quarterly"];
 const CAD_VAR={Daily:"--daily",Weekly:"--weekly",Biweekly:"--weekly",Monthly:"--monthly",Quarterly:"--quarterly"};
+const TIERS={"Tier 1":["9 to 10","Near-direct read on a number the company reports, or data the stock trades on."],"Tier 2":["8","Strong read on a small set of names, usually one step from the reported figure."],"Tier 3":["6 to 7","Useful sector read that shapes a view but rarely moves a single stock alone."],"Tier 4":["1 to 5","Context, macro or small-cap niche. Track only if you already cover the name."]};
 const state={q:"",sector:null,cad:new Set(),free:false,ver:false};
 let DATA=[];
 const $=id=>document.getElementById(id);
@@ -191,7 +194,7 @@ function row(d){
   const name=u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(d.name)}</a>`:esc(d.name);
   const und=d.underlying&&d.underlying!==d.publisher?` · data: ${esc(d.underlying)}`:"";
   return `<article class="row" style="--c:${c}"><div class="stripe"></div>
-  <div><div class="nm">${name}</div><div class="pub">${esc(d.publisher)}${und}</div>
+  <div><div class="rk">#${d.rank} · <b>${d.score}/10</b> · ${esc(d.sector)}</div><div class="nm">${name}</div><div class="pub">${esc(d.publisher)}${und}</div>
     <div class="tags"><span class="tag cad">${esc(d.cadence)}</span>${d.subsector?`<span class="tag">${esc(d.subsector)}</span>`:""}<span class="tag">${esc(d.format)}</span><span class="tag">${esc(d.access)}</span>${d.verified?"":`<span class="tag unv">unverified</span>`}</div></div>
   <div><div class="sig">${esc(d.signal)}</div>${d.scrape?`<div class="scr"><b>Scrape</b>${esc(d.scrape)}</div>`:""}</div>
   <div>${d.timing?`<div class="tm"><b>When</b>${esc(d.timing)}</div>`:""}<div class="tk">${(d.tickers||[]).slice(0,10).map(t=>`<span>${esc(t)}</span>`).join("")}</div></div>
@@ -201,13 +204,13 @@ function render(){
   const rows=filtered();
   $("count").textContent=`${rows.length} of ${DATA.length} sources`;
   if(!rows.length){$("list").innerHTML=`<p class="empty">No sources match. Clear a filter or shorten the search.</p>`;return;}
-  const by={};rows.forEach(d=>(by[d.sector]??=[]).push(d));
-  $("list").innerHTML=Object.keys(by).sort((a,b)=>by[b].length-by[a].length).map(s=>
-    `<h2 class="grp">${esc(s)} <small>${by[s].length}</small></h2>`+by[s].map(row).join("")).join("");
+  const by={};rows.forEach(d=>(by[d.tier]??=[]).push(d));
+  $("list").innerHTML=Object.keys(TIERS).filter(t=>by[t]).map(t=>
+    `<h2 class="grp">${t} <small>${by[t].length} sources · score ${TIERS[t][0]}</small><p>${TIERS[t][1]}</p></h2>`+by[t].map(row).join("")).join("");
 }
 function build(){
   const n=k=>DATA.filter(k).length;
-  $("stats").innerHTML=[[DATA.length,"sources"],[n(d=>d.cadence==="Daily"||d.cadence==="Weekly"||d.cadence==="Biweekly"),"weekly or faster"],[n(d=>d.cadence==="Monthly"),"monthly"],[n(d=>d.access==="Free"),"fully free"],[n(d=>d.verified),"URL confirmed"]]
+  $("stats").innerHTML=[[DATA.length,"sources"],[n(d=>d.cadence==="Daily"||d.cadence==="Weekly"||d.cadence==="Biweekly"),"weekly or faster"],[n(d=>d.score>=9),"tier 1"],[n(d=>d.score===8),"tier 2"],[n(d=>d.verified),"URL confirmed"]]
     .map(([v,l])=>`<div class="stat"><b>${v}</b><small>${l}</small></div>`).join("");
   const sec={};DATA.forEach(d=>sec[d.sector]=(sec[d.sector]||0)+1);
   const max=Math.max(...Object.values(sec));
@@ -223,7 +226,7 @@ function build(){
   for(const [id,k] of [["fFree","free"],["fVer","ver"]])$(id).onclick=e=>{state[k]=!state[k];e.currentTarget.setAttribute("aria-pressed",state[k]);render();};
   $("q").oninput=e=>{state.q=e.target.value;render();};
   $("copy").onclick=async e=>{
-    const cols=["name","publisher","underlying","sector","subsector","cadence","timing","url","format","access","tickers","signal","scrape","verified"];
+    const cols=["rank","score","tier","name","publisher","underlying","sector","subsector","cadence","timing","url","format","access","tickers","signal","scrape","verified"];
     const cell=v=>`"${String(Array.isArray(v)?v.join(" "):v??"").replace(/"/g,'""')}"`;
     const csv=[cols.join(","),...filtered().map(d=>cols.map(c=>cell(d[c])).join(","))].join("\n");
     const b=e.currentTarget;
