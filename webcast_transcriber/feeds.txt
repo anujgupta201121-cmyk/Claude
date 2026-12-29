@@ -1,0 +1,47 @@
+# Podcast shows the tracker checks for interviews with executives of portal companies.
+# One show per line: "Show name | RSS url". A bare show name also works: it is looked up in the
+# Apple Podcasts directory on first use (slow: about 3 seconds per show). Lines starting with # are ignored.
+HBS Managing the Future of Work | https://feeds.megaphone.fm/TPG2056865494
+Invest Like the Best with Patrick O'Shaughnessy | https://feeds.megaphone.fm/CLS2859450455
+Business Breakdowns | https://feeds.megaphone.fm/breakdowns
+Acquired | https://feeds.transistor.fm/acquired
+Odd Lots | https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/982f5071-765c-403d-969d-ae27003a8d83/podcast.rss
+In Good Company with Nicolai Tangen | https://feeds.acast.com/public/shows/622618c7057f3400120d15db
+Decoder with Nilay Patel | https://feeds.megaphone.fm/recodedecode
+Masters of Scale | https://rss.art19.com/masters-of-scale
+The a16z Show | https://feeds.simplecast.com/JGE3yC0V
+The Twenty Minute VC (20VC): Venture Capital | Startup Funding | The Pitch | https://rss.libsyn.com/shows/61840/destinations/240976.xml
+BG2Pod with Brad Gerstner and Bill Gurley | https://anchor.fm/s/f06c2370/podcast/rss
+All-In with Chamath, Jason, Sacks & Friedberg | https://rss.libsyn.com/shows/254861/destinations/1928300.xml
+Sharp Tech with Ben Thompson | https://sharptech.fm/feed/podcast
+No Priors: Artificial Intelligence | Technology | Startups | https://feeds.megaphone.fm/nopriors
+Dwarkesh Podcast | https://apple.dwarkesh-podcast.workers.dev/feed.rss
+Lex Fridman Podcast | https://lexfridman.com/feed/podcast/
+Cheeky Pint | https://feeds.transistor.fm/cheeky-pint-with-john-collison
+How I Built This with Guy Raz | https://feeds.megaphone.fm/VMP2035168248
+Exchanges | https://feeds.megaphone.fm/GLD9218176758
+HBR IdeaCast | http://feeds.harvardbusiness.org/harvardbusiness/ideacast
+Bloomberg Talks | https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/15e00369-eef2-4085-a194-b00d01137fde/8f25e357-09d8-46db-a150-b00d0113ef63/podcast.rss
+Big Technology Podcast | https://feeds.megaphone.fm/LI3617121267
+On with Kara Swisher | https://feeds.megaphone.fm/VMP1684715893
+Motley Fool Money | https://www.omnycontent.com/d/playlist/820f09cf-2ace-4180-a92d-aa4c0008f5fb/c1c22a03-f4e2-49e4-9eff-abb2003ac099/25111702-47b4-423f-9d57-abb2003ac0a7/podcast.rss
+Yet Another Value Podcast | https://anchor.fm/s/c628cb7c/podcast/rss
+The Compound and Friends | https://feeds.megaphone.fm/TCP4771071679
+Animal Spirits Podcast | https://feeds.megaphone.fm/TCP6464651487
+The Logan Bartlett Show | https://rss2.flightcast.com/jlx9l0yn04wt3r710o051jtm.xml
+Grit by Kleiner Perkins | https://feeds.transistor.fm/go-to-market-grit
+Lenny's Podcast: Product | Career | Growth | https://api.substack.com/feed/podcast/10845.rss
+Rapid Response | https://rss.art19.com/masters-of-scale-rapid-response
+Leadership Next | https://feeds.megaphone.fm/fortuneleadershipnext
+The David Rubenstein Show | https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/4d56c12f-2316-44f8-bc9a-ae3c0003206b/b3927dcf-9c18-47af-9b1c-ae3c00032087/podcast.rss
+WSJ's Take On the Week | https://video-api.shdsvc.dowjones.io/api/podcasts/take%20on%20the%20week/feed
+Barron's Streetwise | https://video-api.shdsvc.dowjones.io/api/podcasts/streetwise/feed
+Squawk Pod | https://feeds.simplecast.com/VHAcgaw_
+Mad Money w/ Jim Cramer | https://feeds.simplecast.com/TkQfZXMD
+Closing Bell | https://feeds.simplecast.com/Nh1wIaXT
+The Circuit with Emily Chang | https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/5fcb25d0-ece4-45e4-93f6-b01900d5e2ff/3d8551fb-ccf9-49ef-b51c-b01900d636c8/podcast.rss
+In the Money with Amber Kanwar | https://feeds.transistor.fm/in-the-money
+The Julia La Roche Show | https://anchor.fm/s/41aa63c4/podcast/rss
+A Deeper Dive | https://anchor.fm/s/3fbfe944/podcast/rss
+Retail Remix | https://feeds.transistor.fm/retail-remix
+The Readout Loud | https://feeds.megaphone.fm/thereadoutloud

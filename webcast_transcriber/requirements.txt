@@ -1,0 +1,4 @@
+playwright
+faster-whisper
+numpy
+pyarrow  # optional: Parquet export
