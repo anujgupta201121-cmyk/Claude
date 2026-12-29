@@ -217,7 +217,7 @@ def parse_date(s: str) -> dt.date | None:
 def resolve_feed(line: str) -> tuple[str, str]:
     """feeds.txt line -> (show name, rss url). A line is either 'Show name' or 'Show name | rss url'."""
     if "|" in line:
-        name, url = [x.strip() for x in line.split("|", 1)]
+        name, url = [x.strip() for x in line.rsplit("|", 1)]
         return name, url
     q = urllib.parse.urlencode({"term": line, "entity": "podcast", "limit": 1})
     for attempt in range(4):  # the directory allows about 20 lookups a minute
