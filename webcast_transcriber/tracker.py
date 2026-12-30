@@ -99,6 +99,8 @@ def db() -> sqlite3.Connection:
     cols = [r[1] for r in con.execute("PRAGMA table_info(transcripts)")]
     if "ir_url" not in cols:
         con.execute("ALTER TABLE transcripts ADD COLUMN ir_url TEXT")
+    if "stored_at" not in cols:
+        con.execute("ALTER TABLE transcripts ADD COLUMN stored_at TEXT")
     if "emailed_utc" not in cols:
         con.execute("ALTER TABLE transcripts ADD COLUMN emailed_utc TEXT")
     return con
@@ -346,6 +348,77 @@ def discover_podcast_directory(con, companies: list[dict], match, days: int, bud
     return added
 
 
+def discover_youtube(con, companies: list[dict], match, days: int, searches: int) -> int:
+    """Channel uploads plus a rotating per-company search, using the YouTube Data API."""
+    if not os.environ.get("YOUTUBE_API_KEY"):
+        log("youtube: YOUTUBE_API_KEY not set, skipped")
+        return 0
+    import youtube as yt
+
+    added, vids = 0, []
+    chan_file = HERE / "youtube_channels.txt"
+    for line in chan_file.read_text().splitlines() if chan_file.exists() else []:
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        try:
+            cid = yt.resolve_channel(line)
+            got = yt.channel_uploads(cid, days) if cid else []
+            vids += got
+            log(f"youtube channel checked: {line} ({len(got)} videos in window)")
+        except Exception as exc:
+            log(f"youtube channel skipped: {line} ({str(exc)[:80]})")
+    # Each search costs 100 of the 10,000 daily quota units, so companies are covered in rotation.
+    cur_file = HERE / "data" / "youtube_cursor.json"
+    start = json.loads(cur_file.read_text())["next"] if cur_file.exists() else 0
+    order = (companies[start:] + companies[:start])[:searches]
+    for c in order:
+        try:
+            vids += yt.search(f"{c['name']} CEO interview", days, 8)
+        except Exception as exc:
+            log(f"youtube search stopped: {str(exc)[:100]}")
+            break
+    cur_file.parent.mkdir(parents=True, exist_ok=True)
+    cur_file.write_text(json.dumps({"next": (start + len(order)) % max(len(companies), 1)}))
+    for v in {v["id"]: v for v in vids}.values():
+        if v["minutes"] < 8:
+            continue
+        hit = match(v["title"], v["description"], strict=True)
+        if not hit:
+            continue
+        c, reason = hit
+        if queue(con, source_type="youtube", ticker=c["ticker"], company=c["name"], show_or_event=v["channel"],
+                 title=v["title"], event_date=v["published"], page_url=f"https://www.youtube.com/watch?v={v['id']}",
+                 match_reason="youtube | " + reason, not_before=v["published"]):
+            added += 1
+            log(f"queued youtube: {c['ticker']} | {v['channel']} | {v['title'][:70]}")
+    log(f"youtube: {len(order)} company searches, {added} queued")
+    return added
+
+
+def record_for(r) -> dict:
+    return {k: r[k] for k in ("source_type", "ticker", "company", "show_or_event", "title", "event_date", "page_url",
+                              "media_url", "match_reason", "duration", "model", "words", "transcribed_utc", "transcript")}
+
+
+def store_pending(con) -> int:
+    """Write every finished transcript that is not yet in S3 / Databricks."""
+    import storage
+    if not storage.configured():
+        return 0
+    n = 0
+    for r in con.execute("SELECT * FROM transcripts WHERE status='done' AND stored_at IS NULL AND transcript IS NOT NULL").fetchall():
+        try:
+            where = storage.put(record_for(r))
+            con.execute("UPDATE transcripts SET stored_at=? WHERE id=?", (" | ".join(where), r["id"]))
+            con.commit()
+            n += 1
+        except Exception as exc:
+            log(f"  storage failed for #{r['id']}: {str(exc)[:200]}")
+    log(f"stored {n} transcript(s) in {', '.join(storage.configured())}")
+    return n
+
+
 def load_directory(companies: list[dict]) -> list[dict]:
     if not IR_DIRECTORY.exists():
         return []
@@ -375,11 +448,11 @@ def discover_ir_sites(con, companies: list[dict], concurrency: int, recent_days:
             # Dated: take sessions from the last `recent_days` and upcoming ones. Undated: only links that
             # appear after the first crawl of that site (the first crawl records the back catalogue).
             if (d and d >= today - dt.timedelta(days=recent_days)) or (d is None and not baseline):
-                if queue(con, source_type="conference", ticker=t, company=names.get(t, ""), show_or_event=e["title"],
+                if queue(con, source_type=e.get("kind", "conference"), ticker=t, company=names.get(t, ""), show_or_event=e["title"],
                          title=e["title"], event_date=e["date"], page_url=e["url"], match_reason="investor site",
                          not_before=e["date"] or today.isoformat()):
                     added += 1
-                    log(f"queued conference: {t} | {e['date']} | {e['title'][:80]}")
+                    log(f"queued {e.get('kind', 'conference')}: {t} | {e['date']} | {e['title'][:80]}")
     con.commit()
     log(f"investor sites: {ok} of {len(rows)} read, {added} queued")
     return added
@@ -526,15 +599,28 @@ def run(con, limit: int, model: str, max_attempts: int, out_dir: Path, budget_mi
         if (time.time() - t0) / 60 > budget_min:
             log("time budget used up; the rest stays queued for the next run")
             break
+        if r["source_type"] == "earnings" and os.environ.get("LOOKVEST_SKIP_EARNINGS"):
+            continue
         src = r["media_url"] or r["page_url"]
         base = tw.slugify(f"{r['event_date'] or ''}-{r['show_or_event'] or ''}-{r['title'] or r['id']}")
         log(f"#{r['id']} {r['ticker']} {r['title'][:70] if r['title'] else src}")
         try:
-            res = tw.process(src, out_dir, ticker=r["ticker"] or "", company=r["company"] or "", model=model, base=base)
+            if r["source_type"] == "youtube":
+                import youtube as yt
+                segs = yt.transcript(r["page_url"].split("v=")[-1])
+                if not segs:
+                    raise RuntimeError("no YouTube transcript available (or YouTube refused this machine)")
+                text = yt.as_paragraphs(segs)
+                last = segs[-1]["start"]
+                res = {"text": text, "segments": [], "meta": {"duration": tw.fmt_ts(last), "words": len(text.split()), "media_url": None}}
+                used_model = "youtube captions"
+            else:
+                res = tw.process(src, out_dir, ticker=r["ticker"] or "", company=r["company"] or "", model=model, base=base)
+                used_model = model
             con.execute(
                 "UPDATE transcripts SET status='done', attempts=attempts+1, error=NULL, duration=?, model=?, words=?, "
                 "transcript=?, segments_json=?, media_url=COALESCE(media_url, ?), transcribed_utc=? WHERE id=?",
-                (res["meta"]["duration"], model, res["meta"]["words"], res["text"], None,
+                (res["meta"]["duration"], used_model, res["meta"]["words"], res["text"], None,
                  res["meta"].get("media_url"), now(), r["id"]))
         except tw.RegistrationNeeded:
             log("  registration form: waiting for LOOKVEST_REG_* details")
@@ -544,6 +630,13 @@ def run(con, limit: int, model: str, max_attempts: int, out_dir: Path, budget_mi
             con.execute("UPDATE transcripts SET status='failed', attempts=attempts+1, error=? WHERE id=?",
                         (str(exc)[:500], r["id"]))
         con.commit()
+
+
+def _after_run(con):
+    try:
+        store_pending(con)
+    except Exception as exc:
+        log(f"storage step failed: {str(exc)[:200]}")
 
 
 EXPORT_COLS = ["id", "source_type", "ticker", "company", "show_or_event", "title", "event_date", "page_url",
@@ -588,11 +681,14 @@ def main() -> None:
     d = sub.add_parser("discover", help="find new podcast episodes and conference webcasts")
     d.add_argument("--days", type=int, default=7, help="podcast look-back in days")
     d.add_argument("--companies", help="CSV with ticker,name,aliases (default: the Lookvest Data Portal list)")
-    d.add_argument("--only", choices=["feeds", "directory", "press", "ir"])
+    d.add_argument("--only", choices=["feeds", "directory", "press", "ir", "youtube"])
+    d.add_argument("--youtube-searches", type=int, default=80, help="per-company YouTube searches per run (100 quota units each)")
     d.add_argument("--directory-minutes", type=float, default=70, help="time budget for the per-company podcast search")
     d.add_argument("--concurrency", type=int, default=6, help="investor sites opened at once")
     dy = sub.add_parser("daily", help="everything: discover across all portal tickers, transcribe, export")
     dy.add_argument("--companies")
+    dy.add_argument("--only", choices=["feeds", "directory", "press", "ir", "youtube"])
+    dy.add_argument("--youtube-searches", type=int, default=80)
     dy.add_argument("--days", type=int, default=7)
     dy.add_argument("--hours", type=float, default=4.0, help="total time budget")
     dy.add_argument("--directory-minutes", type=float, default=70)
@@ -614,6 +710,7 @@ def main() -> None:
     e = sub.add_parser("export", help="write CSV / JSONL / Parquet for Snowflake or Databricks")
     e.add_argument("--out", default=str(HERE / "data" / "export"))
     sub.add_parser("status")
+    sub.add_parser("store", help="write finished transcripts to S3 / Databricks (see storage.py)")
     sub.add_parser("state-save", help="write the tracking state (no transcript text) to state/")
     sub.add_parser("state-load", help="rebuild the database from state/")
     pe = sub.add_parser("pending", help="transcripts not yet handed to the Management Signal brief, as JSON")
@@ -635,6 +732,7 @@ def main() -> None:
         only = getattr(args, "only", None)
         n = 0
         for name, fn in (("feeds", lambda: discover_podcasts(con, match, args.days)),
+                         ("youtube", lambda: discover_youtube(con, companies, match, args.days, args.youtube_searches)),
                          ("press", lambda: discover_conferences(con, match)),
                          ("ir", lambda: discover_ir_sites(con, companies, args.concurrency)),
                          ("directory", lambda: discover_podcast_directory(con, companies, match, args.days, args.directory_minutes))):
@@ -647,6 +745,7 @@ def main() -> None:
         if args.cmd == "daily":
             left = args.hours * 60 - (time.time() - t_start) / 60
             run(con, 10_000, args.model, 5, Path(args.out), budget_min=max(left, 5))
+            _after_run(con)
             export(con, HERE / "data" / "export")
             status(con)
     elif args.cmd == "add":
@@ -657,6 +756,9 @@ def main() -> None:
         log("queued" if ok else "already tracked")
     elif args.cmd == "run":
         run(con, args.limit, args.model, args.max_attempts, Path(args.out))
+        _after_run(con)
+    elif args.cmd == "store":
+        store_pending(con)
     elif args.cmd == "export":
         export(con, Path(args.out))
     elif args.cmd == "status":
@@ -698,7 +800,7 @@ def main() -> None:
         out.mkdir(parents=True, exist_ok=True)
         items = []
         for r in con.execute("SELECT * FROM transcripts WHERE status='done' AND emailed_utc IS NULL ORDER BY event_date DESC"):
-            kind = "Podcast" if r["source_type"] == "podcast" else "Conference"
+            kind = {"podcast": "Podcast", "youtube": "Interview", "earnings": "Earnings call"}.get(r["source_type"], "Conference")
             f = out / f"{r['id']}.txt"
             f.write_text(
                 f"LOOKVEST TRANSCRIPT\nTicker: {r['ticker']}\nCompany: {r['company']}\nType: {kind}\n"

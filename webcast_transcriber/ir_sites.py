@@ -260,10 +260,14 @@ def events_from_links(links: list[dict]) -> list[dict]:
         title = " ".join(title.split())
         if len(title) < 15 or re.fullmatch(r"(news)?\s*events?( (&|and) presentations?)?|webcasts?|presentations?", title.strip(), re.I):
             continue  # navigation link, not an event
+        kind = "conference"
         if SKIP_EVENT.search(title) and not re.search(r"conference(?! call)|fireside|summit|forum|symposium|investor day|analyst day|capital markets day", title, re.I):
-            continue  # earnings calls and shareholder meetings are out of scope here
+            if re.search(r"earnings|results|quarter", title, re.I) and re.search(r"call|webcast|conference", title + " " + l["text"], re.I):
+                kind = "earnings"
+            else:
+                continue  # shareholder meetings, sales and press releases
         d = parse_event_date(ctx)
-        out[href] = {"url": href, "title": title[:200], "date": d.isoformat() if d else None}
+        out[href] = {"url": href, "title": title[:200], "date": d.isoformat() if d else None, "kind": kind}
     return list(out.values())
 
 

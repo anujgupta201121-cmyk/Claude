@@ -1,4 +1,6 @@
 playwright
 faster-whisper
 numpy
+youtube-transcript-api
+boto3    # optional: S3 storage
 pyarrow  # optional: Parquet export

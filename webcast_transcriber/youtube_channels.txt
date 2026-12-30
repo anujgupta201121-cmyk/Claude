@@ -1,0 +1,19 @@
+# YouTube channels checked every run for interviews with executives of portal companies.
+# One per line: a channel handle (@name) or channel id (UC...). Lines starting with # are ignored.
+@iConnections
+@CNBCtelevision
+@markets
+@BloombergTechnology
+@YahooFinance
+@NorgesBankInvestmentManagement
+@ycombinator
+@a16z
+@GoldmanSachs
+@stanfordgsb
+@TheEconomicClubofNewYork
+@MilkenInstitute
+@FortuneMagazine
+@WSJ
+@Stripe
+@AcquiredFM
+@20VC
