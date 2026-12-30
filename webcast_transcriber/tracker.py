@@ -327,6 +327,11 @@ def discover_podcast_directory(con, companies: list[dict], match, days: int, bud
             media, page = r.get("episodeUrl"), r.get("trackViewUrl") or r.get("episodeUrl")
             if not hit or not page:
                 continue
+            # Keep interviews, drop news read-outs: at least 12 minutes long and worded as a conversation.
+            if (r.get("trackTimeMillis") or 0) < 12 * 60 * 1000:
+                continue
+            if not re.search(r"\b(with|interview|conversation|joins?|joined by|guest|sits? down|speaks? (to|with)|talks? (to|with)|on (how|why|the)|Q&A|fireside)\b", title + " " + desc[:600], re.I):
+                continue
             if media and con.execute("SELECT 1 FROM transcripts WHERE media_url=?", (media,)).fetchone():
                 continue
             if queue(con, source_type="podcast", ticker=c["ticker"], company=c["name"], show_or_event=r.get("collectionName"),
@@ -455,7 +460,8 @@ def resolve_webcast(ir_url: str, title: str, company: str) -> str | None:
     grab = """() => Array.from(document.querySelectorAll('a[href]')).map(a => {
         let n = a, t = '';
         for (let i = 0; i < 4 && n; i++) { t = n.innerText || ''; if (t.length > 60) break; n = n.parentElement; }
-        return {href: a.href, text: (a.innerText || '').trim().slice(0, 80), ctx: t.slice(0, 400)};
+        const h = typeof a.href === 'string' ? a.href : ((a.href && a.href.baseVal) || '');
+        return {href: h, text: (a.innerText || '').trim().slice(0, 80), ctx: t.slice(0, 400)};
     })"""
     with sync_playwright() as pw:
         launch = {"headless": True}

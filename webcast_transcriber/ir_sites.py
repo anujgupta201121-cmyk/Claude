@@ -222,7 +222,8 @@ DATE_ANY = re.compile(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]
 GRAB = """() => Array.from(document.querySelectorAll('a[href]')).map(a => {
     let n = a, t = '';
     for (let i = 0; i < 6 && n; i++) { t = (n.innerText || '').trim(); if (t.length > 70) break; n = n.parentElement; }
-    return {href: a.href, text: (a.innerText || '').trim().slice(0, 120), ctx: t.slice(0, 500)};
+    const h = typeof a.href === 'string' ? a.href : ((a.href && a.href.baseVal) || '');
+    return {href: h, text: (a.innerText || '').trim().slice(0, 120), ctx: t.slice(0, 500)};
 })"""
 
 
@@ -292,7 +293,9 @@ async def _crawl_one(ctx, row: dict, sem) -> dict:
                            if urllib.parse.urlparse(l["href"]).netloc == host
                            and re.search(r"^(events?|events? (&|and) presentations?|events calendar|past events|webcasts?( (&|and) presentations?)?|news (&|and) events)$", l["text"], re.I)]
                     todo += list(dict.fromkeys(nxt))[:2]
-            res["events"] = events_from_links(links)
+            res["events"] = events_from_links([l for l in links if isinstance(l.get("href"), str) and l["href"]])
+        except Exception as exc:  # one bad site must never stop the crawl
+            res["error"] = str(exc)[:200]
         finally:
             await page.close()
     return res

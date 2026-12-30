@@ -223,7 +223,7 @@ def capture_stream(url: str, wait: int, headed: bool, debug_dir: Path | None, _d
             from ir_sites import EXTERNAL_WEBCAST
             for frame in page.frames:
                 try:
-                    hrefs = frame.eval_on_selector_all("a[href]", "els => els.map(e => e.href)")
+                    hrefs = frame.eval_on_selector_all("a[href]", "els => els.map(e => typeof e.href === 'string' ? e.href : '')")
                 except Exception:
                     continue
                 follow = next((h for h in hrefs if EXTERNAL_WEBCAST.search(h)), None)
