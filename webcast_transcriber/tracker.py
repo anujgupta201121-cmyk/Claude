@@ -34,7 +34,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 DB_PATH = Path(os.environ.get("LOOKVEST_TRACKER_DB", HERE / "data" / "transcripts.db"))
-PORTAL_URL = "http://lookvestpublic.s3-website-us-east-1.amazonaws.com/data.html"
+PORTAL_URLS = ["https://lookvest.com/data.html", "http://lookvestpublic.s3-website-us-east-1.amazonaws.com/data.html"]
+IR_DIRECTORY = HERE / "ir_directory.csv"
 COMPANY_CACHE = HERE / "data" / "portal_companies.json"
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
 
@@ -63,6 +64,7 @@ MONTH_ABBR = "Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec"
 DATE_RE = re.compile(rf"\b({MONTHS}|{MONTH_ABBR}|Sept)\.?\s+(\d{{1,2}})(?:st|nd|rd|th)?(?:,?\s+(20\d\d))?", re.I)
 
 SCHEMA = """
+CREATE TABLE IF NOT EXISTS seen_links (url TEXT PRIMARY KEY, ticker TEXT, first_seen TEXT);
 CREATE TABLE IF NOT EXISTS transcripts (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     source_type TEXT NOT NULL,          -- podcast | conference | manual
@@ -94,8 +96,11 @@ def db() -> sqlite3.Connection:
     con = sqlite3.connect(DB_PATH)
     con.row_factory = sqlite3.Row
     con.executescript(SCHEMA)
-    if "ir_url" not in [r[1] for r in con.execute("PRAGMA table_info(transcripts)")]:
+    cols = [r[1] for r in con.execute("PRAGMA table_info(transcripts)")]
+    if "ir_url" not in cols:
         con.execute("ALTER TABLE transcripts ADD COLUMN ir_url TEXT")
+    if "emailed_utc" not in cols:
+        con.execute("ALTER TABLE transcripts ADD COLUMN emailed_utc TEXT")
     return con
 
 
@@ -118,11 +123,16 @@ def load_companies(path: str | None = None) -> list[dict]:
                      "aliases": [a.strip() for a in (r.get("aliases") or "").split("|") if a.strip()]}
                     for r in csv.DictReader(f) if r.get("ticker")]
     try:
-        page = fetch(PORTAL_URL)
-        m = re.search(r'<script type="application/json" id="data">(.*?)</script>', page, re.S)
-        rows = json.loads(m.group(1))["co"]
-        out = [{"ticker": str(r[2]).upper(), "name": r[1], "aliases": list(r[4] or []) if len(r) > 4 else []}
-               for r in rows if len(r) > 2 and r[2]]
+        m = None
+        for url in PORTAL_URLS:
+            try:
+                m = re.search(r'<script type="application/json" id="data">(.*?)</script>', fetch(url), re.S)
+            except Exception:
+                continue
+            if m:
+                break
+        rows = json.loads(m.group(1))["co"]  # [id, name, ticker, industry, search text]
+        out = [{"ticker": str(r[2]), "name": r[1], "aliases": []} for r in rows if len(r) > 2 and r[2]]
         COMPANY_CACHE.parent.mkdir(parents=True, exist_ok=True)
         COMPANY_CACHE.write_text(json.dumps(out))
         log(f"portal list loaded: {len(out)} listed companies")
@@ -290,6 +300,86 @@ def discover_podcasts(con, match, days: int) -> int:
     return added
 
 
+def discover_podcast_directory(con, companies: list[dict], match, days: int, budget_min: float) -> int:
+    """Search the Apple Podcasts episode directory for every company ('<name> CEO'), newest first."""
+    cutoff = (dt.date.today() - dt.timedelta(days=days)).isoformat()
+    state_file = HERE / "data" / "directory_cursor.json"
+    start = json.loads(state_file.read_text())["next"] if state_file.exists() else 0
+    order = companies[start:] + companies[:start]  # resume where the last run stopped
+    t0, added, done = time.time(), 0, 0
+    for c in order:
+        if (time.time() - t0) / 60 > budget_min:
+            break
+        done += 1
+        q = urllib.parse.urlencode({"term": f"{c['name']} CEO", "entity": "podcastEpisode", "limit": 40})
+        try:
+            res = json.loads(fetch(f"https://itunes.apple.com/search?{q}")).get("results", [])
+        except Exception:
+            time.sleep(20)
+            continue
+        time.sleep(3.1)  # about 20 lookups a minute are allowed
+        one = build_matcher([c])
+        for r in res:
+            if (r.get("releaseDate") or "")[:10] < cutoff:
+                continue
+            title, desc = r.get("trackName") or "", strip_tags(r.get("description") or "")[:3000]
+            hit = one(title, desc, strict=True)
+            media, page = r.get("episodeUrl"), r.get("trackViewUrl") or r.get("episodeUrl")
+            if not hit or not page:
+                continue
+            if media and con.execute("SELECT 1 FROM transcripts WHERE media_url=?", (media,)).fetchone():
+                continue
+            if queue(con, source_type="podcast", ticker=c["ticker"], company=c["name"], show_or_event=r.get("collectionName"),
+                     title=title, event_date=r["releaseDate"][:10], page_url=page, media_url=media,
+                     match_reason="directory search | " + hit[1], not_before=r["releaseDate"][:10]):
+                added += 1
+                log(f"queued podcast: {c['ticker']} | {r.get('collectionName')} | {title[:70]}")
+    nxt = (start + done) % max(len(companies), 1)
+    state_file.parent.mkdir(parents=True, exist_ok=True)
+    state_file.write_text(json.dumps({"next": nxt}))
+    log(f"podcast directory: {done} of {len(companies)} companies searched this run, {added} queued")
+    return added
+
+
+def load_directory(companies: list[dict]) -> list[dict]:
+    if not IR_DIRECTORY.exists():
+        return []
+    want = {c["ticker"] for c in companies}
+    with open(IR_DIRECTORY, newline="") as f:
+        return [r for r in csv.DictReader(f) if r["ir_url"] and r["ticker"] in want]
+
+
+def discover_ir_sites(con, companies: list[dict], concurrency: int, recent_days: int = 10) -> int:
+    """Open every investor-relations site in the directory and queue new conference webcast links."""
+    import ir_sites
+
+    rows = load_directory(companies)
+    names = {c["ticker"]: c["name"] for c in companies}
+    log(f"investor sites: crawling {len(rows)} of {len(companies)} companies")
+    results = ir_sites.crawl_directory(rows, concurrency, lambda i, n: log(f"  {i}/{n} investor sites read"))
+    today, added, ok = dt.date.today(), 0, 0
+    for res in results:
+        ok += res["ok"]
+        t = res["ticker"]
+        baseline = not con.execute("SELECT 1 FROM seen_links WHERE ticker=? LIMIT 1", (t,)).fetchone()
+        for e in res["events"]:
+            if con.execute("SELECT 1 FROM seen_links WHERE url=?", (e["url"],)).fetchone():
+                continue
+            con.execute("INSERT INTO seen_links VALUES (?,?,?)", (e["url"], t, now()))
+            d = dt.date.fromisoformat(e["date"]) if e["date"] else None
+            # Dated: take sessions from the last `recent_days` and upcoming ones. Undated: only links that
+            # appear after the first crawl of that site (the first crawl records the back catalogue).
+            if (d and d >= today - dt.timedelta(days=recent_days)) or (d is None and not baseline):
+                if queue(con, source_type="conference", ticker=t, company=names.get(t, ""), show_or_event=e["title"],
+                         title=e["title"], event_date=e["date"], page_url=e["url"], match_reason="investor site",
+                         not_before=e["date"] or today.isoformat()):
+                    added += 1
+                    log(f"queued conference: {t} | {e['date']} | {e['title'][:80]}")
+    con.commit()
+    log(f"investor sites: {ok} of {len(rows)} read, {added} queued")
+    return added
+
+
 def event_date_from(text: str, published: dt.date) -> dt.date | None:
     """First date in the release that falls after its publication date."""
     for m in DATE_RE.finditer(text):
@@ -400,8 +490,13 @@ def resolve_webcast(ir_url: str, title: str, company: str) -> str | None:
     return None
 
 
-def run(con, limit: int, model: str, max_attempts: int, out_dir: Path) -> None:
+def run(con, limit: int, model: str, max_attempts: int, out_dir: Path, budget_min: float = 1e9) -> None:
     import transcribe_webcast as tw
+
+    t0 = time.time()
+    if os.environ.get("LOOKVEST_REG_EMAIL") and os.environ.get("LOOKVEST_REG_NAME"):
+        con.execute("UPDATE transcripts SET status='queued' WHERE status='needs_registration'")
+        con.commit()
 
     today = dt.date.today().isoformat()
     for r in con.execute("SELECT * FROM transcripts WHERE status='needs_url' AND ir_url IS NOT NULL AND attempts < ? "
@@ -422,6 +517,9 @@ def run(con, limit: int, model: str, max_attempts: int, out_dir: Path) -> None:
         "AND (not_before IS NULL OR not_before <= ?) ORDER BY event_date DESC LIMIT ?", (max_attempts, today, limit)).fetchall()
     log(f"{len(rows)} item(s) to process")
     for r in rows:
+        if (time.time() - t0) / 60 > budget_min:
+            log("time budget used up; the rest stays queued for the next run")
+            break
         src = r["media_url"] or r["page_url"]
         base = tw.slugify(f"{r['event_date'] or ''}-{r['show_or_event'] or ''}-{r['title'] or r['id']}")
         log(f"#{r['id']} {r['ticker']} {r['title'][:70] if r['title'] else src}")
@@ -430,8 +528,11 @@ def run(con, limit: int, model: str, max_attempts: int, out_dir: Path) -> None:
             con.execute(
                 "UPDATE transcripts SET status='done', attempts=attempts+1, error=NULL, duration=?, model=?, words=?, "
                 "transcript=?, segments_json=?, media_url=COALESCE(media_url, ?), transcribed_utc=? WHERE id=?",
-                (res["meta"]["duration"], model, res["meta"]["words"], res["text"], json.dumps(res["segments"]),
+                (res["meta"]["duration"], model, res["meta"]["words"], res["text"], None,
                  res["meta"].get("media_url"), now(), r["id"]))
+        except tw.RegistrationNeeded:
+            log("  registration form: waiting for LOOKVEST_REG_* details")
+            con.execute("UPDATE transcripts SET status='needs_registration', error='registration form; set LOOKVEST_REG_* details' WHERE id=?", (r["id"],))
         except (Exception, SystemExit) as exc:
             log(f"  failed: {str(exc)[:200]}")
             con.execute("UPDATE transcripts SET status='failed', attempts=attempts+1, error=? WHERE id=?",
@@ -481,7 +582,17 @@ def main() -> None:
     d = sub.add_parser("discover", help="find new podcast episodes and conference webcasts")
     d.add_argument("--days", type=int, default=7, help="podcast look-back in days")
     d.add_argument("--companies", help="CSV with ticker,name,aliases (default: the Lookvest Data Portal list)")
-    d.add_argument("--only", choices=["podcasts", "conferences"])
+    d.add_argument("--only", choices=["feeds", "directory", "press", "ir"])
+    d.add_argument("--directory-minutes", type=float, default=70, help="time budget for the per-company podcast search")
+    d.add_argument("--concurrency", type=int, default=6, help="investor sites opened at once")
+    dy = sub.add_parser("daily", help="everything: discover across all portal tickers, transcribe, export")
+    dy.add_argument("--companies")
+    dy.add_argument("--days", type=int, default=7)
+    dy.add_argument("--hours", type=float, default=4.0, help="total time budget")
+    dy.add_argument("--directory-minutes", type=float, default=70)
+    dy.add_argument("--concurrency", type=int, default=6)
+    dy.add_argument("--model", default="small.en")
+    dy.add_argument("--out", default=str(HERE / "data" / "transcripts"))
     a = sub.add_parser("add", help="queue one webcast or episode by hand")
     a.add_argument("url")
     a.add_argument("--ticker", default="")
@@ -497,17 +608,41 @@ def main() -> None:
     e = sub.add_parser("export", help="write CSV / JSONL / Parquet for Snowflake or Databricks")
     e.add_argument("--out", default=str(HERE / "data" / "export"))
     sub.add_parser("status")
+    sub.add_parser("state-save", help="write the tracking state (no transcript text) to state/")
+    sub.add_parser("state-load", help="rebuild the database from state/")
+    pe = sub.add_parser("pending", help="transcripts not yet handed to the Management Signal brief, as JSON")
+    pe.add_argument("--out", default=str(HERE / "data" / "handoff"))
+    me = sub.add_parser("mark-sent", help="mark transcripts as handed over")
+    me.add_argument("ids", nargs="+", type=int)
+    dm = sub.add_parser("directory-missing", help="portal tickers with no investor site on file")
+    dm.add_argument("--limit", type=int, default=40)
+    si = sub.add_parser("set-ir", help="record an investor site: set-ir TICKER URL")
+    si.add_argument("ticker")
+    si.add_argument("url")
     args = ap.parse_args()
 
     con = db()
-    if args.cmd == "discover":
-        match = build_matcher(load_companies(args.companies))
+    if args.cmd in ("discover", "daily"):
+        t_start = time.time()
+        companies = load_companies(args.companies)
+        match = build_matcher(companies)
+        only = getattr(args, "only", None)
         n = 0
-        if args.only != "conferences":
-            n += discover_podcasts(con, match, args.days)
-        if args.only != "podcasts":
-            n += discover_conferences(con, match)
+        for name, fn in (("feeds", lambda: discover_podcasts(con, match, args.days)),
+                         ("press", lambda: discover_conferences(con, match)),
+                         ("ir", lambda: discover_ir_sites(con, companies, args.concurrency)),
+                         ("directory", lambda: discover_podcast_directory(con, companies, match, args.days, args.directory_minutes))):
+            if only in (None, name):
+                try:
+                    n += fn()
+                except Exception as exc:  # one source failing must not stop the others
+                    log(f"{name} discovery failed: {str(exc)[:200]}")
         log(f"{n} new item(s) queued")
+        if args.cmd == "daily":
+            left = args.hours * 60 - (time.time() - t_start) / 60
+            run(con, 10_000, args.model, 5, Path(args.out), budget_min=max(left, 5))
+            export(con, HERE / "data" / "export")
+            status(con)
     elif args.cmd == "add":
         ok = queue(con, source_type="manual", ticker=args.ticker.upper(), company=args.company, title=args.title,
                    show_or_event=args.title, event_date=args.date or None, page_url=args.url,
@@ -520,6 +655,81 @@ def main() -> None:
         export(con, Path(args.out))
     elif args.cmd == "status":
         status(con)
+    elif args.cmd == "state-save":
+        # Everything needed to avoid repeats tomorrow, and nothing else: transcript text is NOT written here.
+        sd = HERE / "state"
+        sd.mkdir(exist_ok=True)
+        keep = [c for c in [r[1] for r in con.execute("PRAGMA table_info(transcripts)")] if c not in ("transcript", "segments_json", "id")]
+        with open(sd / "items.jsonl", "w") as f:
+            for r in con.execute(f"SELECT {', '.join(keep)} FROM transcripts ORDER BY page_url"):
+                f.write(json.dumps(dict(r), sort_keys=True) + "\n")
+        with open(sd / "seen_links.jsonl", "w") as f:
+            for r in con.execute("SELECT * FROM seen_links ORDER BY url"):
+                f.write(json.dumps(dict(r)) + "\n")
+        cur = HERE / "data" / "directory_cursor.json"
+        (sd / "directory_cursor.json").write_text(cur.read_text() if cur.exists() else '{"next": 0}')
+        log("state saved")
+    elif args.cmd == "state-load":
+        sd = HERE / "state"
+        n = 0
+        if (sd / "items.jsonl").exists():
+            for line in open(sd / "items.jsonl"):
+                r = json.loads(line)
+                # Transcribed but never handed over: the text was lost with the last machine, so redo it.
+                if r.get("status") == "done" and not r.get("emailed_utc"):
+                    r.update(status="queued", attempts=0)
+                n += queue(con, **r)
+        if (sd / "seen_links.jsonl").exists():
+            con.executemany("INSERT OR IGNORE INTO seen_links VALUES (:url, :ticker, :first_seen)",
+                            [json.loads(l) for l in open(sd / "seen_links.jsonl")])
+            con.commit()
+        if (sd / "directory_cursor.json").exists():
+            (HERE / "data").mkdir(exist_ok=True)
+            (HERE / "data" / "directory_cursor.json").write_text((sd / "directory_cursor.json").read_text())
+        log(f"state loaded: {n} tracked items")
+    elif args.cmd == "pending":
+        out = Path(args.out)
+        out.mkdir(parents=True, exist_ok=True)
+        items = []
+        for r in con.execute("SELECT * FROM transcripts WHERE status='done' AND emailed_utc IS NULL ORDER BY event_date DESC"):
+            kind = "Podcast" if r["source_type"] == "podcast" else "Conference"
+            f = out / f"{r['id']}.txt"
+            f.write_text(
+                f"LOOKVEST TRANSCRIPT\nTicker: {r['ticker']}\nCompany: {r['company']}\nType: {kind}\n"
+                f"Event or show: {r['show_or_event']}\nTitle: {r['title']}\nDate: {r['event_date']}\n"
+                f"Source URL: {r['page_url']}\nDuration: {r['duration']}\nWords: {r['words']}\n"
+                f"Machine transcript from audio ({r['model']}). Speakers are not labelled; names and figures can be misheard.\n\n"
+                f"{r['transcript']}")
+            items.append({"id": r["id"], "ticker": r["ticker"], "company": r["company"], "type": kind,
+                          "event": r["show_or_event"], "title": r["title"], "date": r["event_date"],
+                          "source_url": r["page_url"], "words": r["words"], "file": str(f)})
+        print(json.dumps(items, indent=1))
+    elif args.cmd == "mark-sent":
+        con.executemany("UPDATE transcripts SET emailed_utc=? WHERE id=?", [(now(), i) for i in args.ids])
+        con.commit()
+    elif args.cmd == "directory-missing":
+        have = {}
+        if IR_DIRECTORY.exists():
+            with open(IR_DIRECTORY, newline="") as f:
+                have = {r["ticker"]: r for r in csv.DictReader(f)}
+        missing = [c for c in load_companies() if not have.get(c["ticker"], {}).get("ir_url")]
+        print(json.dumps({"missing_total": len(missing), "next": missing[:args.limit]}, indent=1))
+    elif args.cmd == "set-ir":
+        rows = []
+        if IR_DIRECTORY.exists():
+            with open(IR_DIRECTORY, newline="") as f:
+                rows = list(csv.DictReader(f))
+        hit = next((r for r in rows if r["ticker"] == args.ticker), None)
+        if hit:
+            hit.update(ir_url=args.url, method="web search")
+        else:
+            name = next((c["name"] for c in load_companies() if c["ticker"] == args.ticker), "")
+            rows.append({"ticker": args.ticker, "name": name, "website": "", "ir_url": args.url, "method": "web search"})
+        with open(IR_DIRECTORY, "w", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=["ticker", "name", "website", "ir_url", "method"])
+            w.writeheader()
+            w.writerows(rows)
+        log(f"{args.ticker} investor site recorded")
 
 
 if __name__ == "__main__":

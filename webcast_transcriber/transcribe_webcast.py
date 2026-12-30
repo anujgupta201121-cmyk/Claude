@@ -53,6 +53,10 @@ PLAY_SELECTORS = [
 ]
 
 
+class RegistrationNeeded(SystemExit):
+    """The webcast has a registration form and no LOOKVEST_REG_* details are set."""
+
+
 def log(msg: str) -> None:
     print(f"[lookvest] {msg}", file=sys.stderr, flush=True)
 
@@ -105,7 +109,7 @@ def fill_registration(frame, ident: dict[str, str]) -> bool:
     if not any(re.search(r"e-?mail", " ".join([f["name"], f["id"], f["ph"], f["label"]]), re.I) for f in wanted):
         return False  # not a registration form
     if not ident["email"] or not ident["name"]:
-        raise SystemExit(
+        raise RegistrationNeeded(
             "This webcast asks for registration. Set LOOKVEST_REG_NAME, LOOKVEST_REG_EMAIL, "
             "LOOKVEST_REG_COMPANY and LOOKVEST_REG_TITLE (your real details) and run again."
         )
@@ -135,7 +139,7 @@ def fill_registration(frame, ident: dict[str, str]) -> bool:
     return False
 
 
-def capture_stream(url: str, wait: int, headed: bool, debug_dir: Path | None) -> dict:
+def capture_stream(url: str, wait: int, headed: bool, debug_dir: Path | None, _depth: int = 0) -> dict:
     """Open the page, register if needed, and return the media URL the player loads."""
     from playwright.sync_api import sync_playwright
 
@@ -183,7 +187,7 @@ def capture_stream(url: str, wait: int, headed: bool, debug_dir: Path | None) ->
                 if not registered:
                     try:
                         registered = fill_registration(frame, ident)
-                    except SystemExit:
+                    except RegistrationNeeded:
                         browser.close()
                         raise
                     except Exception as exc:
@@ -213,9 +217,24 @@ def capture_stream(url: str, wait: int, headed: bool, debug_dir: Path | None) ->
             debug_dir.mkdir(parents=True, exist_ok=True)
             page.screenshot(path=str(debug_dir / "page.png"), full_page=True)
             (debug_dir / "page.txt").write_text(text)
+        follow = None
+        if not found and _depth == 0:
+            # An investor-site event page: the audio sits behind its "Webcast" link.
+            from ir_sites import EXTERNAL_WEBCAST
+            for frame in page.frames:
+                try:
+                    hrefs = frame.eval_on_selector_all("a[href]", "els => els.map(e => e.href)")
+                except Exception:
+                    continue
+                follow = next((h for h in hrefs if EXTERNAL_WEBCAST.search(h)), None)
+                if follow:
+                    break
         cookies = ctx.cookies()
         final_url = page.url
         browser.close()
+    if follow:
+        log(f"following webcast link: {follow[:100]}")
+        return capture_stream(follow, wait, headed, debug_dir, _depth=1)
 
     if not found:
         raise SystemExit(
