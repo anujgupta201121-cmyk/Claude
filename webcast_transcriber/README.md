@@ -22,7 +22,24 @@ Set your own details once; the tracker stops rather than registering when they a
 export LOOKVEST_REG_NAME="..." LOOKVEST_REG_EMAIL="..." LOOKVEST_REG_COMPANY="..." LOOKVEST_REG_TITLE="..."
 ```
 
-## Daily use
+## Unattended daily run (every portal ticker)
+
+```bash
+bash run_daily.sh 4.5
+```
+
+This loads the saved state, then for all ~1,250 listed portal companies: checks the podcast feeds,
+searches the podcast episode directory per company, reads press-release conference notices, opens every
+investor-relations site in `ir_directory.csv` for new conference webcast links, and transcribes what it
+found until the time budget (hours) is used. `python tracker.py pending` then lists the transcripts to
+hand over, and `bash save_state.sh` commits the tracking state.
+
+- `ir_directory.csv` is the investor-relations directory (795 of 1,251 companies so far). Add or fix a
+  row with `python tracker.py set-ir TICKER URL`; `python tracker.py directory-missing` lists the gaps.
+- This repository is public, so transcript text is never committed. `state/` holds only what was found
+  and its status. Transcripts are delivered by email to the Management Signal brief.
+
+## Step by step
 
 ```bash
 python tracker.py discover
