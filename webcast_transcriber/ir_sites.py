@@ -18,7 +18,7 @@ EXTERNAL_WEBCAST = re.compile(
     r"kvgo\.com|knowledgevision\.com|wsw\.com/webcast|veracast\.com|webcasts\.com|edge\.media-server\.com|"
     r"events\.q4inc\.com|app\.webinar\.net|onlinexperiences\.com|gowebcasting\.com|choruscall\.com|"
     r"openbriefing\.com|webcast-eqs\.com|event\.on24\.com", re.I)
-SKIP_EVENT = re.compile(r"\b(earnings|results|quarter(ly)?|q[1-4]\b|fy ?20\d\d|annual (general )?meeting|shareholders?.? meeting|agm|dividend)\b", re.I)
+SKIP_EVENT = re.compile(r"\b(earnings|results|sales release|press release|see details|quarter(ly)?|q[1-4]\b|fy ?20\d\d|annual (general )?meeting|shareholders?.? meeting|agm|dividend)\b", re.I)
 EVENT_WORDS = re.compile(r"conference|fireside|summit|symposium|forum|investor day|analyst day|capital markets day|"
                          r"presentation|chat|panel|keynote|teach-?in|roadshow", re.I)
 
@@ -257,6 +257,7 @@ def events_from_links(links: list[dict]) -> list[dict]:
                 title = l["text"] or urllib.parse.unquote(href.rstrip("/").split("/")[-1]).replace("-", " ")
             else:
                 continue
+        title = " ".join(title.split())
         if len(title) < 15 or re.fullmatch(r"(news)?\s*events?( (&|and) presentations?)?|webcasts?|presentations?", title.strip(), re.I):
             continue  # navigation link, not an event
         if SKIP_EVENT.search(title) and not re.search(r"conference(?! call)|fireside|summit|forum|symposium|investor day|analyst day|capital markets day", title, re.I):
